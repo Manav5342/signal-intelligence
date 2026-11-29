@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-11-29T00:35:34Z",
-    "last_successful_update": "2026-11-29T00:35:34Z",
+    "generated_at": "2026-11-29T07:52:53Z",
+    "last_successful_update": "2026-11-29T07:52:53Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,24 +18,25 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-11-29T00:30:25Z",
-      "finished_at": "2026-11-29T00:35:34Z",
+      "started_at": "2026-11-29T07:48:56Z",
+      "finished_at": "2026-11-29T07:52:53Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
-      "sources_ok": 31,
-      "sources_failed": 1,
-      "new_articles": 57,
-      "skipped_stale": 588,
-      "skipped_irrelevant": 204,
+      "sources_ok": 30,
+      "sources_failed": 2,
+      "new_articles": 59,
+      "skipped_stale": 584,
+      "skipped_irrelevant": 208,
       "invalid_urls": 0,
-      "duplicates_merged": 4,
+      "duplicates_merged": 2,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 56,
+      "archived_out": 58,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
+        "source:martech-org: HTTPError: 429 Client Error: Too Many Requests for url: https://martech.org/feed/"
       ]
     },
     "ai_enabled": true,
@@ -43,6 +44,161 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "edd525097bf248ce",
+      "title": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRQMWtKLUFlSEVuR1pBc1huYzllLWxOVGJqS0NIZWVVMWhxc3ZKaXlXb1U0Mmlla2FBVVVHUWdOaEwwU1l1UzQ2ZWZfQkZhVkowWWN1eDVVR3ZDQWY5MEJxUWxpSDRVQ1J2cVZXX1d4QkJENWZ2UFFqdUd1LUVNVU5WRGdva29SMlhEV0xVTy0?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRQMWtKLUFlSEVuR1pBc1huYzllLWxOVGJqS0NIZWVVMWhxc3ZKaXlXb1U0Mmlla2FBVVVHUWdOaEwwU1l1UzQ2ZWZfQkZhVkowWWN1eDVVR3ZDQWY5MEJxUWxpSDRVQ1J2cVZXX1d4QkJENWZ2UFFqdUd1LUVNVU5WRGdva29SMlhEV0xVTy0?oc=5",
+      "source": "XDA",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-11-29T07:35:23Z",
+      "collected_at": "2026-11-29T07:48:56Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "5312055389186427",
+      "title": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDJudDR5emdZclpqN2oyY0JmVlhQUTJhR0dDVVpnSnZfZmNBaGE3OEJGcVJ5VzZ1OThVUXdwRXJzeGs4YlA4Ykx4UTJCay1tZ1FUaTZPZUtxUGxVOG5PT2V4THVNMThIN0FMcnhtVzB4ek8zdVhONjRuVWNJcTc4MEdJbXRYOGFwLVBnbEZ5LXlaUklTQzN6VURWMzhrQzMwRkEtc19fUVBoQU0tWDFYMG5Md1V0WjNkSS04N3hLZ9IBxgFBVV95cUxPX1VmRXVqUU04SHJMNVUtWGw5Nzd1MHhFbHNYa3VPWGFjdUtzb0pnQWVEMks2clhIOUNZWTlVWHE4Rm11dlR1VVp3WDhBYWN1eWEtbjI0eHhPaTRqbGU2RGoxZExsV21rRDczdEQ4V3JncFpqS0o3QlNVb2JGYkFRWjh0UEVUMVB5R2JVckt3ejNTVm8ydEJOYWVFQ2NQRWdBOEM3UDl3S3VyYW45RnFfdG52bE9tUmNYNWpXUlVVbWg4ZHd3Tnc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDJudDR5emdZclpqN2oyY0JmVlhQUTJhR0dDVVpnSnZfZmNBaGE3OEJGcVJ5VzZ1OThVUXdwRXJzeGs4YlA4Ykx4UTJCay1tZ1FUaTZPZUtxUGxVOG5PT2V4THVNMThIN0FMcnhtVzB4ek8zdVhONjRuVWNJcTc4MEdJbXRYOGFwLVBnbEZ5LXlaUklTQzN6VURWMzhrQzMwRkEtc19fUVBoQU0tWDFYMG5Md1V0WjNkSS04N3hLZ9IBxgFBVV95cUxPX1VmRXVqUU04SHJMNVUtWGw5Nzd1MHhFbHNYa3VPWGFjdUtzb0pnQWVEMks2clhIOUNZWTlVWHE4Rm11dlR1VVp3WDhBYWN1eWEtbjI0eHhPaTRqbGU2RGoxZExsV21rRDczdEQ4V3JncFpqS0o3QlNVb2JGYkFRWjh0UEVUMVB5R2JVckt3ejNTVm8ydEJOYWVFQ2NQRWdBOEM3UDl3S3VyYW45RnFfdG52bE9tUmNYNWpXUlVVbWg4ZHd3Tnc?oc=5",
+      "source": "The Indian Express",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-11-29T05:10:24Z",
+      "collected_at": "2026-11-29T07:48:56Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "c8cf7f5eca2c9107",
+      "title": "Anthropic Denies Claude Sabotages AI Research and Blames Overcaution",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTElJbUlzam9fV21oeWtsYTRKTXpJbzZld2hOYW5pNGk2SkxhY1ZJNXQwRkhkZ19XbFdNZ0g1bHFndVBBdlBjSUstVFJnR05mUkwzMV9nS0tsVm9CUGNzUUE3YW9sV2F2TUlNLWF6ajhMNFNnLWxDZ3lwd1VrbEF2MGpNdy0taVRmV3dsXzdVWWR4b1hDQW93c2tRcnRlRmwzV0V5VA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTElJbUlzam9fV21oeWtsYTRKTXpJbzZld2hOYW5pNGk2SkxhY1ZJNXQwRkhkZ19XbFdNZ0g1bHFndVBBdlBjSUstVFJnR05mUkwzMV9nS0tsVm9CUGNzUUE3YW9sV2F2TUlNLWF6ajhMNFNnLWxDZ3lwd1VrbEF2MGpNdy0taVRmV3dsXzdVWWR4b1hDQW93c2tRcnRlRmwzV0V5VA?oc=5",
+      "source": "The Mac Observer",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-11-29T04:41:04Z",
+      "collected_at": "2026-11-29T07:48:56Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "b45c2ed3dafc7387",
+      "title": "Is Claude sabotaging people's work? Anthropic says no, and blames 'overcaution'",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGphRWI2SThkZGxKN2ZnM0pVc245Y0dxdG1NdWxyOThnc25WbUZpZXlJQkxsMGpUMmFPQ1lYVHRhVzhkcUNJN2hUNFFEZUFGWmIzcFc1SVdHVldwVzZrUDdQbVM4a0k1UmpZT2RTUno1djBGZnZMbVRjQmtpbWVCYmEtNkY3ak9IX3ZzdEJRMkd3TDRLNVlfODBYQkxxeWxzZUFKRjVvcFM5czVLTnJyM1dB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGphRWI2SThkZGxKN2ZnM0pVc245Y0dxdG1NdWxyOThnc25WbUZpZXlJQkxsMGpUMmFPQ1lYVHRhVzhkcUNJN2hUNFFEZUFGWmIzcFc1SVdHVldwVzZrUDdQbVM4a0k1UmpZT2RTUno1djBGZnZMbVRjQmtpbWVCYmEtNkY3ak9IX3ZzdEJRMkd3TDRLNVlfODBYQkxxeWxzZUFKRjVvcFM5czVLTnJyM1dB?oc=5",
+      "source": "Nacionale",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-11-29T04:26:49Z",
+      "collected_at": "2026-11-29T07:48:56Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "9fcfdb9e6eca10a2",
+      "title": "What does Andrej Karpathy do at Anthropic? He leads a team using Claude to speed up AI training",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3dSMGNpcHhyR1ZQUGZoU2IzSVlHVUlPdHh5Zm45MDI0QXNFRzhPRldfejhqOEE3N01fa2o4c3p1SEx4eGVNejktTkRoWnFVUFFmOFZ6bVpaX3p2RjA2OG11MkpRQUY1Qlp4UXdaV2dUcldwaHBCaW1KaWRlX1JYTVJ6Z0w4RVNJQmFVVUVJR0RHNHFMR0JYdFVwbFBUUG9MTXhJdExhRy1IOGg1ZUc2Z08wVEpURXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3dSMGNpcHhyR1ZQUGZoU2IzSVlHVUlPdHh5Zm45MDI0QXNFRzhPRldfejhqOEE3N01fa2o4c3p1SEx4eGVNejktTkRoWnFVUFFmOFZ6bVpaX3p2RjA2OG11MkpRQUY1Qlp4UXdaV2dUcldwaHBCaW1KaWRlX1JYTVJ6Z0w4RVNJQmFVVUVJR0RHNHFMR0JYdFVwbFBUUG9MTXhJdExhRy1IOGg1ZUc2Z08wVEpURXc?oc=5",
+      "source": "Nacionale",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-11-29T03:59:00Z",
+      "collected_at": "2026-11-29T07:48:56Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "c2683af081a85f02",
       "title": "8 Cold Email Agencies for Sustainability and Net Zero Firms",
@@ -150,6 +306,11 @@
           "source": "Unite.AI",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZVVrZjVETkxxZmtrc3kyRnl1azF0MTlQQXpHOW9WY0JxRFJTR29TNVQ1NjJ6ZWV4dEhWZkdTQ1hOZG5RX2g0NzhKbkRVNDdPMnpiVGp3MV9TbGxqNW9TbTZfU3RVME9DYlVjbFZlYjM1VkFEVm82bnIxSi1uUEg4LUp5TQ?oc=5",
           "title": "Anthropic Denies Training Claude to Sabotage Users’ Work"
+        },
+        {
+          "source": "Tbreak UAE",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zcDgyZUNlTTRWa0ZpbUI1T2haa3B4S08zUTJ2ZWgzRTg4OXg3VXQ4U3lIRmxrblh5Y3lGTUludnA2LXFnMy1WU2tNTHR1blFnVVFOejBYZm1mOVNkUjVucG10RHdybUpEV3pjODVfSVNlSnpv?oc=5",
+          "title": "Claude wasn't trained to sabotage work, Anthropic says"
         }
       ],
       "url_check": "valid",
@@ -241,16 +402,16 @@
       }
     },
     {
-      "id": "c5eb6c5e4f0bd2bb",
+      "id": "9b878448b355d5dc",
       "title": "Mavlers Agency Outlines Shift Toward Demand Generation and AI Search Visibility Amid Evolving Digital Buying Behavior",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZkw4Z0x0ek5xSnRoOUdKUF9Pb0hsMHo3RnQ0bjZ3QkpHZERaS1FpZ0llekFwNklCd1J0ZEpPWmxmM0x0d3V5ZlJPRFBwWU9vY1hHZGtPaUFVM0dJaDBwaXR6VXhNNmozR0NlNDR5WlU1QnF2dGpLNEtNbVB3QTdXaUprM2hoN3dER3pCSXk5UHpsNlNySnMybGVvUEpnSGpyYzRWcjRVYVJscngzRzlCdzFvTVBTb2N4Tl9kRjJTWHJEMUF2bkxmTVVTcGljQjlZX2JCMkhwVllfemVpSUprdmw5a0otT2lydjRjVklVY05UcUc2VW5IWnhvcXFCQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZkw4Z0x0ek5xSnRoOUdKUF9Pb0hsMHo3RnQ0bjZ3QkpHZERaS1FpZ0llekFwNklCd1J0ZEpPWmxmM0x0d3V5ZlJPRFBwWU9vY1hHZGtPaUFVM0dJaDBwaXR6VXhNNmozR0NlNDR5WlU1QnF2dGpLNEtNbVB3QTdXaUprM2hoN3dER3pCSXk5UHpsNlNySnMybGVvUEpnSGpyYzRWcjRVYVJscngzRzlCdzFvTVBTb2N4Tl9kRjJTWHJEMUF2bkxmTVVTcGljQjlZX2JCMkhwVllfemVpSUprdmw5a0otT2lydjRjVklVY05UcUc2VW5IWnhvcXFCQQ?oc=5",
-      "source": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQ1ltR0Z5MVkxR1dWblF0Rm9HcHQtMjJfQlE5ZGViZ0cxMnhzNE1XWG9kaTU2NHNTYThuRkZtb1dRTlNuT1NlZXZfVE93WkxIYjRMcl9FQ1hIc2ZlWU5sMnR5eFVOSlM4UGI5clRWSFB1eHNzbGkxeEFrcTJZdlBDSWVNUW40WVR4V2F5NDdyRmZLNmpWaGpTYzBma1hCREQtaW1YamdibmEwSjUzWUJ3enJnbDlGWFZUMnF3NDNYUmQ1Vkh1WldZblJqajNFWUxTWGNTS1pfVFhtSGh3N3E2cGl1T0RiUHJpQTNCdF9GVFc0eFpBMFVrRUt5VW04V05yNldlSzhhRk5NSHhFcmlQSVF2dDFVZlJkWi1RdWR3dDVuZkNqMjBVcUNKckJXZGRPcm1CanBOSWF0UHFLdGRvV2tR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQ1ltR0Z5MVkxR1dWblF0Rm9HcHQtMjJfQlE5ZGViZ0cxMnhzNE1XWG9kaTU2NHNTYThuRkZtb1dRTlNuT1NlZXZfVE93WkxIYjRMcl9FQ1hIc2ZlWU5sMnR5eFVOSlM4UGI5clRWSFB1eHNzbGkxeEFrcTJZdlBDSWVNUW40WVR4V2F5NDdyRmZLNmpWaGpTYzBma1hCREQtaW1YamdibmEwSjUzWUJ3enJnbDlGWFZUMnF3NDNYUmQ1Vkh1WldZblJqajNFWUxTWGNTS1pfVFhtSGh3N3E2cGl1T0RiUHJpQTNCdF9GVFc0eFpBMFVrRUt5VW04V05yNldlSzhhRk5NSHhFcmlQSVF2dDFVZlJkWi1RdWR3dDVuZkNqMjBVcUNKckJXZGRPcm1CanBOSWF0UHFLdGRvV2tR?oc=5",
+      "source": "lincolnjournal.com",
       "source_id": "gnews-b2b",
       "via": "Google News: B2B marketing",
       "credibility": "aggregator",
-      "published_at": "2026-11-28T18:44:02Z",
-      "collected_at": "2026-11-29T00:30:25Z",
+      "published_at": "2026-11-28T18:02:38Z",
+      "collected_at": "2026-11-29T07:48:56Z",
       "category": "b2b",
       "category_label": "B2B Marketing",
       "region": "Global",
@@ -262,7 +423,13 @@
       "topics": [
         "demand generation"
       ],
-      "also_covered_by": [],
+      "also_covered_by": [
+        {
+          "source": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZkw4Z0x0ek5xSnRoOUdKUF9Pb0hsMHo3RnQ0bjZ3QkpHZERaS1FpZ0llekFwNklCd1J0ZEpPWmxmM0x0d3V5ZlJPRFBwWU9vY1hHZGtPaUFVM0dJaDBwaXR6VXhNNmozR0NlNDR5WlU1QnF2dGpLNEtNbVB3QTdXaUprM2hoN3dER3pCSXk5UHpsNlNySnMybGVvUEpnSGpyYzRWcjRVYVJscngzRzlCdzFvTVBTb2N4Tl9kRjJTWHJEMUF2bkxmTVVTcGljQjlZX2JCMkhwVllfemVpSUprdmw5a0otT2lydjRjVklVY05UcUc2VW5IWnhvcXFCQQ?oc=5",
+          "title": "Mavlers Agency Outlines Shift Toward Demand Generation and AI Search Visibility Amid Evolving Digital Buying Behavior"
+        }
+      ],
       "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
@@ -3816,159 +3983,6 @@
       "companies": [],
       "topics": [
         "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "1e744442b37063d0",
-      "title": "Anthropic prepares Google Drive file browser for Claude",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUd5Ti0tSEhKREU3VnhCQy1aY3E5cVpCME9aaWRQZm81c3FwUVN0bWR6RWxVOXFVLTNVS3FrLWdhNEZwZXdac2NuVU5pb3Q2bmNPWnlqenFEdzdZZEZBLV9sd1ZqWmdrdXlITDhqdDJiUGU0SW9tOUV6R2RVWW5INzVhVGFHbXJkanVTTGpSVWQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUd5Ti0tSEhKREU3VnhCQy1aY3E5cVpCME9aaWRQZm81c3FwUVN0bWR6RWxVOXFVLTNVS3FrLWdhNEZwZXdac2NuVU5pb3Q2bmNPWnlqenFEdzdZZEZBLV9sd1ZqWmdrdXlITDhqdDJiUGU0SW9tOUV6R2RVWW5INzVhVGFHbXJkanVTTGpSVWQ?oc=5",
-      "source": "TestingCatalog AI News",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-11-26T18:01:27Z",
-      "collected_at": "2026-11-26T18:33:21Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "0776f6d6c1c5e476",
-      "title": "Anthropic Claude AI Predicts ‘Why Is Crypto Up Today’: BTC to $450K?",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTVdHOWFDWm5TOWlFZC0wWUJDeWE3WFd0TEh5bUtlVFFuNWJ4a1lKZnNfZWVrVDlXaUpfVmdEZ2F4UHJDZTNzWFdLYWdvSnZKbG5uYUJRdDRwVXJYNjk1TlhBUVdDSDRVNFV5T1F6TzZyaFd4clhDRGVkRzc3eE1sMDd6MUVMTFNtZVd6dg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTVdHOWFDWm5TOWlFZC0wWUJDeWE3WFd0TEh5bUtlVFFuNWJ4a1lKZnNfZWVrVDlXaUpfVmdEZ2F4UHJDZTNzWFdLYWdvSnZKbG5uYUJRdDRwVXJYNjk1TlhBUVdDSDRVNFV5T1F6TzZyaFd4clhDRGVkRzc3eE1sMDd6MUVMTFNtZVd6dg?oc=5",
-      "source": "Cryptonews",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-11-26T17:58:00Z",
-      "collected_at": "2026-11-26T18:33:21Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "8af40ca0d1cdc5ae",
-      "title": "An Anthropic team lead says AI is changing the factors that are weighed in a promotion",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN0tLeHhIUXZiclNrSlZmcy1VUzFWb0pQN2RuX2ExcGlZaWtabFJaQ3pyTHpxTnNhRms3NDNJT0Y2eFkzeFVWM3VMVXhTdTNqNjY4SjJ1SDhDejQtamw2M0RKZWdXYzlsczJ0UkZEV1RXNUtRNndFaEotNzJ1bzh4VHZiUmdjNGY0RnRlUg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN0tLeHhIUXZiclNrSlZmcy1VUzFWb0pQN2RuX2ExcGlZaWtabFJaQ3pyTHpxTnNhRms3NDNJT0Y2eFkzeFVWM3VMVXhTdTNqNjY4SjJ1SDhDejQtamw2M0RKZWdXYzlsczJ0UkZEV1RXNUtRNndFaEotNzJ1bzh4VHZiUmdjNGY0RnRlUg?oc=5",
-      "source": "Business Insider",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-11-26T17:47:00Z",
-      "collected_at": "2026-11-26T18:33:21Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "e37833aaa219aa77",
-      "title": "Anthropic moves Claude backend from Python to Rust to deliver massive CPU and memory savings",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHlIUEVQbWFIa1lHT2h5aVJ3V3JscHNHOHlJZVFDeE9Jend1VGFNeDVLLWtuZ2dqRzNwR3p5UE5Ob3VWZWdYejBsakJHR0c2VS1DTUt0RXdOWGNQcFowUmM5RDMtZlF3dzJPdDJ4MWN3WlZHZFhBMWdQMWRzaVl5a3RPTWVzZUJCUGJyZzF5TGZOYmFGSFhzZ3ZWcU1sN1Jja0pYNkhhdGZTQ1AtODVxMUdMNm1lX2pSSDZCOEJvUE9scFlBT0JGbDZR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRHlIUEVQbWFIa1lHT2h5aVJ3V3JscHNHOHlJZVFDeE9Jend1VGFNeDVLLWtuZ2dqRzNwR3p5UE5Ob3VWZWdYejBsakJHR0c2VS1DTUt0RXdOWGNQcFowUmM5RDMtZlF3dzJPdDJ4MWN3WlZHZFhBMWdQMWRzaVl5a3RPTWVzZUJCUGJyZzF5TGZOYmFGSFhzZ3ZWcU1sN1Jja0pYNkhhdGZTQ1AtODVxMUdMNm1lX2pSSDZCOEJvUE9scFlBT0JGbDZR?oc=5",
-      "source": "PC Guide",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-11-26T17:27:50Z",
-      "collected_at": "2026-11-26T18:33:21Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "e88183f14038a50c",
-      "title": "Claude Code vs Codex: $8/$40 vs $2/$10 per Million Tokens",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQUFLZF9VVm9ucjJtVXBmaWgydFZHTFUtN3BBSi1ETDFVa0tCdnM4TWpGa3ZKblp5c0ZxT3JiT3FNZjhwZTZEdEpVMEFiX20yRDVQQzAxT1NmUlByNVR1MVphZ1U1cEdVU3lYWUZWWWcwcVBMdTZEaW9QSXBZVzJmSFZ2WnpWZlE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQUFLZF9VVm9ucjJtVXBmaWgydFZHTFUtN3BBSi1ETDFVa0tCdnM4TWpGa3ZKblp5c0ZxT3JiT3FNZjhwZTZEdEpVMEFiX20yRDVQQzAxT1NmUlByNVR1MVphZ1U1cEdVU3lYWUZWWWcwcVBMdTZEaW9QSXBZVzJmSFZ2WnpWZlE?oc=5",
-      "source": "shattered.io",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-11-26T16:34:59Z",
-      "collected_at": "2026-11-27T08:30:32Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
         "claude"
       ],
       "also_covered_by": [],
