@@ -114,44 +114,49 @@ def deduplicate(
     """Return (unique_articles, removed_count). Earlier items win ties, so pass the
     existing archive first to keep its analysis and IDs stable."""
     unique: list[dict[str, Any]] = []
-    by_url: dict[str, dict[str, Any]] = {}
-    by_title: dict[str, dict[str, Any]] = {}
+    # Lookups map a key to a *slot* in `unique`, never to an article object. When a
+    # stronger duplicate replaces the record in a slot, every key keeps pointing at
+    # the live record, so there are no stale references to articles that were removed.
+    by_url: dict[str, int] = {}
+    by_title: dict[str, int] = {}
     removed = 0
 
     for art in articles:
         curl = canonical_url(art["url"])
         ntitle = normalise_title(art.get("title", ""), strip_publisher=art.get("credibility") == "aggregator")
-        match = by_url.get(curl) or (by_title.get(ntitle) if ntitle else None)
-        if match is None:
-            for existing in unique:
+        slot = by_url.get(curl)
+        if slot is None and ntitle:
+            slot = by_title.get(ntitle)
+        if slot is None:
+            for i, existing in enumerate(unique):
                 if existing.get("source") == art.get("source"):
                     continue  # same publisher re-titling is handled by URL/title checks
                 if _within(existing, art, window_hours) and \
                         title_similarity(existing.get("title", ""), art.get("title", "")) >= similarity_threshold:
-                    match = existing
+                    slot = i
                     break
-        if match is None:
+        if slot is None:
             art["canonical_url"] = curl
             unique.append(art)
-            by_url[curl] = art
+            slot = len(unique) - 1
+            by_url[curl] = slot
             if ntitle:
-                by_title[ntitle] = art
+                by_title.setdefault(ntitle, slot)
             continue
 
         removed += 1
+        match = unique[slot]
         # Keep the stronger record as primary (analysed > official > earlier).
-        if _rank(art) < _rank(match) and match.get("canonical_url") != curl:
-            idx = unique.index(match)
-            art["canonical_url"] = curl
-            art.setdefault("also_covered_by", [])
-            _add_coverage(art, match)
-            match.pop("also_covered_by", None)
-            unique[idx] = art
-            by_url[curl] = art
-            by_url[match["canonical_url"]] = art
-            if ntitle:
-                by_title[ntitle] = art
-        elif match.get("canonical_url") != curl:
-            _add_coverage(match, art)
-            by_url[curl] = match
+        if match.get("canonical_url") != curl:
+            if _rank(art) < _rank(match):
+                art["canonical_url"] = curl
+                art["also_covered_by"] = []
+                _add_coverage(art, match)
+                match.pop("also_covered_by", None)
+                unique[slot] = art
+            else:
+                _add_coverage(match, art)
+        by_url[curl] = slot
+        if ntitle:
+            by_title.setdefault(ntitle, slot)
     return unique, removed
