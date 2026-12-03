@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-03T08:30:37Z",
+  "checked_at": "2026-12-03T10:29:45Z",
   "total": 32,
-  "ok": 31,
-  "failed": 1,
+  "ok": 30,
+  "failed": 2,
   "sources": [
     {
       "id": "openai-news",
@@ -190,8 +190,8 @@
       "url": "https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "status_code": 200,
-      "entries": 20,
-      "usable_items": 20,
+      "entries": 52,
+      "usable_items": 52,
       "error": null
     },
     {
@@ -250,19 +250,19 @@
       "url": "https://news.google.com/rss/search?q=HubSpot+announces+OR+HubSpot+launches+OR+HubSpot+AI&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
       "status_code": 200,
-      "entries": 72,
-      "usable_items": 72,
+      "entries": 100,
+      "usable_items": 100,
       "error": null
     },
     {
       "id": "martech-org",
       "name": "MarTech",
       "url": "https://martech.org/feed/",
-      "ok": true,
-      "status_code": 200,
-      "entries": 10,
-      "usable_items": 10,
-      "error": null
+      "ok": false,
+      "status_code": 429,
+      "entries": 0,
+      "usable_items": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://martech.org/feed/"
     },
     {
       "id": "inc42",

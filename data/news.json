@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-03T08:34:01Z",
-    "last_successful_update": "2026-12-03T08:34:01Z",
+    "generated_at": "2026-12-03T10:35:04Z",
+    "last_successful_update": "2026-12-03T10:35:04Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,24 +18,26 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-03T08:30:34Z",
-      "finished_at": "2026-12-03T08:34:01Z",
+      "started_at": "2026-12-03T10:29:42Z",
+      "finished_at": "2026-12-03T10:35:04Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
-      "sources_ok": 31,
-      "sources_failed": 1,
-      "new_articles": 54,
-      "skipped_stale": 2039,
-      "skipped_irrelevant": 180,
+      "sources_ok": 30,
+      "sources_failed": 2,
+      "new_articles": 52,
+      "skipped_stale": 2010,
+      "skipped_irrelevant": 189,
       "invalid_urls": 0,
       "duplicates_merged": 6,
-      "ai_processed": 20,
-      "ai_failed": 0,
+      "ai_processed": 19,
+      "ai_failed": 1,
       "ai_rate_limited": false,
-      "archived_out": 54,
+      "archived_out": 52,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
+        "source:martech-org: HTTPError: 429 Client Error: Too Many Requests for url: https://martech.org/feed/",
+        "ai:37528cf87bf20fa9: ValueError: AI response missing summary or why_it_matters"
       ]
     },
     "ai_enabled": true,
@@ -43,6 +45,159 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "5eda03103f29840c",
+      "title": "Police raid South Korean man's home over threat to Claude AI chatbot",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUtiTHh3SGR5OF90ajZSXzZ3aTh0blBNWWNHQUxXSEh3SXF5ZUxnd3dINjROa3ZFQkdyaldwM2VVV0htZDhvQkxPZFFIZVpVRlljRjBmeV9Fam5lSUtiSmcxOWpKWmVJM0VMWGhVdkNOelgwWXBKSGI4TlpwWWZUQUFvT2EtZGFIWGl0ZkY3MERIYko1c2kydTNhLXJMNjVOQ0VXUC0yRkRnVFZ1Rk1ZZV91MWF5elFGaWhuOA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUtiTHh3SGR5OF90ajZSXzZ3aTh0blBNWWNHQUxXSEh3SXF5ZUxnd3dINjROa3ZFQkdyaldwM2VVV0htZDhvQkxPZFFIZVpVRlljRjBmeV9Fam5lSUtiSmcxOWpKWmVJM0VMWGhVdkNOelgwWXBKSGI4TlpwWWZUQUFvT2EtZGFIWGl0ZkY3MERIYko1c2kydTNhLXJMNjVOQ0VXUC0yRkRnVFZ1Rk1ZZV91MWF5elFGaWhuOA?oc=5",
+      "source": "Euronews.com",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-03T10:08:19Z",
+      "collected_at": "2026-12-03T10:29:42Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "5cb69df3e0e150d9",
+      "title": "Anthropic & AWS: Running Claude on AWS AI Factories",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjRtM2E4eFI3UGFJYVRLSXFDTHhiZHB5YWhReldCcjRtbDhsRllqM212MC0wdGFMaWhTZ25iRTdleUI0TXJyNHliWS02WFVaTkJvX09rYXBUa3pKMVBBQ2UzeFZBaEdtWjExRkNheTR3QlRON1Y1ejI0c1laREwwenVB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjRtM2E4eFI3UGFJYVRLSXFDTHhiZHB5YWhReldCcjRtbDhsRllqM212MC0wdGFMaWhTZ25iRTdleUI0TXJyNHliWS02WFVaTkJvX09rYXBUa3pKMVBBQ2UzeFZBaEdtWjExRkNheTR3QlRON1Y1ejI0c1laREwwenVB?oc=5",
+      "source": "AI Magazine",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-03T10:07:30Z",
+      "collected_at": "2026-12-03T10:29:42Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "db12ee79afba0886",
+      "title": "What happened when an agency gave AI agents access to a credit card to holiday shop",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXNUSVNBdTl0alJGbnA0TDNRNmVhak1rNmJfZVNIVjJ4SjJ0QVZ3bG91VV9xNlNZZkZXWGJoc2pfSmdDRmRJNjk5RWVRUEhUWXZIT2pEdEpaVDQzTWd1OGxLWVdqY05MTHA5ZkpscDUxN3d2VGlaNDlYbDBReE0yMnEzMWplUG5WZWNUOUVwZkdYdER6OHNF?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXNUSVNBdTl0alJGbnA0TDNRNmVhak1rNmJfZVNIVjJ4SjJ0QVZ3bG91VV9xNlNZZkZXWGJoc2pfSmdDRmRJNjk5RWVRUEhUWXZIT2pEdEpaVDQzTWd1OGxLWVdqY05MTHA5ZkpscDUxN3d2VGlaNDlYbDBReE0yMnEzMWplUG5WZWNUOUVwZkdYdER6OHNF?oc=5",
+      "source": "Marketing Brew",
+      "source_id": "marketing-brew",
+      "via": "Google News: Marketing Brew",
+      "credibility": "aggregator",
+      "published_at": "2026-12-03T10:00:00Z",
+      "collected_at": "2026-12-03T10:29:42Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "ai agents"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "86c9ec4ae402b081",
+      "title": "Intentional Claude users report higher well-being, Anthropic study finds",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkdLVUduZndaZGdtcWZub2c2UVRSYmpXRENiYi1sOFhRR3pJX1hnVlY2bldmNHY1czFiOVo1RUFpRGVoZTROSXNfTjR1NmFub2tCZGEyWG9XTWdXLThfQmZObGNOUzBwSy1YMnJfamQxQ0lBSE9mcElpVWtDZDVsd3FYRnV3SEtUY2NrdzVNQXZGeE1sdUQyeFB4WFZMZUtXdERmZVF5bVE4MktmWlUwTFk3d29uSlRWNVdF?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkdLVUduZndaZGdtcWZub2c2UVRSYmpXRENiYi1sOFhRR3pJX1hnVlY2bldmNHY1czFiOVo1RUFpRGVoZTROSXNfTjR1NmFub2tCZGEyWG9XTWdXLThfQmZObGNOUzBwSy1YMnJfamQxQ0lBSE9mcElpVWtDZDVsd3FYRnV3SEtUY2NrdzVNQXZGeE1sdUQyeFB4WFZMZUtXdERmZVF5bVE4MktmWlUwTFk3d29uSlRWNVdF?oc=5",
+      "source": "Anadolu Ajansı",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-03T09:31:02Z",
+      "collected_at": "2026-12-03T10:29:42Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "5a9ebcc60fc287ad",
+      "title": "Anthropic brings Claude to Apple Watch with voice controls",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXVPLUU2b3cwd1ZGQ3k5ZmNwcG1BRkREMEtzLThjdVZxaVJIZkF5Y3lRQ3NQNjR2NVhYMF9BZjlkQ2ZTdjh2THdEeTVSR0UzaGk3T2xnN3BfazVBSGZ5eXhUaWhkMGlsSGVlOWMzcU16RmFOZjBTeXBJOWtQMkJIaVN6NmxqenlJaU9pSVprZVhQQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXVPLUU2b3cwd1ZGQ3k5ZmNwcG1BRkREMEtzLThjdVZxaVJIZkF5Y3lRQ3NQNjR2NVhYMF9BZjlkQ2ZTdjh2THdEeTVSR0UzaGk3T2xnN3BfazVBSGZ5eXhUaWhkMGlsSGVlOWMzcU16RmFOZjBTeXBJOWtQMkJIaVN6NmxqenlJaU9pSVprZVhQQQ?oc=5",
+      "source": "varindia",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-03T09:19:14Z",
+      "collected_at": "2026-12-03T10:29:42Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "ba37bd0b9f749e28",
       "title": "Secret Alchemist raises $6mn as Unilever Ventures and DSG Consumer Partners double down",
@@ -84,6 +239,37 @@
       "credibility": "aggregator",
       "published_at": "2026-12-03T08:08:24Z",
       "collected_at": "2026-12-03T08:30:34Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "India",
+      "region_reason": "Headline references India-specific context (india).",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "agentic",
+        "agentic ai"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "d74fffd3ef444061",
+      "title": "India Agentic AI, MarTech & CX Week News, Insights & Timeline",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQmpWdTZFU0tUd25EQTIxZ3dFRGVDb1hYUFB0V0dqbkZmN2hFSWpNWjRPM3RuS1FZZXVTMHNLY1hhdVdzTGtxOUZ2ak8zbUl2X09CVHNheTJFUGFhZU1JOGlRNFNYek1GaHdXUVExOHZSSmhnTFBtVldua2tpZkQ4a3Nxa2dKS2NBdWxnX3kyMA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQmpWdTZFU0tUd25EQTIxZ3dFRGVDb1hYUFB0V0dqbkZmN2hFSWpNWjRPM3RuS1FZZXVTMHNLY1hhdVdzTGtxOUZ2ak8zbUl2X09CVHNheTJFUGFhZU1JOGlRNFNYek1GaHdXUVExOHZSSmhnTFBtVldua2tpZkQ4a3Nxa2dKS2NBdWxnX3kyMA?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-exchange4media",
+      "via": "Google News: exchange4media",
+      "credibility": "aggregator",
+      "published_at": "2026-12-03T08:08:24Z",
+      "collected_at": "2026-12-03T10:29:42Z",
       "category": "ai",
       "category_label": "AI & Technology",
       "region": "India",
@@ -682,6 +868,37 @@
       "companies": [],
       "topics": [
         "saas"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bea0df168627a33e",
+      "title": "Anthropic Claims Claude Models Have Defeated Two Post-Quantum Encryption Standards",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3ZkZ25yakVxVnlleFk5YllQUVVzVmN2T3JrNVg2NUV3UkdFM1lrNy1iOTlmZThPRWcxUHlMM2tTZ2VnMGU5aFItOG94ZlNvbGhuaVBSblE2TFlFZ3NLWmZ3blBiUl9aMzJTSl9LR3dKd21aSFU3NmVkU3VGQVRCdTBUVVJOOWlnalpzUEpYNlZhUndHc3JVN1Y0M1B6SVkwQWljWTEydHFsMkZYSFU2aHJBOTlqVTZIc2hmMkdjZWphenVO?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3ZkZ25yakVxVnlleFk5YllQUVVzVmN2T3JrNVg2NUV3UkdFM1lrNy1iOTlmZThPRWcxUHlMM2tTZ2VnMGU5aFItOG94ZlNvbGhuaVBSblE2TFlFZ3NLWmZ3blBiUl9aMzJTSl9LR3dKd21aSFU3NmVkU3VGQVRCdTBUVVJOOWlnalpzUEpYNlZhUndHc3JVN1Y0M1B6SVkwQWljWTEydHFsMkZYSFU2aHJBOTlqVTZIc2hmMkdjZWphenVO?oc=5",
+      "source": "CPO Magazine",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-03T02:36:45Z",
+      "collected_at": "2026-12-03T10:29:42Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
       ],
       "also_covered_by": [],
       "url_check": "valid",
@@ -1749,7 +1966,13 @@
         "anthropic",
         "claude"
       ],
-      "also_covered_by": [],
+      "also_covered_by": [
+        {
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QeGF3UnFHaGRKY3NJc2xMWEhVdlZEc3BvTTVsck5oRVB1ZVBJUUZEbEd6WmI4Q1NHUWk3d0gwd1ptdWJ5SjdFVGJpM2lCLXdEQThyaDc1N0xUSzQteEV1YUlWdVRxeUdiazFibkZ0a3pMX3RaU3c?oc=5",
+          "title": "Anthropic Study of 2,000 Users Finds How People Use AI, Not How Much, Shapes Well-Being"
+        }
+      ],
       "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
@@ -1997,6 +2220,36 @@
         "priority_reason": "It highlights a forward-looking shift in SEO strategy for AI agents, though the provided text is an excerpt for an upcoming webinar rather than an immediate platform change.",
         "needs_validation": true,
         "validation_note": "Verify the specific tactics, frameworks, and metrics discussed in the webinar to understand the exact implementation steps recommended by seoClarity."
+      }
+    },
+    {
+      "id": "54da92f37bd72754",
+      "title": "Pyxis buys fellow HubSpot Diamond partner Orange Marketing",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYk5mdm5qeHR6MmZ1TlEteHEya29YakIwYS1uVFhid3J0YzVrSGVNUmNGbWRnRnRwMkEwWWNlQUNUbzR5cldNWmJURE41dG5ZelVlMW5UWUJCZUY2dnVVUnNESWZIMmxCSjNaYWhiUmk4eUJ4MlZEYldvX1dzaFdBSWQwMl9mNTFIX2dqbDlDYVptZGpjZ0xz?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYk5mdm5qeHR6MmZ1TlEteHEya29YakIwYS1uVFhid3J0YzVrSGVNUmNGbWRnRnRwMkEwWWNlQUNUbzR5cldNWmJURE41dG5ZelVlMW5UWUJCZUY2dnVVUnNESWZIMmxCSjNaYWhiUmk4eUJ4MlZEYldvX1dzaFdBSWQwMl9mNTFIX2dqbDlDYVptZGpjZ0xz?oc=5",
+      "source": "Dealroom",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-02T15:12:34Z",
+      "collected_at": "2026-12-03T10:29:42Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -3377,6 +3630,36 @@
       }
     },
     {
+      "id": "6a1c69fd463fbc92",
+      "title": "HubSpot, OpenAI deepen partnership to bring AI tools to SMBs",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeVlacWJVX1ZaVFZSWTdERXQxMFBrVXVDTUxaY3pCMGYxUHJlZ09pYjBOMWNRYWtMQnpwS2FhTHJmcDFGOG9jTzhiOVJSU2d1bTZvR1oydmZKc2twZ3R0WHo1aVhKbVg4Q05fT2IwQ1Q1Q2VMU1Y5azItUEZKVkVhanpzR2dsNURkNG8zQmhsLTFzaExZbHdOVW44bVJ3ZHNELUl3RTMyUERBN3AtN3V0Sw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeVlacWJVX1ZaVFZSWTdERXQxMFBrVXVDTUxaY3pCMGYxUHJlZ09pYjBOMWNRYWtMQnpwS2FhTHJmcDFGOG9jTzhiOVJSU2d1bTZvR1oydmZKc2twZ3R0WHo1aVhKbVg4Q05fT2IwQ1Q1Q2VMU1Y5azItUEZKVkVhanpzR2dsNURkNG8zQmhsLTFzaExZbHdOVW44bVJ3ZHNELUl3RTMyUERBN3AtN3V0Sw?oc=5",
+      "source": "scanx.trade",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-02T07:26:09Z",
+      "collected_at": "2026-12-03T10:29:42Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "31043a24177610a1",
       "title": "Brian Halligan flips HubSpot's resources from web app to agents and pilots credits pricing",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcEZidHhZREVkYm1oNFduSk55ckVDck4wbW84MjBUVnRsVmhfOUR1cktYbEI3V1d6cUhVdzQ2TVJKWkphN2ZNdkp1NjZicW1UXzNaOHdCYTZLZ1poS2lwRV9yMmhWc1hfRWY5UUxnc0dpaHJtaUZvVnlZaGxkbmhiY2ZUMmxIbTd2SXF0dTM2RHRQRHZ1bUw0b2xOelpNVkI5RmczMW1ieF9DX25fY2dOUGVqamVuOTQwbHl3a2d2LVJHUQ?oc=5",
@@ -3756,6 +4039,36 @@
       "topics": [
         "anthropic",
         "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "a6ad5b24953833eb",
+      "title": "HubSpot Inc (096.HA) interactive stock chart",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9waFljdlFJTHVGZ3VkUXMyeU53N1p1Y2JSVHJjQnFLZjlPUnZhV29lMk1NU1R4X1B5N0FTMnJIVWpkWWxqQzYtVzk5N3Q5VXNodnRPNTBGR2pzak1t?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9waFljdlFJTHVGZ3VkUXMyeU53N1p1Y2JSVHJjQnFLZjlPUnZhV29lMk1NU1R4X1B5N0FTMnJIVWpkWWxqQzYtVzk5N3Q5VXNodnRPNTBGR2pzak1t?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-02T04:29:40Z",
+      "collected_at": "2026-12-03T10:29:42Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
       ],
       "also_covered_by": [],
       "url_check": "valid",
@@ -4362,432 +4675,6 @@
         "priority_reason": "It is a high-level enterprise customer story excerpt rather than a direct platform policy or product feature change affecting day-to-day B2B marketing operations.",
         "needs_validation": true,
         "validation_note": "Verify the full OpenAI customer story for GoDaddy to understand the specific metrics, technical implementation details, and capabilities of OpenAI Daybreak beyond the brief excerpt."
-      }
-    },
-    {
-      "id": "f9f78bf750281d1a",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "canonical_url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI News",
-      "source_id": "openai-news",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-02T00:00:00Z",
-      "collected_at": "2026-12-03T08:30:34Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The development involves global AI models and customer stories without any specific regional restriction to India.",
-      "priority": "Low",
-      "priority_score": 6,
-      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "companies": [
-        "Momentic",
-        "OpenAI"
-      ],
-      "topics": [
-        "AI agents",
-        "software testing",
-        "automation",
-        "GPT models"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-03T08:33:14Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "OpenAI News reports that Momentic builds software tests that adapt as products change. The text states that Momentic uses GPT-6.2 Sol and GPT-6 Luna to power agents that test workflows, bug-bash apps, and diagnose failures.",
-        "summary": "Momentic utilizes advanced OpenAI models, specifically GPT-6.2 Sol and GPT-6 Luna, to create autonomous software testing agents. These agents handle workflow testing, application bug-bashing, and failure diagnosis to free up engineering resources. While the text is a short excerpt, it highlights the operational integration of AI models for quality assurance tasks.",
-        "why_it_matters": "For B2B marketing operations and web development teams, reliable digital infrastructure and landing pages are critical for conversion. As AI agents improve at automated testing and diagnosing application failures, marketing technologists can potentially deploy and update web applications, tracking pixels, and CRM integrations faster with fewer technical bottlenecks.",
-        "applications": [
-          "Collaborate with engineering teams to test lead capture forms and conversion funnels using AI-driven testing tools.",
-          "Automate quality assurance checks for landing page deployments ahead of major B2B campaign launches.",
-          "Use intelligent agents to quickly diagnose and fix broken tracking implementations or API data flows between the website and CRM."
-        ],
-        "recommendations": [
-          "Explore AI-powered testing platforms to reduce the time spent manually checking lead generation funnels; likely benefit is faster campaign deployment; consider integration capabilities with existing web stacks.",
-          "Test automated diagnostic tools for tracking and analytics implementations; likely benefit is reduced data loss from broken tracking scripts; ensure technical oversight during initial implementation."
-        ],
-        "priority_reason": "The text is a brief customer story excerpt focused on software engineering rather than direct B2B marketing operations.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article to check for any direct applicability to marketing tech stacks, web analytics testing, or B2B application deployments."
-      }
-    },
-    {
-      "id": "5900b498485cfbb5",
-      "title": "Anthropic Rolls Out Claude App for Apple Watch, Beating OpenAI to the Wrist",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5USV8tQ0dzajJIM09jeTBKdEVhRXlZa09DZEdjaFBjRVZCYU02OGM0TFBtdXlNXzZCTGZzZ2NQMWJ0UU1aaU83QkE1NXlndi1laG04TW9uQnNvZG1oOWR2cm1FSzR3TC11OXg2clc1Nms4NFphTVE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5USV8tQ0dzajJIM09jeTBKdEVhRXlZa09DZEdjaFBjRVZCYU02OGM0TFBtdXlNXzZCTGZzZ2NQMWJ0UU1aaU83QkE1NXlndi1laG04TW9uQnNvZG1oOWR2cm1FSzR3TC11OXg2clc1Nms4NFphTVE?oc=5",
-      "source": "BigGo Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-01T23:55:00Z",
-      "collected_at": "2026-12-02T00:44:25Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "High",
-      "priority_score": 13,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "openai",
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "c0cb571d9c649651",
-      "title": "Anthropic's Dario Amodei calls for AI safety legislation with 5 key features",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUFCNFF5Rk9YTTd3MW1mMFZBbWo4RHoxRE9HdDZnMVBLbFdJUGRfQUVPU0NWYWxVMW1uU3loYUlLQi1zak91aXVTTkFPMnF3bHprQ3hBNTBRY1dRaHFHYjlkT0F6QTB6UkJ4VHB3WEczdTNOYXNvU0s4SU5fWUFGc2NZdnVaUUEwSUVWWg?oc=5",
-      "source": "Mashable",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-01T23:53:35Z",
-      "collected_at": "2026-12-02T00:44:25Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "35decbaeafcb4f87",
-      "title": "SaaS Web Apps Are Dying as Users Move to Claude | Brian Halligan｜MTS",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5T3UtZXJQczhfNHJMMnRsZU82MF9jZ0ZPcC1lSndfVDd0ZVY4TW5ONEM1SGRLazFBTzFJd1RxRDYwc2RocFFuLVRNNmFfTExYMU5weEFRV05vMFkxdHY4?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5T3UtZXJQczhfNHJMMnRsZU82MF9jZ0ZPcC1lSndfVDd0ZVY4TW5ONEM1SGRLazFBTzFJd1RxRDYwc2RocFFuLVRNNmFfTExYMU5weEFRV05vMFkxdHY4?oc=5",
-      "source": "finance.biggo.com",
-      "source_id": "gnews-hubspot",
-      "via": "Google News: HubSpot",
-      "credibility": "aggregator",
-      "published_at": "2026-12-01T23:50:22Z",
-      "collected_at": "2026-12-03T00:30:27Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Low",
-      "priority_score": 3,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "a732dcd9634337a4",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "canonical_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
-      "source": "TechCrunch",
-      "source_id": "techcrunch-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-01T23:25:16Z",
-      "collected_at": "2026-12-02T00:44:25Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The launch of a wearable application by a global AI provider is universally applicable rather than restricted to a specific country.",
-      "priority": "Low",
-      "priority_score": 10,
-      "excerpt": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "companies": [
-        "Apple",
-        "Anthropic"
-      ],
-      "topics": [
-        "AI",
-        "Wearables",
-        "Voice Recognition",
-        "Mobile Applications"
-      ],
-      "also_covered_by": [
-        {
-          "source": "TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2NLMlFfeEFYUWdXci0zUEdlZ3pYSUc4ZjFjNkNxZUV2b1daZlc4WGdaS2RyYVh3Um1QRVVfTTlKUmlqU284ajIxcWhtNnVOX2hOaWRUYVVfZjhmMVpROUJIMldwWVRPQ3Q0ZmpjUXN0Nm1abkk0NWE1bG1iZDEyWXQ5ZllpM19MeEFoY2lZckNUQQ?oc=5",
-          "title": "You can now use Claude by talking to your Apple Watch"
-        }
-      ],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-02T00:44:55Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "TechCrunch reports that a new dedicated Claude app for the Apple Watch allows users to connect with the chatbot through verbal commands. The feed excerpt does not provide further details regarding specific features, enterprise availability, or technical specifications.",
-        "summary": "The development introduces a dedicated Claude application for the Apple Watch, enabling voice-based interaction with the chatbot. Based on the limited text provided, this integration brings conversational AI capabilities directly to wrist-worn devices. Users can reportedly issue simple verbal commands to interact with the AI model on the go.",
-        "why_it_matters": "Voice-activated access to AI assistants on wearable devices indicates a shift towards more immediate, hands-free interaction channels. For B2B professionals, this trend points to increasingly ubiquitous AI accessibility, which may eventually influence how field sales teams or busy executives retrieve CRM summaries, dictate notes, or interact with automated workflows while away from their desks.",
-        "applications": [
-          "Monitor how executives and field teams adopt wearable voice AI for quick information retrieval.",
-          "Consider the future potential of voice-triggered workflow shortcuts as wearable AI ecosystems mature.",
-          "Explore audio-first prompt engineering strategies if voice interaction becomes a primary channel for business users."
-        ],
-        "recommendations": [
-          "Explore Apple Watch integration capabilities; Tool types: Wearable applications and AI assistants; Likely benefit: Faster task execution on the move; Implementation considerations: Requires users to have the specific wearable device and app installed.",
-          "Review existing voice-to-text workflows in sales enablement; Tool types: CRM mobile apps and dictation tools; Likely benefit: Improved data entry speed for field reps; Implementation considerations: Accuracy depends on ambient noise and voice recognition quality.",
-          "Monitor Anthropic's enterprise announcements regarding wearable support; Tool types: Enterprise AI platforms; Likely benefit: Strategic foresight into executive productivity tools; Implementation considerations: Enterprise security policies for wearables must be evaluated."
-        ],
-        "priority_reason": "The short excerpt describes a consumer-facing wearable app release without immediate, actionable impacts on core B2B marketing operations.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article to check for any enterprise features, API access, or B2B use cases associated with the Apple Watch Claude app."
-      }
-    },
-    {
-      "id": "d7b88f43cd69fec2",
-      "title": "An AI chip every 14 seconds: AWS chief details cloud blitz for agentic era",
-      "url": "https://yourstory.com/2026/12/an-ai-chip-every-14-seconds-aws-chief-details-cloud-blitz-for-the-agentic-era",
-      "canonical_url": "https://yourstory.com/2026/12/an-ai-chip-every-14-seconds-aws-chief-details-cloud-blitz-for-the-agentic-era",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-01T23:07:56Z",
-      "collected_at": "2026-12-02T00:44:25Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The developments stem from AWS re:Invent 2026 and address global cloud infrastructure, hardware supply chains, and worldwide enterprise technology deployment.",
-      "priority": "High",
-      "priority_score": 7,
-      "excerpt": "To overcome severe global hardware shortages and power autonomous digital assistants, Amazon Web Services (AWS) is installing an artificial intelligence (AI) chip in its global data centres every 14 seconds, according to AWS chief executive officer Matt Garman. Speaking at AWS re:Invent 2026…",
-      "companies": [
-        "Amazon Web Services",
-        "AWS"
-      ],
-      "topics": [
-        "Agentic AI",
-        "Cloud Infrastructure",
-        "Data Privacy",
-        "Automation Security"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-02T00:45:04Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that AWS chief executive officer Matt Garman stated at AWS re:Invent 2026 that AWS is installing an AI chip in its global data centres every 14 seconds to counter hardware shortages and power autonomous digital assistants. To handle this, AWS pre-ships server chassis ahead of chip fabrication and introduced the AWS Nitro system with Nitro Sandboxes to guarantee data privacy and isolation. Furthermore, AWS launched Greenlight, an automated reasoning service using mathematical logic proofs to enforce business rules on autonomous agents, and AWS Continuum to defend against machine-speed cyber threats.",
-        "summary": "YourStory reports that AWS is accelerating its hardware deployment to address global semiconductor shortages and support the transition to agentic AI workflows. AWS chief executive officer Matt Garman detailed at AWS re:Invent 2026 how the cloud provider pre-ships server infrastructure and installs an AI chip every 14 seconds to manage traffic patterns generated by autonomous software agents acting as super-users. To mitigate enterprise concerns regarding data privacy and unpredictable agent behaviour, AWS introduced Nitro Sandboxes for hardware isolation and Greenlight, an automated reasoning service using mathematical logic proofs. Additionally, AWS launched AWS Continuum to protect enterprise systems against rapid, machine-speed cyber exploitation.",
-        "why_it_matters": "The shift toward agentic AI systems and automated digital assistants changes how B2B marketing automation, CRM workflows, and lead generation tools operate, moving from human-initiated triggers to autonomous loop-based execution. As infrastructure providers like AWS roll out advanced isolation and reasoning engines, B2B marketers must prepare to deploy autonomous agents safely without risking runaway costs or data leaks. Understanding these infrastructure shifts helps marketing operations teams anticipate changes in cloud-hosted CRM stability, execution costs, and security compliance when implementing multi-agent campaign frameworks.",
-        "applications": [
-          "Design and test autonomous lead nurturing agents that operate within secure, isolated runtime environments like AWS Nitro Sandboxes.",
-          "Implement automated reasoning tools equivalent to Greenlight to enforce strict business compliance and prevent non-deterministic errors in automated email and WhatsApp workflows.",
-          "Evaluate cloud-based data isolation guarantees when integrating customer data platforms and CRMs with external LLMs and agentic frameworks.",
-          "Review enterprise security protocols to defend marketing data lakes against automated, machine-speed exploitation windows highlighted by AWS Continuum."
-        ],
-        "recommendations": [
-          "Explore automated reasoning and guardrail tool types to limit errors in high-frequency marketing automation loops, likely benefiting campaign accuracy and budget safety; consider implementation complexities regarding business rule mapping.",
-          "Test isolated sandbox environments for deploying third-party marketing AI agents, improving enterprise data privacy compliance and reducing risk of unauthorised data exposure.",
-          "Audit current cloud infrastructure and CRM data pipelines for machine-speed vulnerability management, preventing automated exploits of marketing databases.",
-          "Review upcoming AWS agentic infrastructure pricing and capacity models to forecast the total cost of ownership for running continuous autonomous lead generation workflows."
-        ],
-        "priority_reason": "It details major infrastructure updates, data privacy mechanisms, and automated reasoning tools from AWS that will directly shape how enterprises deploy autonomous AI agents for B2B operations.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "5b02fcc39c92626f",
-      "title": "Allen Nejah to Keynote India Agentic AI, MarTech & CX Week 2027",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVVlzUmJ5ZURDTlk3d0FkWHNFTEc0MkZSa3A1N1BJbER5Ym5GR1BXYU4wSkhPV2JheTVESlFpR2dBd2hPNk1tbW5Ock9JVWhtY21hR1h6d0FkQkoxVmQzbGloalNfRkFYU3RPSlBtczdPa0kwUmplV3RtblhtVWc0a3V1Z3p6X3Uxd2JQcGF6RjZXeFZWUnR4UUctalBlbDdvaks3RQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVVlzUmJ5ZURDTlk3d0FkWHNFTEc0MkZSa3A1N1BJbER5Ym5GR1BXYU4wSkhPV2JheTVESlFpR2dBd2hPNk1tbW5Ock9JVWhtY21hR1h6d0FkQkoxVmQzbGloalNfRkFYU3RPSlBtczdPa0kwUmplV3RtblhtVWc0a3V1Z3p6X3Uxd2JQcGF6RjZXeFZWUnR4UUctalBlbDdvaks3RQ?oc=5",
-      "source": "EIN News",
-      "source_id": "gnews-india-martech",
-      "via": "Google News India: SaaS & martech",
-      "credibility": "aggregator",
-      "published_at": "2026-12-01T22:39:00Z",
-      "collected_at": "2026-12-02T21:52:11Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "Headline references India-specific context (india).",
-      "priority": "Medium",
-      "priority_score": 8,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "agentic",
-        "agentic ai"
-      ],
-      "also_covered_by": [
-        {
-          "source": "The Des Moines Register",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON1hKVnVDcXJPRFdmbmQ0blJHZUMybllGRU9kUzc1c2lMcGxsakVqNUFKT3FBQVNaa3I1ekdSRHliSzdJdnlaSzJyN3paaFQ0MzIycWxXUEtmR0JET09OUnFWbVB3aEd4V25xUHpqcHoyMG1rMHVXRUV5VU1QVjhwc3VhSmtCOXhkQ2I0bk92Q3JITkZjQmx0OXQ5NzdIeUNNbFBJRGZlWVpsUV90UWZ5MlJFVy1jRExDTVhzaXNIWQ?oc=5",
-          "title": "Allen Nejah to Keynote India Agentic AI, MarTech & CX Week 2027"
-        }
-      ],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "483df7c1cd27b29f",
-      "title": "Sam Altman says what AI can do will ‘totally change’ by end of 2027",
-      "url": "https://yourstory.com/2026/12/sam-altman-says-what-ai-can-do-will-totally-change-by-the-end-of-2027",
-      "canonical_url": "https://yourstory.com/2026/12/sam-altman-says-what-ai-can-do-will-totally-change-by-the-end-of-2027",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-01T22:11:40Z",
-      "collected_at": "2026-12-02T00:44:25Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The announcement stems from a global cloud event (AWS re:Invent) featuring US-headquartered global technology corporations (OpenAI and AWS) without a specific focus on the Indian market.",
-      "priority": "High",
-      "priority_score": 8,
-      "excerpt": "OpenAI chief executive officer Sam Altman expects artificial intelligence (AI) to advance faster in 2027, with the next generation of models helping people achieve things that currently require entire teams and considerably more time. He believes the changes will extend beyond coding into…",
-      "companies": [
-        "OpenAI",
-        "Amazon Web Services",
-        "AWS",
-        "Google",
-        "Anthropic"
-      ],
-      "topics": [
-        "AI models",
-        "cloud infrastructure",
-        "Amazon Bedrock",
-        "marketing operations",
-        "automation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-02T00:45:15Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that OpenAI CEO Sam Altman stated at AWS re:Invent 2026 that AI capabilities will totally change by the end of 2027, enabling individuals and startups to achieve outcomes that currently require entire teams. Altman and AWS CEO Matt Garman also announced the availability of GPT-6 Cyber on Amazon Bedrock, with GPT-6.2 Cyber coming soon, alongside up to $25 million in AWS credits for eligible customers using these cyber models. Additionally, OpenAI and AWS introduced a joint engineering programme to help customers run applications in production on their AWS accounts.",
-        "summary": "OpenAI CEO Sam Altman predicts that rapid advancements in artificial intelligence will fundamentally transform what models can achieve by late 2027, moving beyond coding into complex engineering, technology, and scientific research. Speaking alongside AWS CEO Matt Garman, Altman highlighted that future models will empower lean teams and startups to execute resource-heavy initiatives independently. Concurrently, the companies announced expanded infrastructure integrations, including the availability of GPT-6 Cyber on Amazon Bedrock, upcoming access to GPT-6.2 Cyber, and a $25 million credit incentive. For marketing operations and tech stacks, these developments signal a rapid evolution in enterprise AI deployment capabilities, requiring teams to adapt to increasingly sophisticated automated workflows.",
-        "why_it_matters": "As foundational AI models evolve to handle complex engineering and technical workflows, B2B marketing operations can anticipate more advanced autonomous agents capable of managing sophisticated CRM architecture, predictive analytics, and end-to-end campaign execution without large technical squads. The integration of advanced models like GPT-6 Cyber into enterprise environments such as Amazon Bedrock means marketing technologists must prepare for tighter security, compliance, and infrastructure requirements when deploying proprietary customer data into newer LLMs. Furthermore, the lowering barrier to entry for startups suggests an acceleration in market competition, forcing established B2B players to leverage advanced AI automation simply to maintain operational velocity.",
-        "applications": [
-          "Deploying advanced LLMs via enterprise cloud environments like Amazon Bedrock to automate complex marketing data pipelines and multi-touch attribution analysis",
-          "Utilising AI-driven engineering capabilities to build custom internal marketing tools, lead-scoring algorithms, and CRM integrations without relying on dedicated development teams",
-          "Scaling personalised B2B outreach and WhatsApp automation frameworks using next-generation models that can reason through nuanced prospect behavior",
-          "Evaluating the security and compliance frameworks of newly released cyber-focused models for handling sensitive customer records and lead databases"
-        ],
-        "recommendations": [
-          "Explore Amazon Bedrock integration options to test upcoming OpenAI models safely within existing enterprise cloud boundaries; Tool type: Cloud AI infrastructure; Benefit: Secure model deployment; Implementation consideration: Ensure strict data governance and review credit eligibility terms.",
-          "Audit current marketing operations workflows to identify manual, multi-person tasks that could be automated by advanced reasoning agents by late 2027; Tool type: Workflow automation audit; Benefit: Future-proof resource allocation; Implementation consideration: Focus on data hygiene and API readiness.",
-          "Upskill marketing operations staff in advanced prompt engineering and agentic workflow design; Tool type: Professional development; Benefit: Maximise productivity gains from exponential AI capabilities; Implementation consideration: Prioritise hands-on experimentation with production-ready APIs."
-        ],
-        "priority_reason": "The release of GPT-6 Cyber on enterprise cloud infrastructure and predictions of a total shift in AI capabilities by 2027 directly impact how marketing technologists plan infrastructure, tool adoption, and automation roadmaps.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "201e633232a5d954",
-      "title": "Anthropic PBC (ANT) Wins New Enterprise And Compliance Clients For Claude AI",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXRqaW9jeV9sM2tackRmb0M1OWpPUjlQczBROS1Gdm92dkUzOWtKU21mU1RYLU5OS09qU2M2THZ1TE84RWpuRVpyTWR2cFhnSXVsSzFxMndfeDBjYU1vY21PSklwZWFDYzJMYmRBdnhPbTJDR2xBLWZWUjFNWEtNUFUxLWdIWERXN2sxYUtsZktoTXhkTF9reGVWUG1UQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXRqaW9jeV9sM2tackRmb0M1OWpPUjlQczBROS1Gdm92dkUzOWtKU21mU1RYLU5OS09qU2M2THZ1TE84RWpuRVpyTWR2cFhnSXVsSzFxMndfeDBjYU1vY21PSklwZWFDYzJMYmRBdnhPbTJDR2xBLWZWUjFNWEtNUFUxLWdIWERXN2sxYUtsZktoTXhkTF9reGVWUG1UQQ?oc=5",
-      "source": "Yahoo Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-01T22:10:13Z",
-      "collected_at": "2026-12-02T00:44:25Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "High",
-      "priority_score": 13,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "40a737d535fceb05",
-      "title": "Anthropic advances 50% from its pre-Thanksgiving low (ANT:NASDAQ)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYmhra1V2TGhkMFpOblR1VU9uZk0zWllEdVlCeFozNWhaTlFWVVAyX05DYThTQjZfSFVhT0FWRXJuQ3p2TFVrdmZsT2NveENWbDZHZVBoYjZ4Wm1UQ2JLVGVxOWh4VVJ6a2J6SkttTWU0NHdZU29mb3VRVGNWWkxia2F0cmI0TjM5MnBYNkZ1UEg4eG1ibWl3NExiZGsxQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYmhra1V2TGhkMFpOblR1VU9uZk0zWllEdVlCeFozNWhaTlFWVVAyX05DYThTQjZfSFVhT0FWRXJuQ3p2TFVrdmZsT2NveENWbDZHZVBoYjZ4Wm1UQ2JLVGVxOWh4VVJ6a2J6SkttTWU0NHdZU29mb3VRVGNWWkxia2F0cmI0TjM5MnBYNkZ1UEg4eG1ibWl3NExiZGsxQQ?oc=5",
-      "source": "Seeking Alpha",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-01T21:42:20Z",
-      "collected_at": "2026-12-02T00:44:25Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
       }
     }
   ]
