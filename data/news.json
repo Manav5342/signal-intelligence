@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-05T08:17:23Z",
-    "last_successful_update": "2026-12-05T08:17:23Z",
+    "generated_at": "2026-12-05T08:34:08Z",
+    "last_successful_update": "2026-12-05T08:34:08Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,22 +18,22 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-05T08:13:30Z",
-      "finished_at": "2026-12-05T08:17:23Z",
+      "started_at": "2026-12-05T08:30:30Z",
+      "finished_at": "2026-12-05T08:34:08Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
-      "new_articles": 58,
-      "skipped_stale": 507,
+      "new_articles": 59,
+      "skipped_stale": 595,
       "skipped_irrelevant": 200,
       "invalid_urls": 0,
-      "duplicates_merged": 3,
+      "duplicates_merged": 1,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 57,
+      "archived_out": 59,
       "errors": [
         "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
       ]
@@ -43,6 +43,36 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "a827410e545dfa19",
+      "title": "Copilot Cowork Learns Account-Based Marketing From Dynamics 365 Data",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTzJpN2JnQWdKZTBkMnNSY1J0VjFWNERlbUNwYl9uVFBQSlNjTmJIQ3V6ZmQ5YWo2TDdyek94RlMtQWxUY2pwdEZKSlVGdktVWlFlQm85SGplRXBHQW9xeW1nSF92QkZZRFA0NmhDTGw0dFA4R2lFRjF1OWZDeVRTNmM4R2d2TGtDRjVXSGdGbVh5SS1NQ2ZKakQxVU0tUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTzJpN2JnQWdKZTBkMnNSY1J0VjFWNERlbUNwYl9uVFBQSlNjTmJIQ3V6ZmQ5YWo2TDdyek94RlMtQWxUY2pwdEZKSlVGdktVWlFlQm85SGplRXBHQW9xeW1nSF92QkZZRFA0NmhDTGw0dFA4R2lFRjF1OWZDeVRTNmM4R2d2TGtDRjVXSGdGbVh5SS1NQ2ZKakQxVU0tUQ?oc=5",
+      "source": "CX Today",
+      "source_id": "gnews-b2b",
+      "via": "Google News: B2B marketing",
+      "credibility": "aggregator",
+      "published_at": "2026-12-05T08:25:18Z",
+      "collected_at": "2026-12-05T08:30:30Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "account-based marketing"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "7b34743d6c3f031c",
       "title": "Riemann hypothesis proven, claims Anthropic mathematician",
@@ -185,7 +215,13 @@
       "topics": [
         "dmarc"
       ],
-      "also_covered_by": [],
+      "also_covered_by": [
+        {
+          "source": "The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUHdtQzJFNkdjN1hqcWdIbW9wOGF4Z1dsYmtrRGxjdjd4OS1COXJJUmZQNXNWejlZOVhuQWhHSVVTR1RYc2VGdk5PYW0zeWNUTE9zeXRXT01RbEdBY1NMYjQxLTN4M1BzUWVZVXhWRVNXckhEangxMEZMZVFDdjMtclpQbzJRaDhKR29MQ29nNVJ5ODlESldpQnBUMVpxNDA5VVRuV2YwRlhrTEtoVXNjbXdwZ2ZiWHJKamtPdXM0T0VTWXdrUzFrME1vTdIB0AFBVV95cUxNa2ZTY1g4ZXFGOHNNWUxnNnNfM01UUkNvMVJmVFBydVNCdWZwN0dhREZiQUVGaE5hTkwwYVc2OHlOVWZuUHk0S1RxLVdaM054X3ZjeFVqRGVjU3U4VVFqZlRwWU5UZHhsX0VZYVVUWUthVWstelh2bVdyMzViRVlTeUx2UktqSjk1X1RjOW9scU5OOTkxNkhPbkVyLXQwS0FnaC16T2h0bzlJcGVwTzNUQUxTWEFncWVpZkUxalZMQUJrS3FLWEVoSDYyU0cwcHJQ?oc=5",
+          "title": "PowerDMARC Named Leader in DMARC Software for G2 Winter 2027"
+        }
+      ],
       "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
@@ -384,6 +420,128 @@
       }
     },
     {
+      "id": "988ae98dffedbf1e",
+      "title": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5",
+      "source": "OrcaRouter",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-05T02:15:46Z",
+      "collected_at": "2026-12-05T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "4ba434dfbe804a96",
+      "title": "Anthropic Model 4: Inside the Unreleased Claude at 178.6",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ3ZZNnhQVVIzUlFTNy1EdGVmdWNiTTNlRW1YR0stZmNFcmNGZVh1Q0RMd090V3BJSkx1eEV2QkcwclNKQW1ERjZCTm51ZGx5UzFlbzRiWWVuWnc5bG9tNjJ6Rk9SZzhtek1R?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ3ZZNnhQVVIzUlFTNy1EdGVmdWNiTTNlRW1YR0stZmNFcmNGZVh1Q0RMd090V3BJSkx1eEV2QkcwclNKQW1ERjZCTm51ZGx5UzFlbzRiWWVuWnc5bG9tNjJ6Rk9SZzhtek1R?oc=5",
+      "source": "OrcaRouter",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-05T02:07:56Z",
+      "collected_at": "2026-12-05T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "269e27508f2936ff",
+      "title": "Could $25,000 Invested in Anthropic Help You Retire Early?",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa2xrSHd4N3dmMmlaZ3E2b2lYY0JsY0pTc1ZMTHRpdUJ6TmE3bE4yZW90YkdnanZ6amRGYXNoWTcweF9KN1hvOFpiSTZ1N2NWN2ZhalcwWENUTVRvODBqVXIyQkJuNUxXbXRtTjFTc1ZqbnU1R0otcnRHYkxjT0hfM1RZUEJKel9rZkxxS0U3TXNBZklLWFEzV0xyalowYjNS?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa2xrSHd4N3dmMmlaZ3E2b2lYY0JsY0pTc1ZMTHRpdUJ6TmE3bE4yZW90YkdnanZ6amRGYXNoWTcweF9KN1hvOFpiSTZ1N2NWN2ZhalcwWENUTVRvODBqVXIyQkJuNUxXbXRtTjFTc1ZqbnU1R0otcnRHYkxjT0hfM1RZUEJKel9rZkxxS0U3TXNBZklLWFEzV0xyalowYjNS?oc=5",
+      "source": "The Motley Fool",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-05T00:32:00Z",
+      "collected_at": "2026-12-05T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "5c949410cf3cb8e2",
+      "title": "AWS Brings Anthropic’s Claude Into Customer Data Centers",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWI3MnYzWjQxaEYyZE53aEVRZjIxWXp5dXhzODNVcE90VTBCckdRejhObGdXX1ZjM01WQlM4R3N0VUxqcHBDMUVUbmh3Rm4wQWM1ZERSb3RlNy1lS2NHZUJ6aDczdDNHRG50cVAzemhBZmJkdDNBN2Rwem9yQXRrMnY5NW0waGJOQ2M3TUlNVnVBYWRX?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWI3MnYzWjQxaEYyZE53aEVRZjIxWXp5dXhzODNVcE90VTBCckdRejhObGdXX1ZjM01WQlM4R3N0VUxqcHBDMUVUbmh3Rm4wQWM1ZERSb3RlNy1lS2NHZUJ6aDczdDNHRG50cVAzemhBZmJkdDNBN2Rwem9yQXRrMnY5NW0waGJOQ2M3TUlNVnVBYWRX?oc=5",
+      "source": "The Defiant",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-05T00:15:30Z",
+      "collected_at": "2026-12-05T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "c41741ad761b7662",
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -553,6 +711,66 @@
       "topics": [
         "anthropic"
       ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "7cae776eaa0dec3b",
+      "title": "Anthropic and OpenAI’s AI models are highly vulnerable to Chinese hackers: report",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGZyVW5Uanc4bXBBLVJBalJHZWZTSmkzV0pCLXNSN2dWWE9MeE1iMFR3RzZLdmUxa3Q2RHBhYjl6a0x1NzBvSDBIQmx5Q3FPR0NKcW5FZUtyS0ZMZ2NiU2l3bFV5a1c1MUFpQWhFUVBWNVY0cUdvajJkRTZ2TE40MVRIMUV5VUdXYTJrZHdYczRLLWlIdlpMTU9xMVRaNHZjNnNyMFdJYzBGNjY5LUg0YjVnYmZQN2VGREtR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGZyVW5Uanc4bXBBLVJBalJHZWZTSmkzV0pCLXNSN2dWWE9MeE1iMFR3RzZLdmUxa3Q2RHBhYjl6a0x1NzBvSDBIQmx5Q3FPR0NKcW5FZUtyS0ZMZ2NiU2l3bFV5a1c1MUFpQWhFUVBWNVY0cUdvajJkRTZ2TE40MVRIMUV5VUdXYTJrZHdYczRLLWlIdlpMTU9xMVRaNHZjNnNyMFdJYzBGNjY5LUg0YjVnYmZQN2VGREtR?oc=5",
+      "source": "New York Post",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T23:01:00Z",
+      "collected_at": "2026-12-05T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "openai",
+        "anthropic",
+        "ai models"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "236ec6c03379d277",
+      "title": "Helpful, Honest, and Harmless Robots",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+      "source": "Anthropic Alignment Science Blog",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T22:09:26Z",
+      "collected_at": "2026-12-05T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 4,
+      "excerpt": "",
+      "companies": [],
+      "topics": [],
       "also_covered_by": [],
       "url_check": "valid",
       "classification": "rules",
@@ -4013,386 +4231,6 @@
         "priority_reason": "It highlights a significant shift in how AI visibility is measured, though the excerpt lacks granular tactical steps for immediate campaign execution.",
         "needs_validation": true,
         "validation_note": "Read the full Search Engine Journal article to understand the specific metrics and counting methodologies used by Google, OpenAI, and Microsoft."
-      }
-    },
-    {
-      "id": "cf4c73d79350a6db",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "canonical_url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI News",
-      "source_id": "openai-news",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-03T14:00:00Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The announcement involves global technology companies Intuit and OpenAI without any specific regional restriction to India.",
-      "priority": "Low",
-      "priority_score": 11,
-      "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "companies": [
-        "Intuit",
-        "OpenAI"
-      ],
-      "topics": [
-        "AI",
-        "Security",
-        "Workflows",
-        "Automation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T00:33:48Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "OpenAI News reports that Intuit and OpenAI have built a system called NightFalcon to secure complex workflows. According to the text, NightFalcon combines Intuit's business context with OpenAI's cyber capabilities to automate investigations and guide remediation.",
-        "summary": "Intuit and OpenAI have collaborated to develop NightFalcon, a security solution designed to protect complex workflows by merging business context with advanced cyber capabilities. The system automates investigations and provides guidance for remediation. As a feed excerpt, the text provides limited architectural or operational details regarding the deployment.",
-        "why_it_matters": "For B2B marketers and operations teams managing automated customer journeys and data pipelines, enhanced workflow security and automated incident response reduce operational risk. Understanding how enterprise platforms integrate AI for workflow security highlights the growing convergence between automated business processes and robust cyber defence.",
-        "applications": [
-          "Review enterprise data workflows connected to CRM and marketing automation platforms for potential security vulnerabilities",
-          "Monitor AI-driven workflow security partnerships to benchmark enterprise-grade protection for customer data",
-          "Assess internal protocols for automating security investigations within marketing operations tech stacks"
-        ],
-        "recommendations": [
-          "Explore AI-driven security orchestration tools to protect complex marketing automation workflows; likely benefit is reduced manual oversight; implementation requires strict access controls.",
-          "Test automated incident response frameworks for marketing data pipelines; likely benefit is faster threat remediation; implementation requires cross-functional alignment with IT security.",
-          "Monitor enterprise vendor updates regarding AI safety and workflow governance; likely benefit is proactive compliance; implementation involves regular vendor risk assessments."
-        ],
-        "priority_reason": "The feed excerpt provides high-level news about a security partnership without immediate actionable changes for day-to-day B2B marketing campaigns.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article to understand the technical architecture of NightFalcon, its availability, and whether it impacts third-party developers or enterprise users directly."
-      }
-    },
-    {
-      "id": "62820b412c1173c9",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "source": "Google AI Blog",
-      "source_id": "google-ai-blog",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-03T14:00:00Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The Google AI Blog post covers global holiday trends and product features without geographic restriction.",
-      "priority": "Low",
-      "priority_score": 11,
-      "excerpt": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "companies": [
-        "Google"
-      ],
-      "topics": [
-        "Gemini",
-        "Generative AI",
-        "Holiday Trends",
-        "Prompt Engineering"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T00:34:02Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "The Google AI Blog reports on three holiday trends revealed by Gemini regarding gift shopping, travel plans, and kitchen swaps, accompanied by suggested prompts to try. The published date is December 3, 2026. The provided text is a brief feed excerpt without further specific details.",
-        "summary": "Google AI Blog highlights how Gemini app trends reflect consumer behaviour shifts in 2026 for holiday gift shopping, travel planning, and kitchen swaps. The post provides specific prompts designed to help users interact with Gemini around these themes. While the excerpt is minimal, it points to leveraging AI trend data and prompt engineering for seasonal planning. B2B marketers can interpret this as an example of using consumer intelligence derived from AI platform usage for topical campaign alignment.",
-        "why_it_matters": "Understanding seasonal search and prompt patterns on major AI platforms like Gemini helps B2B marketers anticipate shifting buyer interests and intent during holiday periods. Incorporating AI-driven consumer insights into content and campaign planning ensures greater relevance for seasonal B2B buyer workflows. Analysing these trends can inform how marketers craft conversational AI prompts for market research or campaign ideation.",
-        "applications": [
-          "Use Gemini prompts inspired by seasonal trends to brainstorm B2B end-of-year campaign angles",
-          "Analyze changing professional query patterns during holiday periods to adjust B2B content calendars",
-          "Test generative AI prompts for quick qualitative market research on buyer sentiment",
-          "Incorporate AI trend data into holiday performance reviews and strategic planning decks"
-        ],
-        "recommendations": [
-          "Explore the full Google AI Blog post to review the exact holiday prompts provided; Relevant tool type: Generative AI apps; Likely benefit: Improved prompt engineering skills; Implementation consideration: Adaptation from consumer use cases to B2B contexts is required.",
-          "Test seasonal trend-based prompting within marketing teams; Relevant tool type: LLMs; Likely benefit: Faster campaign ideation; Implementation consideration: Ensure brand alignment before execution.",
-          "Audit historical campaign performance against seasonal AI search shifts; Relevant tool type: Analytics platforms; Likely benefit: Better timing for year-end B2B outreach; Implementation consideration: Requires clean historical data."
-        ],
-        "priority_reason": "The feed text is a high-level consumer-focused excerpt offering limited actionable depth for immediate B2B execution without reading the full source.",
-        "needs_validation": true,
-        "validation_note": "Read the full article on the Google AI Blog to examine the specific trends, data points, and exact Gemini prompts mentioned."
-      }
-    },
-    {
-      "id": "3c27f8e1cec77079",
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "canonical_url": "https://technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
-      "source": "MIT Technology Review",
-      "source_id": "mit-tech-review-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-03T14:00:00Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The article discusses general enterprise AI trends, Gartner predictions, and software design principles without specific focus on the Indian market.",
-      "priority": "Medium",
-      "priority_score": 8,
-      "excerpt": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance…",
-      "companies": [
-        "Gartner",
-        "DevRev"
-      ],
-      "topics": [
-        "AI Autonomy",
-        "Workflow Design",
-        "Customer Service",
-        "Marketing Operations"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T00:34:22Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "MIT Technology Review reports that Gartner predicts AI will resolve 80% of common customer service issues by 2029. Ahmed Bashir, CTO of DevRev, identifies two complementary modes of AI work: teammates (assistive and conversational) and operators (action-oriented and focused on driving outcomes). DevRev outlines a four-level autonomy hierarchy consisting of information retrieval (L1), bounded execution (L2), policy interpretation (L3), and cross-system coordination (L4).",
-        "summary": "MIT Technology Review explores how enterprises determine the boundary between AI assistance and full autonomy, citing insights from DevRev CTO Ahmed Bashir. The article highlights that workflow design requires evaluating whether human-in-the-loop intervention genuinely improves outcomes, rather than treating human oversight as a default safety net. Bashir contrasts conversational AI 'teammates' with outcome-driving AI 'operators' and details a four-level autonomy scale ranging from basic information retrieval to cross-system coordination. Furthermore, the piece notes that moving beyond prompt engineering requires structured frameworks, deliberate goal setting, and careful data context provisioning.",
-        "why_it_matters": "B2B marketers must increasingly balance AI efficiency with risk management when deploying lead generation chatbots, CRM automations, and customer support workflows. Understanding the distinction between AI teammates and operators helps marketing operations teams decide when an AI agent should autonomously execute a task (like updating lead scores or routing campaigns) versus when it should merely assist a human operator. Getting this balance wrong can lead to operational bottlenecks, delayed lead handling, or security missteps in customer data management.",
-        "applications": [
-          "Designing lead qualification chatbots that either guide prospects through preference changes (teammate mode) or automatically update CRM records and trigger follow-up sequences (operator mode).",
-          "Implementing bounded execution (L2 autonomy) for routine database maintenance, such as updating standard contact fields based on verified form submissions.",
-          "Utilizing policy interpretation (L3 autonomy) to assist sales reps by synthesizing customer account data and suggesting tailored pricing tiers or proposal exceptions.",
-          "Structuring marketing automation workflows to consciously determine where human review is mandatory versus where automated execution reduces campaign deployment friction."
-        ],
-        "recommendations": [
-          "Explore frameworks for defining clear operational boundaries for AI agents within your CRM and marketing automation platforms.",
-          "Test tiered autonomy models in customer-facing chat tools to evaluate whether automated execution speeds up response times without degrading lead quality.",
-          "Audit existing data access policies to ensure AI agents have access to concise, relevant context tokens rather than raw, unfiltered enterprise data pools.",
-          "Evaluate your current human-in-the-loop bottlenecks in lead routing and email approval processes to identify tasks where autonomy yields better business outcomes than mandatory manual checks."
-        ],
-        "priority_reason": "It offers strategic perspective on AI workflow design and autonomy levels that will influence future B2B marketing automation and customer service architectures.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "1b35d1ca0f3ff44b",
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "canonical_url": "https://technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
-      "source": "MIT Technology Review",
-      "source_id": "mit-tech-review-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-03T14:00:00Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The article discusses enterprise AI governance generally without focusing specifically on the Indian market.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to…",
-      "companies": [
-        "Mastercard",
-        "MIT Technology Review"
-      ],
-      "topics": [
-        "AI governance",
-        "enterprise AI",
-        "martech compliance",
-        "workflow automation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T00:34:37Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "MIT Technology Review Insights reports on a poll of 250 enterprise leaders across seven industries regarding their AI governance preparedness, vendor requirements, and pre-deployment review processes. Greg Ulrich, chief AI and data officer at Mastercard, is quoted stating that top AI governance programs balance structural thinking with effective communication and negotiation. The custom content piece discusses the necessity of building AI governance into workflows by default rather than as a secondary addition.",
-        "summary": "MIT Technology Review Insights published a custom content piece discussing how enterprises approach AI governance at scale, drawing on a poll of 250 enterprise leaders across seven industries. According to the text, effective AI governance should operate as structural bedrock built into workflows by default rather than bolted-on scaffolding. Mastercard's chief AI and data officer, Greg Ulrich, notes that leading programmes combine structural oversight with stakeholder communication. The reported poll data examines enterprise confidence levels, vendor requirements, and formal pre-launch review rates.",
-        "why_it_matters": "As enterprises increasingly deploy AI across marketing operations, CRM, and customer communications, unstructured AI usage creates compliance and brand risks. Understanding how mature organisations embed governance into workflows helps marketing operations teams establish reliable guardrails for AI-generated copy, automated segmentation, and customer-facing chat tools. Aligning marketing AI usage with enterprise governance expectations prevents regulatory missteps and ensures safer automated lead generation.",
-        "applications": [
-          "Audit current generative AI tools used in email campaign creation and WhatsApp automation against enterprise governance standards.",
-          "Establish pre-deployment review workflows for AI-driven customer segmentation and lead scoring models before they go live.",
-          "Incorporate data privacy and AI governance requirements into vendor evaluations for new marketing technology platforms.",
-          "Collaborate with internal data and AI officers to align marketing automation logic with broader corporate compliance frameworks."
-        ],
-        "recommendations": [
-          "Explore internal enterprise risk and AI governance guidelines; benefit is avoiding compliance breaches; implementation consideration requires consulting legal or data security teams.",
-          "Test automated content review tools for email copy; benefit is maintaining brand safety at scale; implementation consideration involves setting strict prompt parameters.",
-          "Review current martech stack vendor contracts regarding AI data usage; benefit is ensuring data sovereignty; implementation consideration requires procurement involvement.",
-          "Map out all existing customer-facing AI touchpoints in CRM and messaging channels; benefit is achieving full visibility; implementation consideration requires a comprehensive martech audit."
-        ],
-        "priority_reason": "It highlights enterprise strategies for AI governance at scale, which is useful for long-term marketing operations planning but lacks immediate operational deadlines.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "e463b63536166608",
-      "title": "3 B2B demand generation campaign examples and what to measure",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oSzZPQ2o1VmVYX2phOVhwRVh1NENDNGktUjQ2alBYTW1KS2pHaktvSzN2VU1PZkEwdjN4eGFNUEFDN1Z4bUNOdnhZR1RId05DQnJqa0h0WWpRSnRMcUNiaEwzeHQzTmJiT1hZ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oSzZPQ2o1VmVYX2phOVhwRVh1NENDNGktUjQ2alBYTW1KS2pHaktvSzN2VU1PZkEwdjN4eGFNUEFDN1Z4bUNOdnhZR1RId05DQnJqa0h0WWpRSnRMcUNiaEwzeHQzTmJiT1hZ?oc=5",
-      "source": "ContentGrip",
-      "source_id": "gnews-b2b",
-      "via": "Google News: B2B marketing",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T13:30:48Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "b2b",
-        "demand generation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "578e2a2f24d1da41",
-      "title": "How to improve brand visibility in AI search: 8 data-backed content changes to try",
-      "url": "https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search",
-      "canonical_url": "https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search",
-      "source": "HubSpot Blog",
-      "source_id": "hubspot-marketing-blog",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-03T13:30:02Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The developments and search platforms discussed, such as OpenAI and Google, apply globally to digital marketing and search engine behavior.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "So, you did the SEO work. Your pages rank in Google. Your traffic report looks good. Then a prospect turns to AI, and your brand is nowhere to be found. I’ve been there, and it feels like a big digital slap in the face. AI search visibility, or how often your brand is found, cited, or recommended…",
-      "companies": [
-        "HubSpot",
-        "Pew Research Center",
-        "OpenAI",
-        "Microsoft",
-        "Google",
-        "Ahrefs"
-      ],
-      "topics": [
-        "AI Search",
-        "Answer Engine Optimization",
-        "SEO",
-        "Content Strategy",
-        "Crawlability"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T00:34:48Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "HubSpot Blog reports that Pew Research Center found people clicked a traditional search link in only 8% of visits when an AI summary was present, compared to 15% without one. HubSpot also notes that OpenAI runs separate crawlers for ChatGPT search (OAI-SearchBot) and model training (GPTBot), and that Google states there are no additional technical requirements for AI search beyond standard SEO indexation and snippet eligibility. Furthermore, cited data from Ahrefs indicates that AI-cited URLs were 25.7% fresher than standard organic results in its dataset.",
-        "summary": "The article outlines eight data-backed content changes to improve brand visibility in AI-generated search engines, often referred to as Answer Engine Optimization (AEO). The text stresses that while no strategy guarantees a citation, marketers must first ensure technical crawlability across different bots like Google and OpenAI. It then recommends publishing original expertise, leading with direct answers, adding real evidence, maintaining accurate structured data, earning external mentions, answering comparison queries, and frequently refreshing content. Our interpretation is that B2B search visibility strategies must increasingly pivot from traditional keyword rankings to capturing citations and direct mentions inside AI summary interfaces.",
-        "why_it_matters": "As AI-generated summaries dramatically reduce traditional organic click-through rates, B2B marketers risk losing critical top-of-funnel traffic if their brands are omitted from AI answers. Ensuring brand citations in AI responses requires adapting content structure and distribution to align with how large language models source, verify, and reference information.",
-        "applications": [
-          "Restructuring technical robots.txt settings to explicitly allow OpenAI's OAI-SearchBot while managing training data preferences.",
-          "Updating B2B content formats to lead sections with direct, concise answers followed by supporting data and clear headings.",
-          "Publishing original research, proprietary industry data, and firsthand testing that AI engines can extract as authoritative evidence.",
-          "Creating transparent comparison pages and 'best for' guides to capture high-intent queries handled by AI search modes."
-        ],
-        "recommendations": [
-          "Explore AI search tracking tools to audit how often your brand is currently cited in ChatGPT, Copilot, and Google AI summaries. Target tool types: AEO monitoring and brand visibility software.",
-          "Test content restructuring on high-traffic B2B blog posts by adding direct summary answers at the top of each section. Expected benefit: improved likelihood of capturing AI answer snippets.",
-          "Audit technical crawlability across corporate websites and CDNs to ensure OAI-SearchBot and Googlebot are not inadvertently blocked. Implementation consideration: coordinate closely with web development and IT teams.",
-          "Implement a regular schedule for refreshing high-performing content with updated statistics, fresh examples, and recent screenshots. Expected benefit: aligning with freshness signals favored by AI citation algorithms."
-        ],
-        "priority_reason": "It offers actionable tactical adjustments for managing declining traditional click-through rates due to AI search, though many recommendations are correlational rather than guaranteed ranking factors.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "2ca246ff652da64a",
-      "title": "How to install and use Claude Skills right away [2026]",
-      "url": "https://blog.hubspot.com/marketing/use-claude-skills",
-      "canonical_url": "https://blog.hubspot.com/marketing/use-claude-skills",
-      "source": "HubSpot Blog",
-      "source_id": "hubspot-marketing-blog",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-03T13:30:01Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The feature relates to Anthropic's Claude AI application and is not restricted to a specific country market.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "Ever had too much to do, and someone did exactly what you needed help with without being asked? That proactive experience is what Claude Skills can deliver. To install a Claude skill on the web or in the desktop app, click Customize > Skills in the left sidebar, then click the + Add button and…",
-      "companies": [
-        "HubSpot",
-        "Anthropic"
-      ],
-      "topics": [
-        "Claude Skills",
-        "AI automation",
-        "prompt engineering",
-        "martech"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T00:35:03Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "HubSpot Blog reports that Claude Skills are reusable folders of instructions, scripts, and resource files that Claude loads dynamically when a task matches. To install a skill on the web or desktop app, users navigate to Customize > Skills in the left sidebar, click the + Add button, and upload the skill file. The article notes that a skill differs from a connector, where a skill provides a method for completing a task and a connector grants access to external apps and actions like HubSpot CRM records.",
-        "summary": "HubSpot Blog outlines how to install, use, and create Claude Skills across web, desktop, mobile, and Claude Code applications. Claude Skills use a SKILL.md file with YAML frontmatter and a body of instructions, alongside optional scripts, references, and assets. The platform uses progressive disclosure, meaning Claude reads skill descriptions at session start and dynamically loads full instructions when a task matches. The text explains that skills sync to Claude Code and can be invoked either automatically or explicitly.",
-        "why_it_matters": "For B2B marketers, Claude Skills offer a way to standardise repetitive operations like brand voice application, document formatting, and campaign reporting across teams. By encoding specific instructions and asset templates into reusable packages, marketing operations teams can reduce manual prompt engineering and ensure consistent output quality. Understanding the distinction between skills and data connectors helps in architecting secure workflows that interact with CRM data.",
-        "applications": [
-          "Encoding brand voice guidelines and editorial style sheets into a reusable skill package for content creation",
-          "Automating standard B2B reporting formats by including template assets within the skill folder",
-          "Streamlining lead magnet copywriting or email sequence drafting by pre-configuring instructions that Claude triggers automatically",
-          "Standardising code-based tasks or form validation scripts via Claude Code integrations"
-        ],
-        "recommendations": [
-          "Explore creating a basic SKILL.md file for a routine marketing workflow, focusing heavily on a clear description field for progressive disclosure.",
-          "Test installing custom skills via the desktop app or web interface to understand how team members can share predefined presets.",
-          "Evaluate the difference between automatic progressive disclosure and explicit invocation when setting up workflows that interact with sensitive marketing data.",
-          "Review tool settings to ensure code execution is enabled as required for advanced skill functionality."
-        ],
-        "priority_reason": "It provides a practical guide on a new workflow feature for an AI tool widely used in marketing operations, though it is an informational explainer rather than an urgent breaking policy change.",
-        "needs_validation": false,
-        "validation_note": ""
       }
     }
   ]
