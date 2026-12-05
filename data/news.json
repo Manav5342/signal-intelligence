@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-04T17:22:20Z",
-    "last_successful_update": "2026-12-04T17:22:20Z",
+    "generated_at": "2026-12-05T00:34:57Z",
+    "last_successful_update": "2026-12-05T00:34:57Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,16 +18,16 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-04T17:14:03Z",
-      "finished_at": "2026-12-04T17:22:20Z",
+      "started_at": "2026-12-05T00:30:24Z",
+      "finished_at": "2026-12-05T00:34:57Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
       "new_articles": 59,
-      "skipped_stale": 471,
-      "skipped_irrelevant": 203,
+      "skipped_stale": 601,
+      "skipped_irrelevant": 198,
       "invalid_urls": 0,
       "duplicates_merged": 1,
       "ai_processed": 20,
@@ -43,6 +43,418 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "c41741ad761b7662",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "canonical_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-05T00:14:47Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The report concerns OpenAI's global revenue and frontier models without specific focus on the Indian market.",
+      "priority": "Medium",
+      "priority_score": 9,
+      "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "companies": [
+        "OpenAI",
+        "TechCrunch"
+      ],
+      "topics": [
+        "openai",
+        "ai revenue",
+        "frontier models",
+        "martech pricing"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-05T00:30:50Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "TechCrunch reports that OpenAI's annualized revenue reportedly hovers at $50B. The publisher notes that revenue was reportedly stagnant for the quarter, influenced by a billing issue with two new frontier models. Additionally, TechCrunch states that ad revenue may be improving.",
+        "summary": "TechCrunch reports that OpenAI has reached an annualized revenue run rate of approximately $50 billion. However, growth for the quarter appears stagnant due to specific billing complications associated with two newly launched frontier models. Conversely, the company shows potential improvements in its ad revenue streams. As this analysis is based on a feed excerpt, the full financial context and exact mechanics of these changes require deeper examination.",
+        "why_it_matters": "Massive revenue figures and billing issues from a dominant AI provider directly impact the pricing stability and availability of foundational models that power B2B marketing automation and content generation tools. Marketers relying on AI APIs must monitor supplier health, pricing model shifts, and potential feature monetisation like advertising integration. Disruptions in billing or model releases can suddenly alter the cost structure of automated campaigns and conversational workflows.",
+        "applications": [
+          "Audit current enterprise AI tool dependencies and associated API costs to prepare for potential pricing adjustments.",
+          "Monitor AI platform vendors for upcoming advertising placements within conversational interfaces.",
+          "Factor supplier financial stability and model release cadences into long-term marketing technology budgets."
+        ],
+        "recommendations": [
+          "Explore multi-model fallback strategies in automation pipelines; relevant tool types include LLM routers and orchestration platforms; likely benefit is uninterrupted campaign execution during vendor billing or technical outages; implementation considerations include API latency and output consistency.",
+          "Test upcoming ad formats in AI environments cautiously; relevant tool types include conversational ad networks and analytics trackers; likely benefit is early acquisition advantage; implementation considerations include strict brand safety controls and audience fatigue.",
+          "Review current billing arrangements with AI software vendors; relevant tool types include subscription management and spend analytics dashboards; likely benefit is prevention of sudden campaign halts due to billing glitches; implementation considerations include payment redundancy and proactive account monitoring."
+        ],
+        "priority_reason": "While a massive revenue milestone, the excerpt lacks granular detail on specific B2B marketing product changes, making it a background development to track.",
+        "needs_validation": true,
+        "validation_note": "Verify the full TechCrunch article to understand the context behind the billing issues, the identity of the two new frontier models, and the exact nature of the reported ad revenue."
+      }
+    },
+    {
+      "id": "53cdbd4f662e9943",
+      "title": "Claude compute threshold: What Anthropic said",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVRZU195SUQzY2ZWTU9sSDJlbDNjZ1RiWGdUbklnM0lRQjFoRWxfVEVpa2YydFg5OFc5cmdPZkdkLVMyVDJjVTdDaEZFUW4tcWd6RDVWWkdBUGROdDQ5QjZWWGdmNXZPbTBtNU9waktIMkVqRG1CMVFSRFpOc2xkYlBrMzd5aFZZUTdJ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVRZU195SUQzY2ZWTU9sSDJlbDNjZ1RiWGdUbklnM0lRQjFoRWxfVEVpa2YydFg5OFc5cmdPZkdkLVMyVDJjVTdDaEZFUW4tcWd6RDVWWkdBUGROdDQ5QjZWWGdmNXZPbTBtNU9waktIMkVqRG1CMVFSRFpOc2xkYlBrMzd5aFZZUTdJ?oc=5",
+      "source": "NeoTeo",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T23:56:34Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "ea867f900b411618",
+      "title": "OpenAI Proposes Caps on AI Training; Anthropic Pushes Back, Saying Pretraining Loss Alone Would Let More Dangerous Models Through",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dlRfX3RVWkE1UTlGR3E2YlZuYzI1bzJ6OW8zSUtyUUFXQmdKQy16YVp3U3QzUDJoendnSXdJcXMyendqNXYtQWtYTDEtN0ppSmZJVFlGZXhfNHZDbTdyaTFNc3FCY1V3OUxqLWFHU2ZtMkRlMnc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83dlRfX3RVWkE1UTlGR3E2YlZuYzI1bzJ6OW8zSUtyUUFXQmdKQy16YVp3U3QzUDJoendnSXdJcXMyendqNXYtQWtYTDEtN0ppSmZJVFlGZXhfNHZDbTdyaTFNc3FCY1V3OUxqLWFHU2ZtMkRlMnc?oc=5",
+      "source": "BigGo Finance",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T23:55:00Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "openai",
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "de45a64fd55fa7f3",
+      "title": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVI3dWVZZTJIWUd1T25va3lpNloxcWNxVnM3RnBicXpERURGbGZLSHhOSlZ2RUxMbklDYTVKUEEyODN6QWthb3pFQUZHR1VKbGhkeUFvNUlubUhCQlBWZmRTLVFBQUs3YkZSdkRIQ0FtUlIzSG9FNFVlbWtqRW1qMDFQY2xraVBkRVBjQXRSZno4MlprdUxhVU91Zw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVI3dWVZZTJIWUd1T25va3lpNloxcWNxVnM3RnBicXpERURGbGZLSHhOSlZ2RUxMbklDYTVKUEEyODN6QWthb3pFQUZHR1VKbGhkeUFvNUlubUhCQlBWZmRTLVFBQUs3YkZSdkRIQ0FtUlIzSG9FNFVlbWtqRW1qMDFQY2xraVBkRVBjQXRSZno4MlprdUxhVU91Zw?oc=5",
+      "source": "Yahoo Finance",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T23:17:02Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "de4e247179a2241e",
+      "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5",
+      "source": "Business Insider",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T21:45:00Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "4dbdcb474a1ab548",
+      "title": "Anthropic pushes back on OpenAI's loss-based pacing metric",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZmVGpQcjJETUxhSk9MQnBiLTJWU3JyUF9Zd01vYXRBZEZPelktUF9VbkY4LU42U0daZk84SGFzTElKdTQ0RUZfY2U5Wm1vR3RZS3k1V0RfUkhWd0txZVFEWUxRS3NvX0JwVmYtRFdWRFJoVzNKaDVybE85Tm85UDBBWW5pMUNuVzdBSg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWZmVGpQcjJETUxhSk9MQnBiLTJWU3JyUF9Zd01vYXRBZEZPelktUF9VbkY4LU42U0daZk84SGFzTElKdTQ0RUZfY2U5Wm1vR3RZS3k1V0RfUkhWd0txZVFEWUxRS3NvX0JwVmYtRFdWRFJoVzNKaDVybE85Tm85UDBBWW5pMUNuVzdBSg?oc=5",
+      "source": "AI Weekly",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T21:33:24Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "openai",
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bdb348af56dd9c53",
+      "title": "Claude Mythos 5.2 in AWS GovCloud: Who Actually Qualifies",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02MGt2U1MtcTU1MHNINTlSRnFfNFRMV09WRjZqSzFEc1p4eF9yZm1GWjBtaHFwcElfLWljckpibEpXblVHcXpWckhwMWFtcW9oTVRER1d0Y1lrUVd4blhFVW1IeHAtRnZxRUpmU1ltYWFNVWxsbGc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02MGt2U1MtcTU1MHNINTlSRnFfNFRMV09WRjZqSzFEc1p4eF9yZm1GWjBtaHFwcElfLWljckpibEpXblVHcXpWckhwMWFtcW9oTVRER1d0Y1lrUVd4blhFVW1IeHAtRnZxRUpmU1ltYWFNVWxsbGc?oc=5",
+      "source": "OrcaRouter",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T21:16:43Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "de7d49d05233de98",
+      "title": "How to Set Up SPF, DKIM and DMARC for a Startup Before Cold Emails Hit Spam",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUduMHZlek1DakZ5NXMtUmlOM21PMGJLSW9WaHFXb0EyejRwb0xTUFhsRExINDlhYVp6OHh1UVR5LXlhZTNnNFVEXy1TMWdwZ1V0QndvTUF1c1pMeGZOY01JYjJhaTRnVmRmLWlnSk1sOWNoSkxJRnQ5VmM0X21RbTNsTmZ5YXZZN2RQamMyV3FZUVJadGs5Vm5TdGN1RFhaUWlFQg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUduMHZlek1DakZ5NXMtUmlOM21PMGJLSW9WaHFXb0EyejRwb0xTUFhsRExINDlhYVp6OHh1UVR5LXlhZTNnNFVEXy1TMWdwZ1V0QndvTUF1c1pMeGZOY01JYjJhaTRnVmRmLWlnSk1sOWNoSkxJRnQ5VmM0X21RbTNsTmZ5YXZZN2RQamMyV3FZUVJadGs5Vm5TdGN1RFhaUWlFQg?oc=5",
+      "source": "Startup Fortune",
+      "source_id": "gnews-email",
+      "via": "Google News: Email deliverability",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T21:16:02Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "email",
+      "category_label": "Email Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "spf",
+        "dkim",
+        "dmarc"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "de80ce686baebf16",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "canonical_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-04T21:02:42Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The development involves OpenAI and Apollo Research, which operate globally without specific geographic limitation to India.",
+      "priority": "Low",
+      "priority_score": 9,
+      "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "companies": [
+        "OpenAI",
+        "Apollo Research"
+      ],
+      "topics": [
+        "AI Safety",
+        "Independent Evaluation",
+        "Vendor Transparency"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-05T00:31:03Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "TechCrunch reports that OpenAI's pilot program for hosting independent evaluators in its lab is encountering complaints. According to an Apollo Research executive, OpenAI is restricting these independent evaluators.",
+        "summary": "TechCrunch reports that a pilot program by OpenAI to host independent evaluators within its lab is facing friction. An executive from Apollo Research has stated that OpenAI is placing restrictions on these independent evaluators. As the text is only an excerpt, specific details regarding the nature of the restrictions and the evaluation process remain unconfirmed.",
+        "why_it_matters": "For B2B marketers leveraging AI models in workflows, CRM automation, and content generation, the transparency and independence of AI safety evaluations are critical. Restrictions on third-party evaluators can impact trust in enterprise AI reliability, safety guarantees, and compliance with emerging AI regulations.",
+        "applications": [
+          "Monitor enterprise AI vendor transparency reports and independent safety audits more closely",
+          "Review internal governance frameworks for deploying third-party LLMs in marketing automation",
+          "Assess potential compliance and brand risks associated with restricted model evaluation practices"
+        ],
+        "recommendations": [
+          "Explore vendor-neutral AI safety assessments; tool types include third-party auditing frameworks and risk assessment rubrics, with the benefit of ensuring objective safety standards, though requiring manual analysis.",
+          "Test multi-model fallback strategies in martech stacks; tool types include LLM orchestration platforms, with the benefit of mitigating vendor dependency, though requiring engineering resources.",
+          "Review enterprise contracts with AI providers to understand safety evaluation clauses and transparency commitments."
+        ],
+        "priority_reason": "The text is a brief excerpt lacking specific operational details or immediate actionable changes for B2B marketers.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article to understand the specific nature of the restrictions placed on independent evaluators and the full context of the Apollo Research executive's comments."
+      }
+    },
+    {
+      "id": "3bfc76f336ff3e1a",
+      "title": "Your AI Agents Now Follow HubSpot and Google's Playbooks—Most Marketing Teams Haven’t Even Read Them",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWxRYzJOZTFBeENSWEVsaVZOTG5jS3czSHNkYUtsNF9vOEFOR0ZGSVdmd0VrQUR4X0VPbjlGUWpfWjNMU0ZYMkRMa2JWNkhKQ1dCN3pyaEtUSTM5VTdONzNFdWlaWWtlMEhGclFESnpLNUljdlEwQjRSSFJkVHhpVlYwOE5nNW1uOHozMGJQUWM5UG1QVVZCcng2ZzJQSmdnc0VJTXdWWlRtUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWxRYzJOZTFBeENSWEVsaVZOTG5jS3czSHNkYUtsNF9vOEFOR0ZGSVdmd0VrQUR4X0VPbjlGUWpfWjNMU0ZYMkRMa2JWNkhKQ1dCN3pyaEtUSTM5VTdONzNFdWlaWWtlMEhGclFESnpLNUljdlEwQjRSSFJkVHhpVlYwOE5nNW1uOHozMGJQUWM5UG1QVVZCcng2ZzJQSmdnc0VJTXdWWlRtUQ?oc=5",
+      "source": "Inc.com",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T20:22:05Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "c53a9356cd160789",
+      "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+      "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+      "canonical_url": "https://searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094",
+      "source": "Search Engine Journal",
+      "source_id": "search-engine-journal",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-04T18:00:00Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "Google Search Console features are rolled out globally rather than restricted to the Indian market.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out. The post Google’s Generative AI Click Reports In GSC: What You Can Do With This Information appeared first on Search Engine Journal .",
+      "companies": [
+        "Google"
+      ],
+      "topics": [
+        "Google Search Console",
+        "AI Overviews",
+        "Search Analytics",
+        "SEO"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-05T00:31:13Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Search Engine Journal reports that Marie Haynes analysed Google Search Console data to determine which pages earn clicks from AI Overviews and AI Mode. The article discusses how marketers can utilise these specific generative AI click reports. The provided feed text is an excerpt and does not contain specific metrics, dates, or technical configuration steps.",
+        "summary": "Search Engine Journal reports that data is now available in Google Search Console to show which web pages earn clicks specifically from Google's AI Overviews and AI Mode. Based on an analysis by Marie Haynes, this development allows publishers to examine how generative search experiences drive traffic. While the excerpt is brief, it points to the growing need for B2B marketers to monitor non-traditional search clicks. Interpretation suggests this gives teams a clearer view of generative search performance rather than relying on aggregated organic traffic numbers.",
+        "why_it_matters": "Understanding which B2B content pieces attract clicks from AI Overviews helps marketing teams shift optimisation strategies beyond traditional keyword rankings. As Google integrates AI deeper into search result pages, traffic attribution becomes more complex, directly impacting lead generation visibility. Marketers need this data to assess whether their technical content and thought leadership are effectively captured by generative engines.",
+        "applications": [
+          "Audit Google Search Console data to identify which high-intent B2B landing pages currently generate traffic from AI Overviews.",
+          "Compare conversion rates between traditional organic search traffic and traffic originating from Google's generative AI modes.",
+          "Adjust content structures and FAQ formats on technical resource pages to better align with what AI Overviews select and display."
+        ],
+        "recommendations": [
+          "Explore Google Search Console export options; use custom reporting tools to segment AI Overview clicks from standard web clicks, with the benefit of isolating true generative search ROI.",
+          "Audit existing technical documentation and product pages to ensure clarity, using structured data where appropriate to improve eligibility for AI summaries.",
+          "Monitor lead quality and downstream CRM conversion metrics specifically for visitors originating from generative search features to test channel effectiveness."
+        ],
+        "priority_reason": "Understanding AI search traffic attribution is important for organic visibility, but the feed excerpt lacks immediate actionable implementation steps.",
+        "needs_validation": true,
+        "validation_note": "Verify the exact UI path in Google Search Console for accessing Generative AI click reports, along with any specific filter parameters mentioned in the full article."
+      }
+    },
     {
       "id": "e4e4057c3c445824",
       "title": "Dai-ichi Life plans to deploy Anthropic’s Claude Mythos as early as February 2027",
@@ -1168,6 +1580,66 @@
       "companies": [],
       "topics": [
         "acquires"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "5268d78097abfaa4",
+      "title": "Eternal completes acquisition of stake in Mygate",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnQ0eXNIZGlNY082dHVNMGpBM2Z1S3lxQy1HQlFqVzl2eUZLM1Q1aC1SMEswZ053VmVFVFJfQ1R3bFJXaFRGb1QzTk13LWVmVG9CcGg3eXkwOVY4eTNFOTY1NXFHQVlrdm1wcW1sdDhKbVBCTnFhWmVYTHJZUVlzVVota0twTWtyR0JHcW9YYXFBbkFKTXFBdnQ4U0c5NEo2R1BwNWVzdw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnQ0eXNIZGlNY082dHVNMGpBM2Z1S3lxQy1HQlFqVzl2eUZLM1Q1aC1SMEswZ053VmVFVFJfQ1R3bFJXaFRGb1QzTk13LWVmVG9CcGg3eXkwOVY4eTNFOTY1NXFHQVlrdm1wcW1sdDhKbVBCTnFhWmVYTHJZUVlzVVota0twTWtyR0JHcW9YYXFBbkFKTXFBdnQ4U0c5NEo2R1BwNWVzdw?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-exchange4media",
+      "via": "Google News: exchange4media",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T10:49:35Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "Global",
+      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "acquisition"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "2aba1c57542ff6be",
+      "title": "OpenAI, Google and Six Other Tech Giants Urge Urgent Security Upgrade: Here’s Why",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZF9DeDFFVW9QS1hVekhQOGZVY3BMSUZsSHJ6Ung2aU5rbXluQWdtM3BnMEtTNnphNDNCeFRfRnBhekZsSVRISHhTYUpIWkY0T3dSWThBdzc4RXA3Y1lsREdOQlp6aE1Xd1VpaFhyUVZYNUJXeVFjMHRKbjdRTkNQNkR4VnQ0WWJQNUtEc3Y5NGNJWGh2anlKR2tTQ0k3bUxXOFFkVlgwZEcyNlpNdWN4TmxfVHdIcTlrU2Iwb28xOTdMVE1qb2ZoVW1URlMtY2Z6N2c?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZF9DeDFFVW9QS1hVekhQOGZVY3BMSUZsSHJ6Ung2aU5rbXluQWdtM3BnMEtTNnphNDNCeFRfRnBhekZsSVRISHhTYUpIWkY0T3dSWThBdzc4RXA3Y1lsREdOQlp6aE1Xd1VpaFhyUVZYNUJXeVFjMHRKbjdRTkNQNkR4VnQ0WWJQNUtEc3Y5NGNJWGh2anlKR2tTQ0k3bUxXOFFkVlgwZEcyNlpNdWN4TmxfVHdIcTlrU2Iwb28xOTdMVE1qb2ZoVW1URlMtY2Z6N2c?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-exchange4media",
+      "via": "Google News: exchange4media",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T10:32:16Z",
+      "collected_at": "2026-12-05T00:30:24Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "openai"
       ],
       "also_covered_by": [],
       "url_check": "valid",
@@ -4094,568 +4566,6 @@
       "companies": [],
       "topics": [
         "hubspot"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "55bc3b05fed657d2",
-      "title": "How to measure B2B Marketing ROI: Metrics that connect campaigns to business growth",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQR0VjbXhLQnZoRDJMcWVzUEpyQlBIdzJuTFdLdU1qY0s4LTJtY3pETTZZd244NGZjanZMY2h1WWpGNzdka2xwZFo3b2xHVDN2dHg1ckV6S0NDRzlPVmgtVDM1cXNITEJOWTdzblFuR0pWYVlHRVZJQkdYSmgtaEpOam5yT2UzZmR4TThOSzBwZUROYlI1NmpTMjVqTnNkQnlhTU9fVDZLUDBOT2JOQUVHQ1B4d0NYUXZUbktmM0RaZHI3R1BLYjdDSkNWV1RMajdHTERhWTZtanBERV9rWHhPZ055b0NFZkhuS2RFWXlsX1hkWEN3SGptelBKYVEwZ9IB_gFBVV95cUxQR0VjbXhLQnZoRDJMcWVzUEpyQlBIdzJuTFdLdU1qY0s4LTJtY3pETTZZd244NGZjanZMY2h1WWpGNzdka2xwZFo3b2xHVDN2dHg1ckV6S0NDRzlPVmgtVDM1cXNITEJOWTdzblFuR0pWYVlHRVZJQkdYSmgtaEpOam5yT2UzZmR4TThOSzBwZUROYlI1NmpTMjVqTnNkQnlhTU9fVDZLUDBOT2JOQUVHQ1B4d0NYUXZUbktmM0RaZHI3R1BLYjdDSkNWV1RMajdHTERhWTZtanBERV9rWHhPZ055b0NFZkhuS2RFWXlsX1hkWEN3SGptelBKYVEwZw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQR0VjbXhLQnZoRDJMcWVzUEpyQlBIdzJuTFdLdU1qY0s4LTJtY3pETTZZd244NGZjanZMY2h1WWpGNzdka2xwZFo3b2xHVDN2dHg1ckV6S0NDRzlPVmgtVDM1cXNITEJOWTdzblFuR0pWYVlHRVZJQkdYSmgtaEpOam5yT2UzZmR4TThOSzBwZUROYlI1NmpTMjVqTnNkQnlhTU9fVDZLUDBOT2JOQUVHQ1B4d0NYUXZUbktmM0RaZHI3R1BLYjdDSkNWV1RMajdHTERhWTZtanBERV9rWHhPZ055b0NFZkhuS2RFWXlsX1hkWEN3SGptelBKYVEwZ9IB_gFBVV95cUxQR0VjbXhLQnZoRDJMcWVzUEpyQlBIdzJuTFdLdU1qY0s4LTJtY3pETTZZd244NGZjanZMY2h1WWpGNzdka2xwZFo3b2xHVDN2dHg1ckV6S0NDRzlPVmgtVDM1cXNITEJOWTdzblFuR0pWYVlHRVZJQkdYSmgtaEpOam5yT2UzZmR4TThOSzBwZUROYlI1NmpTMjVqTnNkQnlhTU9fVDZLUDBOT2JOQUVHQ1B4d0NYUXZUbktmM0RaZHI3R1BLYjdDSkNWV1RMajdHTERhWTZtanBERV9rWHhPZ055b0NFZkhuS2RFWXlsX1hkWEN3SGptelBKYVEwZw?oc=5",
-      "source": "The Economic Times",
-      "source_id": "gnews-b2b",
-      "via": "Google News: B2B marketing",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T11:18:00Z",
-      "collected_at": "2026-12-04T01:19:52Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "b2b"
-      ],
-      "also_covered_by": [
-        {
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTlZjX1BVMWNiTG9lT0FzZkhqNVAyYXhiVUpLcEdHT0VaQVZJT1l4WV9ZVXFfWTN5RlMyazR3djlzaTFwaWQ4eFg3Si0yczJqcEN5cGZxZ0FFQ0xEYkxOYVVtWXFkMDJ1ZzdUMXhKbmNCMERVZnRoN2ktVzkyY1lLSzBCM19uVWtLeFB6TlBkeU5EYzRnUnJ0cjlzZzNVbERxOXdHcDlSZUFUM1B0MHdnZ3F4TG0ycXIzZzhKbFM3UVRZZ0c1ZkFQNzlXTThlNHJXTlMwSFdKcmdDVFdrZlp1WGc3UEJsYWktNlZuZFFVNXR2MnNCSXpTMdIB_gFBVV95cUxQR0VjbXhLQnZoRDJMcWVzUEpyQlBIdzJuTFdLdU1qY0s4LTJtY3pETTZZd244NGZjanZMY2h1WWpGNzdka2xwZFo3b2xHVDN2dHg1ckV6S0NDRzlPVmgtVDM1cXNITEJOWTdzblFuR0pWYVlHRVZJQkdYSmgtaEpOam5yT2UzZmR4TThOSzBwZUROYlI1NmpTMjVqTnNkQnlhTU9fVDZLUDBOT2JOQUVHQ1B4d0NYUXZUbktmM0RaZHI3R1BLYjdDSkNWV1RMajdHTERhWTZtanBERV9rWHhPZ055b0NFZkhuS2RFWXlsX1hkWEN3SGptelBKYVEwZw?oc=5",
-          "title": "How to measure B2B Marketing ROI: Metrics that connect campaigns to business growth"
-        }
-      ],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "d29a75b70df6fe9f",
-      "title": "Madras HC nudges TVS family towards mediation in Lakshmi Venu's asset dispute",
-      "url": "https://yourstory.com/2026/12/madras-hc-nudges-tvs-family-mediation-lakshmi-venus-asset-dispute",
-      "canonical_url": "https://yourstory.com/2026/12/madras-hc-nudges-tvs-family-mediation-lakshmi-venus-asset-dispute",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-03T11:12:17Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "The development takes place in India involving Indian courts and Indian business families.",
-      "priority": "Low",
-      "priority_score": 6,
-      "excerpt": "The Madras High Court on Thursday urged TVS Motor Company chairman emeritus Venu Srinivasan and his son Sudarshan Venu to explore mediation to resolve an escalating family dispute over the partition of joint family assets, giving the parties time until December 10 to indicate whether they are…",
-      "companies": [
-        "TVS Motor Company",
-        "STPL Trading and Services Private Ltd",
-        "GWC Family Fund Investments"
-      ],
-      "topics": [
-        "corporate governance",
-        "legal dispute",
-        "family business",
-        "enterprise risk"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T01:20:27Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that the Madras High Court has urged TVS Motor Company chairman emeritus Venu Srinivasan and his son Sudarshan Venu to explore mediation in a family asset dispute involving Lakshmi Venu, giving them until December 10 to respond. Lakshmi Venu's counsel flagged a proposed Rs 530.08-crore acquisition of STPL Trading and Services Private Ltd by TVS Motor Company, alleging it could benefit a Singapore-based entity associated with Sudarshan and divert family wealth overseas. The court did not grant interim relief or issue summons at this stage, but indicated it would protect Lakshmi's interests in STPL if any asset transfers occur before the next hearing.",
-        "summary": "The Madras High Court has intervened in a high-profile family asset dispute within the TVS family, advising key stakeholders to consider mediation regarding the partition of joint family properties. The legal proceedings highlight concerns raised by Lakshmi Venu over corporate transactions involving TVS Motor Company and a Singapore-based entity linked to her brother. While the court has not granted immediate interim relief, it has set a deadline of December 10 for the parties to state their stance on mediation and signaled intentions to safeguard disputed interests in the interim.",
-        "why_it_matters": "For B2B marketers and enterprise vendors operating in India, major corporate disputes involving prominent business families like the TVS group can introduce short-term volatility or procurement pauses in connected corporate entities. While this is primarily a legal and governance issue rather than a direct marketing development, B2B account teams managing large manufacturing and automotive accounts should monitor enterprise stability and stakeholder shifts.",
-        "applications": [
-          "Monitor key enterprise accounts and associated subsidiaries for any procurement or leadership delays resulting from ongoing family litigation.",
-          "Review risk assessment frameworks for high-value B2B contracts involving family-promoted conglomerates undergoing ownership restructuring.",
-          "Ensure CRM records accurately reflect corporate governance changes or leadership transitions if legal disputes trigger structural realignments."
-        ],
-        "recommendations": [
-          "Explore account mapping tools to track subsidiary relationships and ownership structures of key enterprise clients, likely benefit: better risk visibility, implementation considerations: cross-reference with corporate registry data.",
-          "Test CRM alert workflows for major enterprise accounts undergoing leadership disputes, likely benefit: proactive outreach management, implementation considerations: align with sales operations teams.",
-          "Review contract compliance and governance clauses for long-term B2B vendor agreements with family-owned enterprises, likely benefit: mitigate payment or delivery risks, implementation considerations: consult legal and sales leadership."
-        ],
-        "priority_reason": "This is a legal dispute involving corporate governance and family assets, which has minimal direct impact on day-to-day B2B marketing operations.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "816490cd88cc674a",
-      "title": "Is AI Execution Risk Altering The Investment Case For HubSpot (HUBS)?",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ3BCWkFGZURkLVVObmt2alBhdmxfVWlCWlVkNk5qU210dzd3OFlnbUlqclA3NS11U2lERThPNFJaT2tPdFE0c094T18wUmRpMllEQ3lCZEp2NmVRa04zWk9TcHRjNVhfb3lwWEdXbmFxbm1TY0lRdUVnX0xBZmlqQ3FBRGpFMkQtVnBfaGl4bUo1el8xU29Fb24tVWNUYUFLX2ZnUkxSUkYteG9zVkVnWkFGbXFqeGlPcjI3RDN4NDJtSnprWURn0gHHAUFVX3lxTE1DcEJaQUZlRGQtVU5ua3ZqUGF2bF9VaUJaVWQ2TmpTbXR3N3c4WWdtSWpyUDc1LXVTaURFOE80UlpPa090UTRzT3hPXzBSZGkyWURDeUJkSnY2ZVFrTjNaT1NwdGM1WF9veXBYR1duYXFubVNjSVF1RWdfTEFmaWpDcUFEakUyRC1WcF9oaXhtSjV6XzFTb0Vvbi1VY1RhQUtfZmdSTFJSRi14b3NWRWdaQUZtcWp4aU9yMjdEM3g0Mm1KemtZRGc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ3BCWkFGZURkLVVObmt2alBhdmxfVWlCWlVkNk5qU210dzd3OFlnbUlqclA3NS11U2lERThPNFJaT2tPdFE0c094T18wUmRpMllEQ3lCZEp2NmVRa04zWk9TcHRjNVhfb3lwWEdXbmFxbm1TY0lRdUVnX0xBZmlqQ3FBRGpFMkQtVnBfaGl4bUo1el8xU29Fb24tVWNUYUFLX2ZnUkxSUkYteG9zVkVnWkFGbXFqeGlPcjI3RDN4NDJtSnprWURn0gHHAUFVX3lxTE1DcEJaQUZlRGQtVU5ua3ZqUGF2bF9VaUJaVWQ2TmpTbXR3N3c4WWdtSWpyUDc1LXVTaURFOE80UlpPa090UTRzT3hPXzBSZGkyWURDeUJkSnY2ZVFrTjNaT1NwdGM1WF9veXBYR1duYXFubVNjSVF1RWdfTEFmaWpDcUFEakUyRC1WcF9oaXhtSjV6XzFTb0Vvbi1VY1RhQUtfZmdSTFJSRi14b3NWRWdaQUZtcWp4aU9yMjdEM3g0Mm1KemtZRGc?oc=5",
-      "source": "Simply Wall St",
-      "source_id": "gnews-hubspot",
-      "via": "Google News: HubSpot",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T11:12:05Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "analytics",
-      "category_label": "Marketing Analytics",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "hubspot"
-      ],
-      "also_covered_by": [
-        {
-          "source": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRHFVdWpmb1M3ZmtoTmR3Yi1ZZWlvZGJlc0RGdXRQMVRrMXN4eEFQRjc3UDJDMXVaSUpBb0VBY2RSeWNoYWhzcTlTdEdEZEVac0RsdWdwWlJ4WkV0Mi1hTC1sZWF2aXBINy1Ra3hCT2NxbWd0UWZ2LTRXMFdULXV1TGhpWjFRenVXczVtZjU5LWVvRHA5LUdKa0o3Z2h1SVc2aDRuR0w0UzJqRHZUQ2RicUE1cWJiLUtVSkd3X01wQncxUdIBxwFBVV95cUxNQ3BCWkFGZURkLVVObmt2alBhdmxfVWlCWlVkNk5qU210dzd3OFlnbUlqclA3NS11U2lERThPNFJaT2tPdFE0c094T18wUmRpMllEQ3lCZEp2NmVRa04zWk9TcHRjNVhfb3lwWEdXbmFxbm1TY0lRdUVnX0xBZmlqQ3FBRGpFMkQtVnBfaGl4bUo1el8xU29Fb24tVWNUYUFLX2ZnUkxSUkYteG9zVkVnWkFGbXFqeGlPcjI3RDN4NDJtSnprWURn?oc=5",
-          "title": "Is AI Execution Risk Altering The Investment Case For HubSpot (HUBS)?"
-        }
-      ],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "6dafb20eac827306",
-      "title": "Meta to limit the reach of unlabelled AI-generated content on Instagram and Facebook",
-      "url": "https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/",
-      "canonical_url": "https://medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook",
-      "source": "MediaNama",
-      "source_id": "medianama",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-03T11:08:49Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The policy update applies globally to Meta platforms Instagram and Facebook.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "“Starting today, we’ll begin making unlabeled realistic AI content and, in some instances, profiles posting such content ineligible to appear in recommendations on Instagram and Facebook,” Meta said in an updated blog post on December 2, 2026. Meta-owned Instagram will restrict the reach of…",
-      "companies": [
-        "Meta",
-        "Instagram",
-        "Facebook",
-        "MediaNama"
-      ],
-      "topics": [
-        "AI disclosure",
-        "Meta algorithm",
-        "content distribution",
-        "social media marketing",
-        "C2PA metadata"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T01:20:38Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "MediaNama reports that Meta is limiting the reach of unlabeled realistic AI-generated content and certain profiles posting it, making them ineligible for recommendations on Instagram and Facebook. Creators who fail to disclose AI use for realistic images, videos, and audio will face reduced distribution, though they can restore recommendation eligibility by adding a disclosure or requesting a review. Meta is also updating Facebook labels to 'AI-generated Page' for pages featuring AI-generated people, and it utilizes industry-standard signals like C2PA and IPTC alongside detection tools to identify unlabeled content.",
-        "summary": "Meta has announced that starting December 2, 2026, it will restrict the algorithmic reach of realistic AI-generated images, videos, and audio on Instagram and Facebook if creators fail to properly label them. Stylised content, cartoons, and minor edits are exempt from these disclosure requirements, and informational labels themselves do not harm distribution. However, because Meta relies on industry-standard signals like C2PA and IPTC as well as automated detection—which the company acknowledges can make mistakes—B2B marketers must be vigilant about metadata management. If detection systems misidentify human-created content or if marketers forget to tag generative assets, organic reach via platform recommendations could drop significantly. This policy shift underscores the growing regulatory and platform pressure for complete transparency in digital media distribution.",
-        "why_it_matters": "For B2B brands utilizing Instagram and Facebook for organic distribution, thought leadership, or creator partnerships, failing to disclose generative AI usage will directly impair reach and audience acquisition. As platforms enforce stricter algorithmic penalties for unlabeled synthetic media, marketing operations must integrate metadata tagging and verification into their publishing workflows. Inaccurate automated detection by Meta could also disrupt campaigns, requiring brands to allocate resources for handling review requests and appeals.",
-        "applications": [
-          "Audit all creative production workflows to ensure team members add mandatory AI disclosures for realistic generative images, audio, and video before publishing.",
-          "Implement standard operating procedures for verifying embedded C2PA and IPTC metadata on all visual assets sourced from agencies or third-party generative tools.",
-          "Monitor Instagram and Facebook page analytics closely following publication to quickly catch and appeal any false-positive AI flags that restrict content reach.",
-          "Update creator partnership and influencer marketing guidelines to mandate compliance with Meta's AI disclosure rules to protect campaign distribution."
-        ],
-        "recommendations": [
-          "Explore digital asset management (DAM) platforms that support automated C2PA and IPTC metadata tagging to ensure all AI signals remain intact.",
-          "Test current creative output against Meta's pre-publication warning systems on Instagram and the Edits app to catch missing disclosure triggers early.",
-          "Establish an internal tracking process to measure the reach of AI-labeled versus non-AI content to evaluate potential algorithmic distribution impacts.",
-          "Review employee training procedures regarding the platform's distinction between minor AI edits and photorealistic generation to prevent accidental non-compliance."
-        ],
-        "priority_reason": "Changes to Meta's recommendation algorithms and AI disclosure enforcement impact organic B2B content distribution strategies.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "cc8aa5d909848214",
-      "title": "Anthropic, OpenAI, Google, Microsoft and others make joint statement on higher digital security standards",
-      "url": "https://yourstory.com/2026/12/anthropic-amazon-openai-google-microsoft-make-joint-statement-on-higher-digital-security-standards",
-      "canonical_url": "https://yourstory.com/2026/12/anthropic-amazon-openai-google-microsoft-make-joint-statement-on-higher-digital-security-standards",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-03T11:04:17Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The development involves US government agencies and major global technology companies, impacting international digital security standards.",
-      "priority": "Medium",
-      "priority_score": 11,
-      "excerpt": "Anthropic, along with seven other American technology companies including Amazon, OpenAI, Google and Microsoft, have made a rare joint statement, supporting the US government’s call for federal operators to migrate to systems that can secure against attacks from future quantum computers. The US…",
-      "companies": [
-        "Anthropic",
-        "Amazon",
-        "OpenAI",
-        "Google",
-        "Microsoft"
-      ],
-      "topics": [
-        "post-quantum cryptography",
-        "data security",
-        "artificial intelligence",
-        "encryption"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T01:20:49Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that Anthropic, Amazon, OpenAI, Google, and Microsoft have issued a joint statement supporting the US government's call to migrate to quantum-resistant cryptography. The NSA recently urged immediate transition to these standards following advances in cryptographic and mathematical research. Additionally, US government agencies warned that the latest frontier AI models can solve previously unsolved mathematical problems, impacting digital security.",
-        "summary": "Major technology firms including Anthropic, OpenAI, Google, and Microsoft have released a joint statement backing US government guidance to adopt post-quantum cryptography standards. This development comes as US agencies warn that frontier AI models can solve complex mathematical problems that threaten existing security systems. While Anthropic recently published theoretical research on lattice cryptography, the companies maintain their commitment to helping organisations transition to secure encryption algorithms.",
-        "why_it_matters": "As frontier AI models and future quantum computing increasingly threaten current encryption standards, B2B marketers must monitor enterprise security shifts. Marketing data, customer personally identifiable information (PII), and proprietary CRM databases will eventually require migration to advanced cryptographic standards. Ensuring vendor compliance with these evolving security protocols will become critical for maintaining data integrity and trust.",
-        "applications": [
-          "Review current data retention and encryption practices across CRM and marketing automation platforms.",
-          "Evaluate marketing technology vendors on their roadmap for adopting post-quantum cryptography.",
-          "Audit data governance policies to protect sensitive customer data from emerging AI-driven cyber threats.",
-          "Coordinate with IT security teams to ensure secure handling of lead data in transit and at rest."
-        ],
-        "recommendations": [
-          "Explore vendor security compliance frameworks; relevant tool types include enterprise CRM and data security platforms, to identify potential encryption vulnerabilities.",
-          "Test API and data transfer protocols with key marketing software providers to confirm alignment with emerging security guidelines.",
-          "Monitor updates from technology partners regarding their transition to National Institute of Standards and Technology post-quantum cryptography standards.",
-          "Conduct internal training on data privacy and security awareness to prevent inadvertent data exposure during technological transitions."
-        ],
-        "priority_reason": "While it signals long-term changes to enterprise data security standards, it does not immediately alter day-to-day B2B marketing campaign operations.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "c5d996505258e337",
-      "title": "Microdrama is content's 'WhatsApp moment': ShareChat's Kartik Patiar",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSVBRQmlvTnpjVnEwTlJfc1RxbFdDNTBEaWJhODh0ZUgzRG9idnl5eGdXc3RUZTl1VnNaWnNiUHV0MHZ6NnhBRm5EVFNGOWNuVkJiSVVEcGVqbFdZcTdyeWpRV0ZNM0VSaWY5dVREX0JMUWVXVnJfcS1iWURPSzA2c1JIZ0FjdlViRUpZOXNBRkJmYWVvclNxR3ExQmRTN2VROEFHTFpTbVBhTDBfVDByV1A0QjR4M05BaE1kUjlR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSVBRQmlvTnpjVnEwTlJfc1RxbFdDNTBEaWJhODh0ZUgzRG9idnl5eGdXc3RUZTl1VnNaWnNiUHV0MHZ6NnhBRm5EVFNGOWNuVkJiSVVEcGVqbFdZcTdyeWpRV0ZNM0VSaWY5dVREX0JMUWVXVnJfcS1iWURPSzA2c1JIZ0FjdlViRUpZOXNBRkJmYWVvclNxR3ExQmRTN2VROEFHTFpTbVBhTDBfVDByV1A0QjR4M05BaE1kUjlR?oc=5",
-      "source": "Exchange4Media",
-      "source_id": "gnews-exchange4media",
-      "via": "Google News: exchange4media",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T10:58:45Z",
-      "collected_at": "2026-12-04T01:19:52Z",
-      "category": "whatsapp",
-      "category_label": "WhatsApp Marketing",
-      "region": "Global",
-      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
-      "priority": "Low",
-      "priority_score": 5,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "whatsapp"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "1e38f09cef6bd22c",
-      "title": "Exclusive: Spinny to raise Rs 50 cr in Series G funding led by SageFund",
-      "url": "https://www.medianama.com/2026/12/223-spinny-raise-series-g-funding-sagefund/",
-      "canonical_url": "https://medianama.com/2026/12/223-spinny-raise-series-g-funding-sagefund",
-      "source": "MediaNama",
-      "source_id": "medianama",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-03T10:30:28Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "The development focuses on an Indian used car marketplace raising funds in rupees, expanding locally, and preparing for an Indian stock market listing.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "Public markets-bound used car marketplace Spinny is raising Rs 50.3 crore (around $5.4 million) in a Series G funding round led by SageFund, with participation from a clutch of angel investors, according to its filings with the Registrar of Companies (RoC). The company’s board issued Series G2, G3…",
-      "companies": [
-        "Spinny",
-        "SageFund",
-        "Tiger Global",
-        "Valuedrive Technologies Pvt Ltd",
-        "GoMechanic",
-        "CarTrade",
-        "OLX",
-        "CarWale"
-      ],
-      "topics": [
-        "Funding",
-        "IPO",
-        "Used Car Marketplace",
-        "Marketing Budget",
-        "India"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T01:21:08Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "MediaNama reports that used car marketplace Spinny is raising Rs 50.3 crore in a Series G funding round led by SageFund, through the issuance of Series G2, G3, and G4 compulsorily convertible preference shares. The tiger Global-backed company intends to deploy the capital for growth, expansion, marketing, and general corporate activities. Spinny has also converted into a public entity named Valuedrive Technologies Ltd as it prepares for an initial public offering.",
-        "summary": "Spinny is raising Rs 50.3 crore in Series G funding led by SageFund to support its growth, expansion, and marketing efforts as it prepares for an initial public offering. The company issued various series of compulsorily convertible preference shares to secure this capital. This funding follows recent strategic moves, including its conversion into a public entity and past acquisitions like GoMechanic. Additionally, market competitors such as Cars24 and CarDekho are also pursuing stock market listings, indicating a broader wave of IPO preparations in the Indian used car sector.",
-        "why_it_matters": "An influx of capital and a push toward an IPO at Spinny typically signals increased investment in brand marketing, customer acquisition, and technology infrastructure. B2B vendors, martech providers, and agency partners servicing high-growth retail marketplaces can anticipate expanded marketing budgets and new RFPs for performance campaigns and CRM tooling. Furthermore, as Spinny scales towards public markets, governance, data accuracy, and marketing attribution will become critical focus areas for their internal operations.",
-        "applications": [
-          "Pitch enterprise martech solutions or customer data platforms to support Spinny's scaling customer acquisition funnel.",
-          "Target Spinny's marketing leadership for high-volume CRM, WhatsApp automation, and retention campaign services as they expand budgets.",
-          "Monitor marketing and ad spend strategies around Spinny's upcoming IPO activities for benchmark data in the Indian high-growth retail sector.",
-          "Explore strategic partnership opportunities leveraging Spinny's ecosystem, similar to their past integration with CarTrade."
-        ],
-        "recommendations": [
-          "Explore pitching targeted retention and lifecycle marketing tools; relevant tool types include customer engagement platforms and WhatsApp automation tools to improve post-purchase repeat business, with the likely benefit of lowering blended customer acquisition costs.",
-          "Audit existing B2B service offerings to ensure compliance and robust reporting standards, which aligns with the governance needs of an IPO-bound entity.",
-          "Monitor official filings and announcements from Spinny to time outreach campaigns around their actual deployment of marketing funds.",
-          "Assess competitive positioning against rival platforms like Cars24 and CarDekho that are similarly scaling up marketing operations for public listings."
-        ],
-        "priority_reason": "It represents a notable capital raise and IPO preparation by a major Indian platform, which may unlock regional B2B marketing budgets and partnership opportunities.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "d9435a13fb33ad5b",
-      "title": "Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn",
-      "url": "https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/",
-      "canonical_url": "https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-03T10:26:45Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "India",
-      "region_reason": "The development involves a Bengaluru-based Indian startup raising funds, with participation targeting the Indian gaming and entertainment ecosystem.",
-      "priority": "Low",
-      "priority_score": 11,
-      "excerpt": "Gaming startup MetaMob Studios, founded by former Nazara Technologies and Absolute Sports executives, has raised $5.7 Mn (about ₹53 Cr) in a seed funding round led by MIXI Global Investments. The round also saw participation from venture capital firm Chimera VC and angel investors Avik Ashar…",
-      "companies": [
-        "MetaMob Studios",
-        "Nazara Technologies",
-        "Absolute Sports",
-        "Sportskeeda",
-        "MIXI Global Investments",
-        "Chimera VC",
-        "Matrix Partners",
-        "Z47"
-      ],
-      "topics": [
-        "Gaming Startup",
-        "Seed Funding",
-        "User-Generated Content",
-        "Live Operations",
-        "Venture Investment"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T01:21:22Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that Bengaluru-based gaming startup MetaMob Studios has raised $5.7 Mn (about ₹53 Cr) in a seed funding round led by MIXI Global Investments. The round included participation from Chimera VC and angel investors such as Avik Ashar and Devarsh Saraf. Founded in 2026 by former Nazara Technologies and Absolute Sports executives Saikat Mondal, Ajay Pratap Singh, and Anirudh Kumar, the startup plans to use the capital to build operations and expand across user-generated content (UGC) gaming platforms.",
-        "summary": "MetaMob Studios secured $5.7 Mn in seed funding led by MIXI Global Investments to scale its operations within user-generated content (UGC) gaming platforms. Founded by industry veterans from Nazara Technologies and Absolute Sports, the Bengaluru-based startup aims to develop original games and acquire existing titles created by third-party developers. Their business model pairs game creation with live operations, product management, and analytics to turn creator-led titles into sustainable businesses. While its games are not yet launched, the startup plans to leverage its founders' extensive background in gaming M&A, strategy, and venture investing to capture the growing UGC market.",
-        "why_it_matters": "For B2B marketers and analysts tracking the Indian gaming and digital entertainment ecosystem, this funding highlights increasing investor appetite for structured monetization and live-operations models around user-generated content. As platforms shift towards creator-driven engagement, brands looking at in-game advertising, sponsorships, or developer tool integrations will find emerging partnership opportunities with professionalized studios managing these UGC ecosystems.",
-        "applications": [
-          "Identify MetaMob Studios and similar UGC-focused gaming startups as potential partners for brand integrations or in-game advertising campaigns once their titles launch.",
-          "Monitor investor backing patterns by firms like MIXI Global Investments to spot emerging segments within the Indian digital entertainment and gaming martech landscape.",
-          "Analyze how professionalized live-operations and analytics models are applied to creator-driven platforms to benchmark community engagement strategies for digital products."
-        ],
-        "recommendations": [
-          "Explore tracking platforms that monitor Indian gaming startup funding rounds to identify early-stage partnership opportunities; relevant tool types include venture funding databases and market intelligence platforms.",
-          "Test relationship-building with newly funded gaming studios to offer B2B marketing, analytics, or community management services; the likely benefit is securing early-mover advantage for future ad inventory.",
-          "Monitor the execution of MetaMob's hybrid model of game acquisition and live operations to assess best practices in digital community management; implementation consideration involves aligning outreach with the startup's operational rollout timelines."
-        ],
-        "priority_reason": "While interesting for the Indian gaming ecosystem, the startup has not yet launched products, offering no immediate operational changes for B2B marketers.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "5eda03103f29840c",
-      "title": "Police raid South Korean man's home over threat to Claude AI chatbot",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUtiTHh3SGR5OF90ajZSXzZ3aTh0blBNWWNHQUxXSEh3SXF5ZUxnd3dINjROa3ZFQkdyaldwM2VVV0htZDhvQkxPZFFIZVpVRlljRjBmeV9Fam5lSUtiSmcxOWpKWmVJM0VMWGhVdkNOelgwWXBKSGI4TlpwWWZUQUFvT2EtZGFIWGl0ZkY3MERIYko1c2kydTNhLXJMNjVOQ0VXUC0yRkRnVFZ1Rk1ZZV91MWF5elFGaWhuOA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUtiTHh3SGR5OF90ajZSXzZ3aTh0blBNWWNHQUxXSEh3SXF5ZUxnd3dINjROa3ZFQkdyaldwM2VVV0htZDhvQkxPZFFIZVpVRlljRjBmeV9Fam5lSUtiSmcxOWpKWmVJM0VMWGhVdkNOelgwWXBKSGI4TlpwWWZUQUFvT2EtZGFIWGl0ZkY3MERIYko1c2kydTNhLXJMNjVOQ0VXUC0yRkRnVFZ1Rk1ZZV91MWF5elFGaWhuOA?oc=5",
-      "source": "Euronews.com",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T10:08:19Z",
-      "collected_at": "2026-12-03T10:29:42Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "5cb69df3e0e150d9",
-      "title": "Anthropic & AWS: Running Claude on AWS AI Factories",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjRtM2E4eFI3UGFJYVRLSXFDTHhiZHB5YWhReldCcjRtbDhsRllqM212MC0wdGFMaWhTZ25iRTdleUI0TXJyNHliWS02WFVaTkJvX09rYXBUa3pKMVBBQ2UzeFZBaEdtWjExRkNheTR3QlRON1Y1ejI0c1laREwwenVB?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVjRtM2E4eFI3UGFJYVRLSXFDTHhiZHB5YWhReldCcjRtbDhsRllqM212MC0wdGFMaWhTZ25iRTdleUI0TXJyNHliWS02WFVaTkJvX09rYXBUa3pKMVBBQ2UzeFZBaEdtWjExRkNheTR3QlRON1Y1ejI0c1laREwwenVB?oc=5",
-      "source": "AI Magazine",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T10:07:30Z",
-      "collected_at": "2026-12-03T10:29:42Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "db12ee79afba0886",
-      "title": "What happened when an agency gave AI agents access to a credit card to holiday shop",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXNUSVNBdTl0alJGbnA0TDNRNmVhak1rNmJfZVNIVjJ4SjJ0QVZ3bG91VV9xNlNZZkZXWGJoc2pfSmdDRmRJNjk5RWVRUEhUWXZIT2pEdEpaVDQzTWd1OGxLWVdqY05MTHA5ZkpscDUxN3d2VGlaNDlYbDBReE0yMnEzMWplUG5WZWNUOUVwZkdYdER6OHNF?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXNUSVNBdTl0alJGbnA0TDNRNmVhak1rNmJfZVNIVjJ4SjJ0QVZ3bG91VV9xNlNZZkZXWGJoc2pfSmdDRmRJNjk5RWVRUEhUWXZIT2pEdEpaVDQzTWd1OGxLWVdqY05MTHA5ZkpscDUxN3d2VGlaNDlYbDBReE0yMnEzMWplUG5WZWNUOUVwZkdYdER6OHNF?oc=5",
-      "source": "Marketing Brew",
-      "source_id": "marketing-brew",
-      "via": "Google News: Marketing Brew",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T10:00:00Z",
-      "collected_at": "2026-12-03T10:29:42Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Low",
-      "priority_score": 5,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "ai agents"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "86c9ec4ae402b081",
-      "title": "Intentional Claude users report higher well-being, Anthropic study finds",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkdLVUduZndaZGdtcWZub2c2UVRSYmpXRENiYi1sOFhRR3pJX1hnVlY2bldmNHY1czFiOVo1RUFpRGVoZTROSXNfTjR1NmFub2tCZGEyWG9XTWdXLThfQmZObGNOUzBwSy1YMnJfamQxQ0lBSE9mcElpVWtDZDVsd3FYRnV3SEtUY2NrdzVNQXZGeE1sdUQyeFB4WFZMZUtXdERmZVF5bVE4MktmWlUwTFk3d29uSlRWNVdF?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkdLVUduZndaZGdtcWZub2c2UVRSYmpXRENiYi1sOFhRR3pJX1hnVlY2bldmNHY1czFiOVo1RUFpRGVoZTROSXNfTjR1NmFub2tCZGEyWG9XTWdXLThfQmZObGNOUzBwSy1YMnJfamQxQ0lBSE9mcElpVWtDZDVsd3FYRnV3SEtUY2NrdzVNQXZGeE1sdUQyeFB4WFZMZUtXdERmZVF5bVE4MktmWlUwTFk3d29uSlRWNVdF?oc=5",
-      "source": "Anadolu Ajansı",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T09:31:02Z",
-      "collected_at": "2026-12-03T10:29:42Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "5a9ebcc60fc287ad",
-      "title": "Anthropic brings Claude to Apple Watch with voice controls",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXVPLUU2b3cwd1ZGQ3k5ZmNwcG1BRkREMEtzLThjdVZxaVJIZkF5Y3lRQ3NQNjR2NVhYMF9BZjlkQ2ZTdjh2THdEeTVSR0UzaGk3T2xnN3BfazVBSGZ5eXhUaWhkMGlsSGVlOWMzcU16RmFOZjBTeXBJOWtQMkJIaVN6NmxqenlJaU9pSVprZVhQQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXVPLUU2b3cwd1ZGQ3k5ZmNwcG1BRkREMEtzLThjdVZxaVJIZkF5Y3lRQ3NQNjR2NVhYMF9BZjlkQ2ZTdjh2THdEeTVSR0UzaGk3T2xnN3BfazVBSGZ5eXhUaWhkMGlsSGVlOWMzcU16RmFOZjBTeXBJOWtQMkJIaVN6NmxqenlJaU9pSVprZVhQQQ?oc=5",
-      "source": "varindia",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T09:19:14Z",
-      "collected_at": "2026-12-03T10:29:42Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
       ],
       "also_covered_by": [],
       "url_check": "valid",
