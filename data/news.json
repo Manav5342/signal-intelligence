@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-06T00:33:42Z",
-    "last_successful_update": "2026-12-06T00:33:42Z",
+    "generated_at": "2026-12-06T08:01:35Z",
+    "last_successful_update": "2026-12-06T08:01:35Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,22 +18,22 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-06T00:30:26Z",
-      "finished_at": "2026-12-06T00:33:42Z",
+      "started_at": "2026-12-06T07:58:04Z",
+      "finished_at": "2026-12-06T08:01:35Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
       "new_articles": 59,
-      "skipped_stale": 591,
+      "skipped_stale": 589,
       "skipped_irrelevant": 202,
       "invalid_urls": 0,
-      "duplicates_merged": 2,
+      "duplicates_merged": 1,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 58,
+      "archived_out": 59,
       "errors": [
         "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
       ]
@@ -43,6 +43,132 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "f0fffa57881db223",
+      "title": "Rocket Crash: Reality Check For India’s AI Dream",
+      "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/",
+      "canonical_url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-06T05:30:08Z",
+      "collected_at": "2026-12-06T07:58:04Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "The development focuses on an Indian AI startup based in Surat and the broader Indian technology and venture capital ecosystem.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Five months is a long time in the world of AI. Long enough to build a product, acquire a million users, command a solid valuation in a future funding round from marquee investors and fade into oblivion. That’s pretty much the story of Rocket, a vibe-coding platform that in June this year had the…",
+      "companies": [
+        "Rocket",
+        "DhiWise",
+        "Inc42",
+        "Accel",
+        "Together Fund",
+        "Salesforce Ventures",
+        "Deloitte",
+        "EY"
+      ],
+      "topics": [
+        "AI startups",
+        "vibe-coding",
+        "startup shutdown",
+        "financial due diligence",
+        "martech vendor risk"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-06T07:58:27Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that vibe-coding platform Rocket (formerly DhiWise) is winding down operations by December 31 following a failed funding round and a crisis of confidence. Financial due diligence by EY reportedly flagged discrepancies in Rocket's books regarding its ARR, though the startup has denied financial irregularities and cited a medical emergency involving its CEO as the reason for the failed round. Deloitte is reportedly in talks to acquihire around 50 of its employees along with IT assets.",
+        "summary": "Rocket, an AI-powered app development startup backed by Accel, Together Fund, and Salesforce Ventures, is shutting down after failing to secure a $60 Mn investment at a $500 Mn valuation. While prospective investors and due diligence reports allegedly questioned the startup's reported ARR and financial metrics, Rocket blamed its collapse on the CEO's critical medical emergency and subsequent inability to continue operations. The swift collapse highlights broader ecosystem concerns regarding sustainable product-market fit and financial governance among fast-growing AI-native SaaS companies.",
+        "why_it_matters": "For B2B marketing and tech buyers, the sudden collapse of a major vendor underscores the critical need for robust financial and operational due diligence when selecting AI-native SaaS tools. It highlights the risk of vendor lock-in or sudden service discontinuation with high-growth startups that scale faster than their underlying revenue or governance supports.",
+        "applications": [
+          "Conducting risk assessments and viability checks on early-stage AI vendor dependencies in the marketing tech stack",
+          "Reviewing vendor stability clauses and data migration escape plans within current martech contracts",
+          "Evaluating self-hosted or multi-vendor alternatives to mitigate reliance on single high-risk AI startups",
+          "Auditing internal processes for verifying third-party software vendor credentials and financial backing"
+        ],
+        "recommendations": [
+          "Explore vendor financial health and backing before committing to long-term enterprise SaaS contracts",
+          "Utilize software escrow and data export tool types to safeguard campaign assets against sudden vendor closures",
+          "Assess the likely benefit of diversifying tech stacks to avoid over-reliance on single-point AI automation tools",
+          "Implement governance checks when evaluating new martech vendors to ensure transparent metric reporting"
+        ],
+        "priority_reason": "It serves as a significant cautionary tale for B2B marketers relying on high-flying AI startup vendors, though it does not directly alter day-to-day campaign mechanics.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "d302d92175cc1533",
+      "title": "PowerDMARC releases Ghana DMARC & SMTA-STS Adoption Report 2026",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMEZsM1Q0OXNHaTdtSTZfeE5fVm15Wm1tbno4bE05bjItSjAyYkRhNDNzSXlOcFY4MHlHVzBZTVdUMkRvZ3RJTU9XUTJLOFV5QVB0a3JLWFFidlNtMzFKYnRYc01DUWdiOWVoSTM1QlN0NGJvMC1oTDVXRF9nY09tT0tITU53dW9tSWo3OWZObHl5YVdNY1NJQllkMmZzRnRtSS00dzItcEp4WmQwQmJsdVhsQU9vZUJKYVVlXzJpS3RmS3dxWXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMEZsM1Q0OXNHaTdtSTZfeE5fVm15Wm1tbno4bE05bjItSjAyYkRhNDNzSXlOcFY4MHlHVzBZTVdUMkRvZ3RJTU9XUTJLOFV5QVB0a3JLWFFidlNtMzFKYnRYc01DUWdiOWVoSTM1QlN0NGJvMC1oTDVXRF9nY09tT0tITU53dW9tSWo3OWZObHl5YVdNY1NJQllkMmZzRnRtSS00dzItcEp4WmQwQmJsdVhsQU9vZUJKYVVlXzJpS3RmS3dxWXc?oc=5",
+      "source": "GhanaWeb",
+      "source_id": "gnews-email",
+      "via": "Google News: Email deliverability",
+      "credibility": "aggregator",
+      "published_at": "2026-12-06T02:06:05Z",
+      "collected_at": "2026-12-06T07:58:04Z",
+      "category": "email",
+      "category_label": "Email Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "dmarc"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "3ff334a9933383ca",
+      "title": "OpenAI Growth Slowdown Helps Anthropic, Kantrowitz Says",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSldqTlJESzBaQVpBc1BSUWxKb3JrMFpOcWVvYkpoYWlaclNNWWx4SnQ1bGs2YUZYbFpaRlJ1S1l6SnZwdnNDQUJtSEtjUndUNTcyUF9UZTZDWmxDX2RqbXlYUDBWWWFuQkthcld2X1VFcWVONGpJeGtaUVpISGlVRHpyNkpjMjdGUnFaZWdHS0JjSFZQWlNEOQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSldqTlJESzBaQVpBc1BSUWxKb3JrMFpOcWVvYkpoYWlaclNNWWx4SnQ1bGs2YUZYbFpaRlJ1S1l6SnZwdnNDQUJtSEtjUndUNTcyUF9UZTZDWmxDX2RqbXlYUDBWWWFuQkthcld2X1VFcWVONGpJeGtaUVpISGlVRHpyNkpjMjdGUnFaZWdHS0JjSFZQWlNEOQ?oc=5",
+      "source": "shattered.io",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-06T01:52:25Z",
+      "collected_at": "2026-12-06T07:58:04Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "openai",
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "1d12afee35d0877e",
       "title": "I connected Claude with these apps; my Android phone became smarter overnight",
@@ -1333,6 +1459,37 @@
       }
     },
     {
+      "id": "adeac2a013d4e39f",
+      "title": "Anthropic Shares Claude Loss Data to Inform AI Speed Limits",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0RySG5XVzAwS0dmQjFnMHAwaG9oQUlMV0QtRlhzT1h5LWVBNDUzUlBkRXpQdTdmWFJJUFd3enJYc1V3eEFIWmtfRXppT2M0Z0tqNG1pMmktYkwzeXJ0d1JBckwtLUhjdmJnV2RPTEVfQ0pFa2dacmFfanJWWjdwNDJUTEk4R2RVT3pxaXBDSXBjYTE5ZWNyaw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0RySG5XVzAwS0dmQjFnMHAwaG9oQUlMV0QtRlhzT1h5LWVBNDUzUlBkRXpQdTdmWFJJUFd3enJYc1V3eEFIWmtfRXppT2M0Z0tqNG1pMmktYkwzeXJ0d1JBckwtLUhjdmJnV2RPTEVfQ0pFa2dacmFfanJWWjdwNDJUTEk4R2RVT3pxaXBDSXBjYTE5ZWNyaw?oc=5",
+      "source": "The Defiant",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T23:03:36Z",
+      "collected_at": "2026-12-06T07:58:04Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "7cae776eaa0dec3b",
       "title": "Anthropic and OpenAI’s AI models are highly vulnerable to Chinese hackers: report",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcGZyVW5Uanc4bXBBLVJBalJHZWZTSmkzV0pCLXNSN2dWWE9MeE1iMFR3RzZLdmUxa3Q2RHBhYjl6a0x1NzBvSDBIQmx5Q3FPR0NKcW5FZUtyS0ZMZ2NiU2l3bFV5a1c1MUFpQWhFUVBWNVY0cUdvajJkRTZ2TE40MVRIMUV5VUdXYTJrZHdYczRLLWlIdlpMTU9xMVRaNHZjNnNyMFdJYzBGNjY5LUg0YjVnYmZQN2VGREtR?oc=5",
@@ -1657,6 +1814,69 @@
       }
     },
     {
+      "id": "c4aa3ea0d93d32b1",
+      "title": "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjdhblhqd3RBRHpSTTBlNGlCcW9XSnFSSVdQeFVta2p1MXRhdTZqQ0hybWtKN3JFT1F0eXNuNFp3c3ZWNmNLTjNyUWNTLXJuUVpWQTZmYnJIN0hiZllKVUxjaDZ0QUtEOV9wM1NxWFUzQkZWSk1PaXVaLXRHb05sZVFuNUY2R213bjdGaExnaUxic2JnTFhVaFE2LWNuZDZmVVl2aXd0dS1FSDM2Z0VjeQ?oc=5",
+      "source": "Bloomberg.com",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T17:58:46Z",
+      "collected_at": "2026-12-06T07:58:04Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "openai",
+        "anthropic",
+        "ai agent"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "ba6a52afb23a8a00",
+      "title": "HubSpot CEO: Software Becomes “the Arms and the Legs” for Claude. That’s a Test for Salesforce",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcW9XTEpNVGhYUVNrUXhOakg3T2pNU0c5bGsxZ2ZlanlCYktxY2d2MTdGTEVJUkl4cUo5LWJHaEdmVTROTUtHbjdCMGJHNjhIanMtQzFOTzlFbWtCclROUXJ3dHRQYWFua3NsVmxOU0NuTmVBM29HaFI0QWdjM0F1ZVB3ampFSjRZSlVoVks0c1E4OXNDN1RBUGhn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcW9XTEpNVGhYUVNrUXhOakg3T2pNU0c5bGsxZ2ZlanlCYktxY2d2MTdGTEVJUkl4cUo5LWJHaEdmVTROTUtHbjdCMGJHNjhIanMtQzFOTzlFbWtCclROUXJ3dHRQYWFua3NsVmxOU0NuTmVBM29HaFI0QWdjM0F1ZVB3ampFSjRZSlVoVks0c1E4OXNDN1RBUGhn?oc=5",
+      "source": "Yahoo Finance",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T17:05:37Z",
+      "collected_at": "2026-12-06T07:58:04Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot",
+        "salesforce"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "e4e4057c3c445824",
       "title": "Dai-ichi Life plans to deploy Anthropic’s Claude Mythos as early as February 2027",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YSGpPMkoxajk0ZlhHZ3ByWjd6UHNXcHhVdEZ0cTI1MnBnYnF2LV81b0t4WHhhaThMNzNGMm9NSjBDd0dvM0VIckJXX2JsMy1fYjRfelc1WWk4Qmk5Smh4N3IxcHh3cXdQX2JyR3dUdHJmZl9rdXZ4R25n?oc=5",
@@ -1823,7 +2043,13 @@
       "topics": [
         "anthropic"
       ],
-      "also_covered_by": [],
+      "also_covered_by": [
+        {
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWVpUTViSmVGTXhUZmhMc3ZaaU1GZ0EtcXBqbTh1VkV2bktXLXl4NzA1bHpjY3JXMUc0cG1KLW9ELVFQcDVBdGpDNm84d0wxeGVfbXB0LWlQZ0tmTVo4R080M3J1aktXbkZCTVBsMmNGaU8wYUFJcHEwYlNZeG1RVnBkTFZVMjlWTHJScmtzbWtzYXEyZGlNSlAtV1lUUQ?oc=5",
+          "title": "Everyone Sees Anthropic’s $104B Loss—I Buy Because Almost Nobody Reads What’s Actually Inside"
+        }
+      ],
       "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
@@ -2016,6 +2242,36 @@
         "priority_reason": "While it signals broader regional expansion and financial stabilization of a major B2B fintech vendor, it does not immediately alter daily marketing operations.",
         "needs_validation": false,
         "validation_note": ""
+      }
+    },
+    {
+      "id": "266a02eb5e939002",
+      "title": "Is Anyone at Anthropic Listening?",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5",
+      "source": "IEEE Spectrum",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T14:00:40Z",
+      "collected_at": "2026-12-06T07:58:04Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -2472,6 +2728,36 @@
         "priority_reason": "Provides valuable consumer sentiment data regarding AI and digital fatigue that can inform B2B campaign and channel strategies.",
         "needs_validation": false,
         "validation_note": ""
+      }
+    },
+    {
+      "id": "702f537a3f48765c",
+      "title": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlVlQURkZXpPaTFsRTI2VzNYYWNQRURxQW9IYW5ITF9qc3ZfZDZ4aHp4VDl4US1QaUpldjFLcnZ2Umk1dks2a3p3djAxTVZDSnZCNFR5a3IzODdIU2hLei1taDU3QTI3eXphclZGVmpzQ2pMdmNDNkg4NU92MF96bTQzTHEtc0UwRktRbnJnOXIxOGdodXhKT242SER1Zw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlVlQURkZXpPaTFsRTI2VzNYYWNQRURxQW9IYW5ITF9qc3ZfZDZ4aHp4VDl4US1QaUpldjFLcnZ2Umk1dks2a3p3djAxTVZDSnZCNFR5a3IzODdIU2hLei1taDU3QTI3eXphclZGVmpzQ2pMdmNDNkg4NU92MF96bTQzTHEtc0UwRktRbnJnOXIxOGdodXhKT242SER1Zw?oc=5",
+      "source": "Yahoo Finance",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-04T13:10:21Z",
+      "collected_at": "2026-12-06T07:58:04Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -3799,293 +4085,6 @@
       "companies": [],
       "topics": [
         "demand generation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "1114dd5097424cd5",
-      "title": "Anthropic Stock Trends Overnight as Claude-Parent Set to Join Nasdaq 100",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUFnQ2FGSDdzdC1weXBYOG9zRnhNNFQzZFhUVkQ2eGpGWFJyU000VmZQN3ZidGNLLTFqc0hfSmk1R2gwWXRZOW93c3B3Zzl1WDhZTGFweW9pazlxS3NIZS1KY2dPYXFOQW5mOXZVcVJWdGRpYjdRVWJsWUhVWjhYN1Jybl9VVzRtM0ZqS3VNbkUtSTBHMnhYUFo2SnF3emxXVEVPVnJ0WHpnSlN1ZjZqZ3lRVjU3X2kxWXFEUktPZ0lKUVE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUFnQ2FGSDdzdC1weXBYOG9zRnhNNFQzZFhUVkQ2eGpGWFJyU000VmZQN3ZidGNLLTFqc0hfSmk1R2gwWXRZOW93c3B3Zzl1WDhZTGFweW9pazlxS3NIZS1KY2dPYXFOQW5mOXZVcVJWdGRpYjdRVWJsWUhVWjhYN1Jybl9VVzRtM0ZqS3VNbkUtSTBHMnhYUFo2SnF3emxXVEVPVnJ0WHpnSlN1ZjZqZ3lRVjU3X2kxWXFEUktPZ0lKUVE?oc=5",
-      "source": "Benzinga",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-04T02:06:55Z",
-      "collected_at": "2026-12-04T08:30:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "2462808300bdc5fc",
-      "title": "When Sarvam Became The Poster Child Of Sovereign AI",
-      "url": "https://inc42.com/features/when-sarvam-became-the-poster-child-of-sovereign-ai/",
-      "canonical_url": "https://inc42.com/features/when-sarvam-became-the-poster-child-of-sovereign-ai",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-04T01:30:52Z",
-      "collected_at": "2026-12-04T08:30:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The development focuses on India's sovereign AI strategy, domestic compute resources, and products optimized for Indian languages.",
-      "priority": "High",
-      "priority_score": 10,
-      "excerpt": "By the end of 2025, India was no longer debating whether it should spend the money to build a large language model of its own . The rise of DeepSeek and the growing fortunes of AI labs in the West had made the answer to that question clear. In 2026, India was ready to name a champion in the race…",
-      "companies": [
-        "Sarvam AI",
-        "Krutrim",
-        "HCLTech",
-        "Lightspeed",
-        "Peak XV",
-        "Khosla Ventures",
-        "Greyhound Research"
-      ],
-      "topics": [
-        "Sovereign AI",
-        "Large Language Models",
-        "Voice AI",
-        "Multilingual Processing",
-        "B2B Automation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T08:32:39Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that by the end of 2025, India's stance on building its own large language model was cemented, leading to Sarvam AI emerging as a primary sovereign AI champion in 2026. Sarvam released open weights for Sarvam 30B and 105B models trained on IndiaAI compute, raised a $234 Mn Series B led by HCLTech at a $1.5 Bn valuation, and launched products including the Token Factory, Dictate API, and Extract API. The Bengaluru-based startup offers a full-stack generative AI business spanning regional language models, voice agents like Saaras V4 and Bulbul V4, and document processing tools like Vision 2.0.",
-        "summary": "Inc42 outlines how Bengaluru-based startup Sarvam AI evolved into the flag bearer of India's sovereign AI movement through 2026. Moving beyond foundational model development, the company launched a full stack of enterprise products—including multilingual voice agents, vision tools, and India-hosted inference platforms like Token Factory. With backing from major funding rounds and government compute resources, Sarvam expanded its commercial footprint across customer service, document processing, and developer APIs. (Interpretation: This rapid vertical expansion signals a shift in the local market from experimental AI usage to deeply integrated, language-localized enterprise deployments.)",
-        "why_it_matters": "For B2B marketers and tech stack operators in India, the maturation of localized sovereign AI infrastructure like Sarvam's stack offers native tools for regional customer engagement. Access to high-accuracy multilingual voice agents (Saaras V4, Bulbul V4) and local inference (Token Factory) enables compliant, low-latency deployment of conversational AI and automated lead capture in 22 Indian languages. This reduces reliance on Western models that often struggle with regional nuances, code-switching, and data residency requirements.",
-        "applications": [
-          "Deploying vernacular voice agents for automated inbound lead qualification and customer support calls in regional Indian languages.",
-          "Using the Extract API and Vision 2.0 to automate the ingestion and data entry of unstructured lead forms, handwritten documents, and application tables.",
-          "Integrating the Dictate API into field-sales CRM mobile applications to allow reps to log meeting notes rapidly by voice in local languages.",
-          "Utilizing India-hosted inference platforms like Token Factory to maintain data residency compliance for sensitive B2B buyer data."
-        ],
-        "recommendations": [
-          "Explore testing Sarvam's open-weight models (30B/105B) or APIs for regional customer journey automation; relevant tool types include conversational AI and voice agents; likely benefit is higher engagement through native language support; implementation considerations require evaluating local compute costs and integration complexity.",
-          "Audit current manual data entry workflows in CRM and lead processing to pilot document extraction tools (Vision 2.0 / Extract API); relevant tool types include OCR and document processing; likely benefit is reduced operational overhead and faster lead response times; implementation considerations involve testing accuracy on unstructured regional text formats.",
-          "Assess data residency and latency requirements when routing customer interactions through local inference platforms versus global endpoints; relevant tool types include MLOps and hosting infrastructure; likely benefit is strict regulatory compliance and faster response speeds; implementation considerations include API rate limits and infrastructure reliability."
-        ],
-        "priority_reason": "The scaling of a major local foundational model provider with enterprise-ready APIs directly impacts how B2B companies build vernacular automation in India.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "3bc5ce99039073dd",
-      "title": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUE9KcE1KVi01U2M2VFBuaXZwQU95clJ5cjZ5NjU4WU9ZZFJFZVJKcDl5eGw5OHRuUHZFNUY4RnVxOFJ4TTZ0UTdyYndCN2lhOElRall5enJTSkN3ZmNBeUZSSVVZOENQTnpzZ0w5VFVVQjlrdDNQOHQ5ZW1aNXFOUDBWMXJIdkRLT2NHbHpjRER6YnhQQnFPcXBwNmRBdWlhN2F0cXctOA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUE9KcE1KVi01U2M2VFBuaXZwQU95clJ5cjZ5NjU4WU9ZZFJFZVJKcDl5eGw5OHRuUHZFNUY4RnVxOFJ4TTZ0UTdyYndCN2lhOElRall5enJTSkN3ZmNBeUZSSVVZOENQTnpzZ0w5VFVVQjlrdDNQOHQ5ZW1aNXFOUDBWMXJIdkRLT2NHbHpjRER6YnhQQnFPcXBwNmRBdWlhN2F0cXctOA?oc=5",
-      "source": "Fortune",
-      "source_id": "gnews-email",
-      "via": "Google News: Email deliverability",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T22:37:00Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "email",
-      "category_label": "Email Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "High",
-      "priority_score": 13,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "email deliverability",
-        "deliverability",
-        "inbox placement"
-      ],
-      "also_covered_by": [
-        {
-          "source": "News-Press NOW",
-          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPLWl3d3U1YlROUTZYd1lTZ2s2X3dEbm45dGI5Y1BodGZoNlYwbl9WQlFxWTY1UEIwNnhOUGxIeEh1ZUdib2FtUTBPOG5sRmZ2dV9Qc1YyWGNZWTRLQWNld1gxbm1OdXVCZlkxUWFfdkpaaVYwMmMzTVZ5TEJYZXYwRDhrbExjX3lUdUlkaVZjRk9PRFZIaXRiMEpTd1JCQzNjZEpRQUdtbXJfeGtacHNjeTNNRFRoVWk0SjVaVHVRVGxPdFBkbWxpNzEwaDBTZXFQUGZPZl9lRlQwUkF4WmhaSWh3LTZESFpYY1hSQ3ZBS2d1N2ZVVUJLRzJyMFVyTlBoT1ZDRW9yejFRWTJBNWY0dDBYSzhmdGJnVjFfSFM0ekZpSFdBR0dEdjVTZndfVlZQSThlcHAtUU1GZw?oc=5",
-          "title": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft - News-Press NOW"
-        },
-        {
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVndhaE9veFFmMUpPV3J6VkZkUnQ3Umd6RFE4a1BxWjJjbTJLUzZPOF9Rb2pnSkxSQktWQjc1emdPYW1jaXFaZXhydDgyNnFpcFdEYW5uTjE5eUxHNUgzRW9Ubkl0aW0xWHBFWlBLQUFkOHJ4YVZSd1MxU0hybENJREd4VjlPQlNpTzBqOXdxb0YtVmRzWkE5b1l5WQ?oc=5",
-          "title": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft"
-        }
-      ],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "0834bd942eda8425",
-      "title": "Anthropic Surges 8% Above IPO Price in Volatile Debut Week",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX0M1SjVuZjY3bTFlUDlQVUZLcW94ZFBkSGtUVklhMWI0dTZFVjdpcmVhUE03elJlbFhXbkktMHdJTzIzb19scXFkdm9Kb05hUnhYSEpocWVRUzFvNEV5YVpqbWI0RGNEQmlrX2IyaExfX282TENlNGZXejN3czl2NU1rVnFPbW1FcmhVUzNJaUZybllz?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX0M1SjVuZjY3bTFlUDlQVUZLcW94ZFBkSGtUVklhMWI0dTZFVjdpcmVhUE03elJlbFhXbkktMHdJTzIzb19scXFkdm9Kb05hUnhYSEpocWVRUzFvNEV5YVpqbWI0RGNEQmlrX2IyaExfX282TENlNGZXejN3czl2NU1rVnFPbW1FcmhVUzNJaUZybllz?oc=5",
-      "source": "The Tech Buzz",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T22:35:43Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "9500de684ccf0605",
-      "title": "Anthropic Stock Climbs Back Above Post-IPO High",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWxVRDNqYjFKVlVKYUdObVYybXFkZzA5WVh2UW01Y1hJYW9DSjd4RE9lVzh5MkFEdmZkc0w1a25aVE5BNXpRYlI4bEhpb3VXanB1dUR5dVFSVDlNc0lVcmpTUFprdGtjODRZTUk2aUhtUkpDeW4zZHMzY0JCdmFMd0NoNXhCSXFWc0hEWC1BNDk1c2s?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWxVRDNqYjFKVlVKYUdObVYybXFkZzA5WVh2UW01Y1hJYW9DSjd4RE9lVzh5MkFEdmZkc0w1a25aVE5BNXpRYlI4bEhpb3VXanB1dUR5dVFSVDlNc0lVcmpTUFprdGtjODRZTUk2aUhtUkpDeW4zZHMzY0JCdmFMd0NoNXhCSXFWc0hEWC1BNDk1c2s?oc=5",
-      "source": "Investopedia",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T21:39:09Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "bebf3f16bd95c665",
-      "title": "Anthropic shares reach a new high as cybersecurity fears spike",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzA5blB4aUtVNG0tcEJjbEZ0a3NWUERTdEY0dHdzNEtNb2plNlBRcXJPa2U4RzhzeW02b1J0VERadWdJcWR6ZEgzSTJaZ2NSbm1QUTFHMWtweC1Zd19WMWhJenQ2NEdtdjhqd0pFMG1KeHZaYk41TTl1cWlCMmUtZnd0N0puNDR5dDZKdU1wakZIemJXeGpYektsOWJzLUxZTTRjYURYV2s?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzA5blB4aUtVNG0tcEJjbEZ0a3NWUERTdEY0dHdzNEtNb2plNlBRcXJPa2U4RzhzeW02b1J0VERadWdJcWR6ZEgzSTJaZ2NSbm1QUTFHMWtweC1Zd19WMWhJenQ2NEdtdjhqd0pFMG1KeHZaYk41TTl1cWlCMmUtZnd0N0puNDR5dDZKdU1wakZIemJXeGpYektsOWJzLUxZTTRjYURYV2s?oc=5",
-      "source": "MarketWatch",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T21:39:00Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "06665df1f66816ac",
-      "title": "QUICK SPARK: Anthropic Becomes 10th-Largest US Company Just 10 Sessions After IPO",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGxKNGVtMjdaeDlLemVoRGs5cWFGTzZTdjlHWnBHbEdZUDZUWF9ZTkh1UFd4OG9XbXBNamRpTVZoOV80WXZBeTl2T2FqLXhGTTF4MWU5TEJHSExyN1ZJWEJnUWdUWDc3T2ppeXlLTmJqUWhoT3QtbDFEZWZpeUt1TWpGMmFGbEtkYUY3U0I0ajNqZGkwdEc5VzhxeXVaMkZhbzkxcnQwTUY3c3ht?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGxKNGVtMjdaeDlLemVoRGs5cWFGTzZTdjlHWnBHbEdZUDZUWF9ZTkh1UFd4OG9XbXBNamRpTVZoOV80WXZBeTl2T2FqLXhGTTF4MWU5TEJHSExyN1ZJWEJnUWdUWDc3T2ppeXlLTmJqUWhoT3QtbDFEZWZpeUt1TWpGMmFGbEtkYUY3U0I0ajNqZGkwdEc5VzhxeXVaMkZhbzkxcnQwTUY3c3ht?oc=5",
-      "source": "Benzinga",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T20:53:24Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "4eb038f68f9c5e43",
-      "title": "Claude for Apple Watch: Features and Requirements",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tZzFUdWtkQ29wNmZBSDlDLVJHSkhTOGpmLXdxWWtlbGw1WWpQUWo2el96b05XeXlBTHRnWG1CQnhwYkJjSVl6WFJoM3lTRktpaENCVTEtQ0d1NzJ3am5rRHJnSlBOa2s3U2Q0Wm53?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tZzFUdWtkQ29wNmZBSDlDLVJHSkhTOGpmLXdxWWtlbGw1WWpQUWo2el96b05XeXlBTHRnWG1CQnhwYkJjSVl6WFJoM3lTRktpaENCVTEtQ0d1NzJ3am5rRHJnSlBOa2s3U2Q0Wm53?oc=5",
-      "source": "TechRepublic",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-03T20:35:43Z",
-      "collected_at": "2026-12-04T00:30:33Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
       ],
       "also_covered_by": [],
       "url_check": "valid",
