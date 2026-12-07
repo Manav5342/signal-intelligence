@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-07T08:34:03Z",
-    "last_successful_update": "2026-12-07T08:34:03Z",
+    "generated_at": "2026-12-07T08:48:31Z",
+    "last_successful_update": "2026-12-07T08:48:31Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,16 +18,16 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-07T08:30:35Z",
-      "finished_at": "2026-12-07T08:34:03Z",
+      "started_at": "2026-12-07T08:45:12Z",
+      "finished_at": "2026-12-07T08:48:31Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
-      "sources_ok": 31,
-      "sources_failed": 1,
+      "sources_ok": 30,
+      "sources_failed": 2,
       "new_articles": 59,
-      "skipped_stale": 594,
-      "skipped_irrelevant": 195,
+      "skipped_stale": 464,
+      "skipped_irrelevant": 204,
       "invalid_urls": 0,
       "duplicates_merged": 1,
       "ai_processed": 20,
@@ -35,7 +35,8 @@
       "ai_rate_limited": false,
       "archived_out": 59,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
+        "source:gnews-b2b: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22B2B+marketing%22+OR+%22account-based+marketing%22+OR+%22demand+generation%22&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     "ai_enabled": true,
@@ -43,6 +44,98 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "0d601e5446b56308",
+      "title": "Namma Yatri parent Moving Tech raises Rs 27 Cr from Michael & Susan Dell Foundation",
+      "url": "https://yourstory.com/2026/12/namma-yatri-parent-moving-tech-rs-27-crore-michael-susan-dell-foundation",
+      "canonical_url": "https://yourstory.com/2026/12/namma-yatri-parent-moving-tech-rs-27-crore-michael-susan-dell-foundation",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T08:29:33Z",
+      "collected_at": "2026-12-07T08:45:12Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "The funding and business operations involve Indian entities, state governments, and domestic transport networks.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Moving Tech Innovations (MTI), the company behind ride-hailing app Namma Yatri, has raised Rs 27 crore in funding backed by the Michael & Susan Dell Foundation. Healthcare chain Narayana Hrudayalaya also participated in the round. The Bengaluru-based company said it will use the capital to expand…",
+      "companies": [
+        "Moving Tech Innovations",
+        "Namma Yatri",
+        "Michael & Susan Dell Foundation",
+        "Narayana Hrudayalaya",
+        "Juspay"
+      ],
+      "topics": [
+        "Open Networks",
+        "ONDC",
+        "Subscription Models",
+        "Hyperlocal Marketing",
+        "Gig Economy"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-07T08:45:23Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that Moving Tech Innovations, the parent company of the Namma Yatri ride-hailing app, has raised Rs 27 crore in funding backed by the Michael & Susan Dell Foundation and healthcare chain Narayana Hrudayalaya. The Bengaluru-based company operates on a zero-commission, subscription-based model built on open-source software and open networks like Beckn and ONDC. According to the company, the fresh capital will be used to expand across India through partnerships with driver communities and state governments, while strengthening welfare programmes for drivers.",
+        "summary": "Moving Tech Innovations secured Rs 27 crore from the Michael & Susan Dell Foundation and Narayana Hrudayalaya to scale its open-network mobility infrastructure across India. Spun out of Juspay and built on ONDC and Beckn, the company uses a subscription model rather than a per-ride commission to support over 20 lakh drivers across 100-plus cities. The newly acquired funds will finance geographical expansion into smaller towns, deeper integration with state governments, and new driver well-being initiatives spanning healthcare and insurance. From a marketing and platform perspective, this development highlights the growing viability and scale of open-network digital infrastructure in emerging Indian markets. B2B marketers can observe how open-source protocols successfully displace traditional aggregator models by reducing transaction friction for end-users and service providers alike.",
+        "why_it_matters": "For B2B marketers operating in India, the growth of open networks like ONDC and Beckn represents a shift in how hyper-local platforms scale digital acquisition and engagement outside traditional walled gardens. Understanding how subscription-based, non-commission platforms operate can offer architectural and operational parallels for B2B marketplace designs. Furthermore, the integration of regional transport services with broader urban offerings opens up localized programmatic and experiential marketing avenues.",
+        "applications": [
+          "Evaluate open-network protocols like ONDC and Beckn for decentralized B2B commerce and distribution models.",
+          "Design partnership frameworks with regional driver or gig-worker communities for localized B2B outreach and field marketing.",
+          "Analyze subscription-based monetization models to reduce friction in transactional B2B software pricing strategies.",
+          "Explore hyperlocal cooperative data ecosystems for context-aware geo-targeted marketing campaigns in tier-two and tier-three Indian cities."
+        ],
+        "recommendations": [
+          "Explore ONDC integration potential for digital commerce; tool type: open-network API connectors; benefit: reach decentralized customer bases; consideration: requires technical alignment with open standards.",
+          "Test community-led co-operative marketing partnerships; tool type: local partnership management platforms; benefit: higher trust and engagement among specialized workforce segments; consideration: demands sustained relationship management.",
+          "Review B2B subscription pricing structures; tool type: billing and subscription management software; benefit: predictable revenue streams and lower per-transaction pushback; consideration: churn management becomes critical.",
+          "Audit geo-targeting strategies for tier-two and tier-three Indian regions; tool type: regional marketing analytics and GIS tools; benefit: improved capture of emerging semi-urban demand; consideration: media consumption habits differ significantly from metros."
+        ],
+        "priority_reason": "It offers valuable operational insights into the scaling of open-network digital infrastructure and subscription models in India, though it does not directly alter day-to-day B2B marketing toolsets.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "b47291e37376c68b",
+      "title": "Claude Code spends your tokens on bug reports - Root-Nation.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3haaFVMd1gxcTJaaFhETXhzQ3NQVFNuX2I0bEFvYmd1RzRYVWVWbkY3akw0ZGYtSzNzNlJOQ1JiMjhuTzNTRDdBOWZjVkNCamNmalhESnZRQkZLZ2N6MHI5cW4wY2NTYWhKT2FjamVhZDl2c19oS0xPTkVOTE5zMzdLS2ZoMm1qckdHcTZ3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3haaFVMd1gxcTJaaFhETXhzQ3NQVFNuX2I0bEFvYmd1RzRYVWVWbkY3akw0ZGYtSzNzNlJOQ1JiMjhuTzNTRDdBOWZjVkNCamNmalhESnZRQkZLZ2N6MHI5cW4wY2NTYWhKT2FjamVhZDl2c19oS0xPTkVOTE5zMzdLS2ZoMm1qckdHcTZ3?oc=5",
+      "source": "Root-Nation.com",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-07T08:26:28Z",
+      "collected_at": "2026-12-07T08:45:12Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "1e454f57e6cfd534",
       "title": "Anthropic's IPO is a \"too hard\" call for Pershing Square even though the company is winning, says Bill Ackman",
@@ -998,6 +1091,71 @@
       }
     },
     {
+      "id": "5f88643deb8a1280",
+      "title": "The Microdrama Script In 2026, Weekly Funding Rundown & More",
+      "url": "https://inc42.com/buzz/the-microdrama-script-in-2026-weekly-funding-rundown-more/",
+      "canonical_url": "https://inc42.com/buzz/the-microdrama-script-in-2026-weekly-funding-rundown-more",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T02:30:02Z",
+      "collected_at": "2026-12-07T08:45:12Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "The developments focus specifically on the Indian microdrama market, Indian startup closures, and domestic funding trends.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "How AI Fuelled Microdramas In 2026 Microdramas became a $322 Mn business in India in 2026. Sitting at the centre of it all was AI, which decided what gets made, slashed production costs and sped up releases. Yet this surge of new titles still didn’t improve retention or paying users. So, is AI…",
+      "companies": [
+        "Inc42",
+        "Story TV",
+        "Prism",
+        "Dolphin AI",
+        "Bullet",
+        "Kuku",
+        "Reelies",
+        "Satvacart"
+      ],
+      "topics": [
+        "AI Production",
+        "Content Retention",
+        "Venture Funding",
+        "Startup Closures",
+        "Audience Data"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-07T08:45:33Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that microdramas became a $322 Mn business in India in 2026, driven by AI adoption across scriptwriting, production, and greenlighting by companies such as Story TV, Prism, and Bullet. Despite lower production costs and faster releases, oversupply has created a retention challenge, with industry watchers estimating only one in 200 microdramas becomes a hit. Additionally, 16 Indian startups closed down in 2026, homegrown tech ventures raised $219 Mn in weekly funding, Trackk raised ₹75 Cr in a Series A round, and InCred Holdings reported a 65.4% YoY surge in H1 FY27 net profit.",
+        "summary": "Inc42's weekly roundup covers the rapid rise of AI-driven microdramas in India alongside persistent audience retention hurdles, startup closures, and recent funding movements. While AI tools have significantly lowered production costs and accelerated content output, platforms face an oversupply paradox where volume fails to translate reliably into paying users or long-term engagement. The report also highlights venture funding shifts, including Trackk's Series A fundraise, and broader macroeconomic indicators affecting Indian tech startups.",
+        "why_it_matters": "The microdrama sector's struggle with retention despite advanced AI-driven content generation serves as a cautionary tale for B2B marketers relying heavily on volume-based generative AI workflows. It underlines that content abundance without rigorous audience data and targeting leads to diminishing returns and user fatigue. Furthermore, tracking startup closures and funding rebounds helps B2B tech vendors gauge shifting enterprise budgets, procurement willingness, and market stability in the Indian market.",
+        "applications": [
+          "Audit current generative AI content creation workflows to ensure that speed and volume are balanced with audience engagement and retention metrics.",
+          "Refine B2B lead generation and nurturing campaigns by prioritizing first-party audience data and precise segmentation over high-frequency, low-relevance messaging.",
+          "Evaluate target account lists and pipeline forecasts based on recent funding rounds and macroeconomic signals within the Indian startup ecosystem.",
+          "Assess whether current marketing automation tools effectively track deeper user intent and lifetime value rather than just top-of-funnel acquisition counts."
+        ],
+        "recommendations": [
+          "Explore advanced audience analytics tools to measure content consumption depth and retention rather than mere publication velocity.",
+          "Test AI-assisted content personalization workflows specifically designed to address user drop-off points in nurture sequences.",
+          "Monitor client financial health and funding announcements when adjusting enterprise software contract terms or sales cycles.",
+          "Review lead scoring models to factor in actual engagement quality instead of raw interaction volume."
+        ],
+        "priority_reason": "It offers valuable strategic context on the limits of volume-based AI content generation and provides a broad market health check for the Indian B2B ecosystem.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
       "id": "3f316f26bd6a010e",
       "title": "OpenAI's Sam Altman says US government to oversee cryptography",
       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/openais-sam-altman-says-us-government-to-oversee-cryptography/articleshow/136512463.cms",
@@ -1052,6 +1210,36 @@
         "priority_reason": "Changes to AI cryptography oversight could eventually affect enterprise software security and vendor capabilities, though direct marketing campaign impacts are not immediate.",
         "needs_validation": true,
         "validation_note": "Verify the full context of the podcast interview and official US government statements regarding the scope and timeline of the proposed cryptography oversight."
+      }
+    },
+    {
+      "id": "2b5ecdc333a8cc01",
+      "title": "Anthropic Open-Sources Knowledge Wiki: Replacing Repeated Query-Time Reasoning with Build-Time Distillation",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yM2FFWDlWUkp5dEVhMm5Mczkwb29yZG44ejFDemQxcEp0VXFWWS1RNXB4NGIydS1UTjZMd1dSaXBYVnZnNFE5WU9XcFJQdC1BbFVJMUMtVjh4RFpnZU84bkpUT0RudFVQd3lsRm1WOWFuTFNnTHc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yM2FFWDlWUkp5dEVhMm5Mczkwb29yZG44ejFDemQxcEp0VXFWWS1RNXB4NGIydS1UTjZMd1dSaXBYVnZnNFE5WU9XcFJQdC1BbFVJMUMtVjh4RFpnZU84bkpUT0RudFVQd3lsRm1WOWFuTFNnTHc?oc=5",
+      "source": "BigGo Finance",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-07T02:05:00Z",
+      "collected_at": "2026-12-07T08:45:12Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -1115,6 +1303,70 @@
           "Implement systematic news tracking tools to capture industry-specific funding and market entry announcements on a weekly basis."
         ],
         "priority_reason": "The text is a general news roundup covering multiple distinct topics rather than an actionable B2B marketing platform or policy update.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "eee5d4f989243dbe",
+      "title": "Trackk Bags $8 Mn To Tap India’s Gen Z Investors",
+      "url": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/",
+      "canonical_url": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T01:00:26Z",
+      "collected_at": "2026-12-07T08:45:12Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on an Indian investment platform expanding across India and targeting Indian Gen Z investors.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Gen Z-focused investing platform Trackk has raised $8 Mn in a Series A funding round led by Z47, with participation of angel investors Samay Raina and Anil Goteti. Existing investors Lightspeed and Info Edge Ventures also doubled down. The startup plans to use the capital for product development…",
+      "companies": [
+        "Trackk",
+        "Z47",
+        "Lightspeed",
+        "Info Edge Ventures",
+        "Groww",
+        "Angel One",
+        "Zerodha"
+      ],
+      "topics": [
+        "Gen Z marketing",
+        "Customer Acquisition",
+        "Fintech",
+        "Onboarding",
+        "Funding"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-07T08:45:43Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that Gen Z-focused investing platform Trackk has raised $8 million in a Series A funding round led by Z47, with participation from angel investors Samay Raina and Anil Goteti, alongside existing investors Lightspeed and Info Edge Ventures. Founded in 2021, Trackk plans to use the capital for product development, tech upgrades, customer acquisition, team building, and expansion across India. The platform uses AI to simplify stock learning and discovery, targeting users aged 20-24 where roughly 75% to 80% of newly acquired users are new to the markets.",
+        "summary": "Gen Z-focused investment platform Trackk secured $8 million in Series A funding to fuel its expansion and customer acquisition efforts across India. The startup leverages AI-driven guided discovery, short educational stories, and opinion-based quizzes to simplify stock learning for first-time young investors. Co-founder and CEO Vedant Gupte noted that the company is collaborating with exchanges to reduce the time it takes for a registered user to execute their first transaction. Furthermore, Trackk deliberately restricts high-risk futures and options trading features until users reach specific milestones to protect their capital. The company intends to scale its acquisition funnels aggressively to capture a significant share of the upcoming demographic entering the Indian capital markets.",
+        "why_it_matters": "For B2B marketing and acquisition professionals, Trackk's growth strategy highlights the effectiveness of interactive, gamified, and content-led funnels in converting younger audiences who are entirely new to a complex category. The platform's focus on compressing onboarding friction and using opinion-based discovery offers a blueprint for high-intent customer acquisition in high-consideration sectors. Additionally, the deliberate restriction of complex products (like F&O) until user milestones are met demonstrates how balancing user education with compliance can build long-term brand trust and lifetime value. B2B marketers operating in financial services, fintech, and complex SaaS can adapt these engagement loops to educate novice buyers effectively.",
+        "applications": [
+          "Design interactive, opinion-based discovery quizzes or preference tests to match B2B buyers with relevant product modules or solutions.",
+          "Implement short-form, story-based content formats to simplify complex technical offerings during the early stages of the buyer journey.",
+          "Analyze onboarding funnels to identify and eliminate friction points that delay a new user's first critical conversion action.",
+          "Incorporate milestone-based gating for advanced features to ensure users are adequately educated before adopting complex platform capabilities."
+        ],
+        "recommendations": [
+          "Explore interactive content tools to build engagement quizzes; likely benefit is higher initial conversion rates; implementation requires mapping audience preferences to product use cases.",
+          "Test short-form video or story formats for product education; likely benefit is improved comprehension among novice buyers; implementation requires distilling complex features into bite-sized modules.",
+          "Audit current user onboarding and activation loops; likely benefit is a reduced time-to-first-value metric; implementation requires cross-functional coordination with product and compliance teams.",
+          "Review product-led growth gating strategies; likely benefit is reduced churn and higher long-term customer lifetime value; implementation involves defining clear user proficiency milestones."
+        ],
+        "priority_reason": "It offers valuable strategic insights into high-conversion acquisition funnels and youth-focused engagement models relevant to Indian fintech and B2B marketers.",
         "needs_validation": false,
         "validation_note": ""
       }
@@ -1396,6 +1648,37 @@
       }
     },
     {
+      "id": "e8adb6daf0524cd3",
+      "title": "Anthropic Trained Frontier Claude Models on Under 1e26 FLOPs. Chamath Says That’s “Within Reach to Tens of Companies”",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVVJeHFxM1dMY1AxZkpXeXduZzkzb1VyZ3lvQTkwcmZfWjFTRy1uOXptYUdVY0VaQjhsV2hEZmFfNG5LWU1PWWRCbHIxUXVrR0hWTm1CVGlfYUdEanNRRExWMl9EMkkwN1hINDA0N3VMUzZ1UzRKNmZYMFVQMlVLa1NGYWMxS0ltT0hvQVR6dklJaHNQVlBjVjh6c2tvc25WajUxNUc2SnRSdWNSOW5OcUhxMV9td2trVkVlejJ1RmdUU3FuZjJ5dTJIZ1dRTEVkMnpQZlNB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVVJeHFxM1dMY1AxZkpXeXduZzkzb1VyZ3lvQTkwcmZfWjFTRy1uOXptYUdVY0VaQjhsV2hEZmFfNG5LWU1PWWRCbHIxUXVrR0hWTm1CVGlfYUdEanNRRExWMl9EMkkwN1hINDA0N3VMUzZ1UzRKNmZYMFVQMlVLa1NGYWMxS0ltT0hvQVR6dklJaHNQVlBjVjh6c2tvc25WajUxNUc2SnRSdWNSOW5OcUhxMV9td2trVkVlejJ1RmdUU3FuZjJ5dTJIZ1dRTEVkMnpQZlNB?oc=5",
+      "source": "TIKR.com",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-06T16:56:05Z",
+      "collected_at": "2026-12-07T08:45:12Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "3488a2c9c3051abc",
       "title": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUwwOG1UM3VZSTQzdG50S1ppNnE3Z2NMNnZCcDNpbE9mVWRqZ25xWHJyOEZXa1NhbG5TQmZtbFZYZk1uRkZWMGNPcWo2SVVOSWgxb01lcmEzSXNZaHFEVEI5U0k2Y01CWjBwaHVKaU9sNjM3NEhBMFMxSlc3aWpFRHBPVlA2TW5EZGZQU19wenJJUm9pdHZ3QzhqUWR5QQ?oc=5",
@@ -1483,6 +1766,37 @@
       ],
       "also_covered_by": [],
       "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "2bde5781d9e5c069",
+      "title": "Anthropic replaced Git after Claude pushed daily merges past 30,000",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUFJBY01sdEluUk15TmtHMHB2bnowTXFDdFZOaUNTQnItT2g0Vk14UmUtOTdaZlJyUzRLN0VNRGtOS0RseHJOWjZ6UmJYZzd4RmNhOHVjczlMSFdBRldxRU1Ta1RFeVd4bjVQZzJuRXBicDFZOHF1Y1l6UjE2bXRiX0FTeWhKUmM5Rlg1aFZMX04?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUFJBY01sdEluUk15TmtHMHB2bnowTXFDdFZOaUNTQnItT2g0Vk14UmUtOTdaZlJyUzRLN0VNRGtOS0RseHJOWjZ6UmJYZzd4RmNhOHVjczlMSFdBRldxRU1Ta1RFeVd4bjVQZzJuRXBicDFZOHF1Y1l6UjE2bXRiX0FTeWhKUmM5Rlg1aFZMX04?oc=5",
+      "source": "MLQ.ai",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-06T15:02:45Z",
+      "collected_at": "2026-12-07T08:45:12Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "restricted",
       "classification": "rules",
       "ai_attempts": 0,
       "analysis": {
@@ -3697,280 +4011,6 @@
       "via": "Google News: Anthropic & Claude",
       "credibility": "aggregator",
       "published_at": "2026-12-04T15:03:51Z",
-      "collected_at": "2026-12-04T17:14:03Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "396a018619f76c6e",
-      "title": "MOps must move from context to coherence in 2027",
-      "url": "https://martech.org/mops-must-move-from-context-to-coherence-in-2027/",
-      "canonical_url": "https://martech.org/mops-must-move-from-context-to-coherence-in-2027",
-      "source": "MarTech",
-      "source_id": "martech-org",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-04T14:57:13Z",
-      "collected_at": "2026-12-04T17:14:03Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "Global",
-      "region_reason": "The report and platforms discussed, such as Salesforce and general global martech stacks, apply worldwide without geographic localization.",
-      "priority": "High",
-      "priority_score": 7,
-      "excerpt": "“Why should you ever log into Salesforce again?” You’d expect that line from an upstart competitor. It came from Parker Harris, co-founder and chief technology officer of Salesforce, when the company announced Salesforce Headless 360 this spring. Everything in Salesforce became accessible through…",
-      "companies": [
-        "Salesforce",
-        "Semrush",
-        "Claude",
-        "ChatGPT",
-        "Treasure AI"
-      ],
-      "topics": [
-        "Marketing Operations",
-        "Artificial Intelligence",
-        "Martech Infrastructure",
-        "Data Governance",
-        "API Integration"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T17:16:16Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "MarTech reports that Salesforce announced Salesforce Headless 360, making everything in Salesforce accessible through APIs, Model Context Protocol (MCP) tools, or command-line interface commands. According to a survey of 106 marketing leaders and MOps professionals cited by MarTech, while 45% say company knowledge is written down, only 30% state that business rules and priorities exist in a machine-actionable format. MarTech also reports that an analysis of 2,203 real martech stacks found 87% have documented APIs, 40% offer MCP, and 38% integrate natively with a cloud data warehouse.",
-        "summary": "MarTech discusses how Marketing Operations (MOps) must transition from managing mere context to ensuring coherence by 2027 as AI agents accelerate campaign creation and decentralize execution. As platforms like Salesforce go headless and AI-driven tools multiply, marketing output risks fragmenting into alignment gaps (brand drift) and coordination gaps (contradictory touchpoints). Survey data reveals that while teams understand and document context internally, it breaks down significantly when applied to technical systems and agents—particularly in enterprise environments. Consequently, martech is shifting from standalone apps to infrastructure, where data resides in warehouses and work happens via AI models.",
-        "why_it_matters": "As AI agents enable marketers to launch multiple campaigns concurrently, B2B marketing operations face severe risks of brand drift and disconnected customer journeys across email, web, and sales channels. Because internal business rules largely remain trapped in static documents rather than machine-actionable formats, automated systems and AI agents cannot reliably coordinate. MOps professionals must evolve into architects of coherence, establishing governed customer contexts, unified semantics, and centralized technical guardrails across rapidly expanding martech stacks.",
-        "applications": [
-          "Audit existing B2B marketing workflows to identify where human-held knowledge or static slide decks can be translated into machine-actionable business rules for AI agents.",
-          "Evaluate current CRM, email, and marketing automation setups for Model Context Protocol (MCP) and API readiness to connect them with modern cloud data warehouses.",
-          "Establish centralized governance frameworks and shared semantic definitions to prevent cross-channel messaging contradictions caused by independent AI optimization tools.",
-          "Design unified campaign pacing strategies that connect slow-moving brand guidelines with fast-moving, real-time AI activation layers."
-        ],
-        "recommendations": [
-          "Explore and test Model Context Protocol (MCP) integrations across your core CRM and marketing automation platforms to understand how external AI agents access your data.",
-          "Audit documentation practices within your marketing operations team to convert high-level strategy decks into structured data rules that technology can parse.",
-          "Coordinate with IT and data engineering teams to review cloud data warehouse capabilities and native integrations with your existing martech stack.",
-          "Implement rigorous cross-channel campaign reviews to catch coordination and alignment gaps before automated multi-touch sequences launch to prospects."
-        ],
-        "priority_reason": "The shift toward headless architectures, Model Context Protocol (MCP), and AI agent-driven campaigns directly changes how B2B marketing operations must structure infrastructure and workflows.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "aa0640808b575b6d",
-      "title": "Razorpay Eyes International, Consumer Business Expansion After Core B2B Turns Profitable",
-      "url": "https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable/",
-      "canonical_url": "https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-04T14:18:55Z",
-      "collected_at": "2026-12-04T17:14:03Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "The development centres on an Indian fintech unicorn's core domestic profitability and its IPO filings in India.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "IPO-bound fintech unicorn Razorpay is looking to expand its international and consumer businesses after its core India B2B segment turned profitable in the first half of FY27. The company is exploring entry into the Philippines and Thailand to deepen its Southeast Asian presence, while continuing…",
-      "companies": [
-        "Razorpay"
-      ],
-      "topics": [
-        "Fintech",
-        "IPO",
-        "B2B Payments",
-        "International Expansion",
-        "Southeast Asia"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-04T17:16:28Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that IPO-bound fintech unicorn Razorpay is planning international and consumer business expansions after its core India B2B segment turned profitable in H1 FY27 with a profit before tax and exceptional items of ₹2.1 Cr. The company is exploring entry into the Philippines and Thailand, having previously expanded into Malaysia, while applying for regulatory licences in Singapore and Thailand. Meanwhile, its international and consumer segments continue to incur losses, with consolidated net losses standing at ₹169.9 Cr for H1 FY27.",
-        "summary": "Inc42 reports that Razorpay has achieved profitability in its core India B2B segment for the first time in H1 FY27, recording a profit before tax and exceptional items of ₹2.1 Cr. This profitability provides the financial foundation for the company's planned IPO, which includes a ₹2,700 Cr fresh issue and an offer for sale. However, the company's consolidated position remains in the red due to upfront investments and expanding losses in international expansion into Southeast Asia and its consumer payments platform, POP. B2B marketing professionals should note how a dominant domestic player uses core profitability to fund aggressive cross-border and diversification strategies.",
-        "why_it_matters": "For B2B marketers operating in the fintech and payments ecosystem, Razorpay's international expansion signals increasing cross-border market competition across Southeast Asia. As Razorpay scales its regional presence and allocates capital to personnel and infrastructure, B2B brands may encounter shifting partnership dynamics, localized payment feature releases, and evolving vendor pricing strategies. Understanding these growth vectors helps marketing teams anticipate shifts in local payment orchestration capabilities and regional merchant acquisition trends.",
-        "applications": [
-          "Audit current regional payment gateway stacks and cross-border checkout flows in anticipation of enhanced Southeast Asian payment capabilities.",
-          "Monitor competitor positioning as Razorpay scales its localized payment offerings in target markets like the Philippines, Thailand, and Malaysia.",
-          "Align regional B2B demand generation campaigns with broader fintech infrastructure rollouts to capture merchants seeking multi-market payment solutions.",
-          "Evaluate loyalty and marketing solution integrations offered within the core India B2B segment to enhance local retention programs."
-        ],
-        "recommendations": [
-          "Explore Razorpay's updated merchant suite and local payment method support for Southeast Asia; benefit: smoother cross-border transaction handling; consideration: regulatory licence dependencies in target countries.",
-          "Test localized checkout optimization features within the core B2B platform; benefit: improved checkout conversion rates; consideration: localized pricing and integration lead times.",
-          "Monitor UDRHP financial disclosures and IPO milestones via financial tracking tools; benefit: early insight into platform investment priorities and roadmap changes; consideration: public filing updates are subject to revision.",
-          "Assess regional compliance tools for international payouts and collections; benefit: reduced friction in multi-currency B2B transactions; consideration: varying regulatory requirements across target jurisdictions."
-        ],
-        "priority_reason": "While it signals broader regional expansion and financial stabilization of a major B2B fintech vendor, it does not immediately alter daily marketing operations.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "266a02eb5e939002",
-      "title": "Is Anyone at Anthropic Listening?",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5",
-      "source": "IEEE Spectrum",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-04T14:00:40Z",
-      "collected_at": "2026-12-06T07:58:04Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Low",
-      "priority_score": 5,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "518f4b21d130c3ac",
-      "title": "Anthropic rolls out a beta sidebar redesign for Claude on web and desktop",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5YmloUngwc2huMzVrU25nZXdUNy04Qk8tY3E0ZW9FVEVGM0lsckFfM1FBZGY5eGZ2WGtndDZFa185Rnh6OUdnUTZCb1o1RlNxRzBaYTNwQmNWcC16RTVONERDVTktZ0RSaEJUQWxBaUhwUURf?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5YmloUngwc2huMzVrU25nZXdUNy04Qk8tY3E0ZW9FVEVGM0lsckFfM1FBZGY5eGZ2WGtndDZFa185Rnh6OUdnUTZCb1o1RlNxRzBaYTNwQmNWcC16RTVONERDVTktZ0RSaEJUQWxBaUhwUURf?oc=5",
-      "source": "Crypto Briefing",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-04T14:00:14Z",
-      "collected_at": "2026-12-04T17:14:03Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "High",
-      "priority_score": 13,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "e1999401dc32c730",
-      "title": "3 PPC keyword themes for B2B demand generation",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVhDUldkbk0xNUl5TDJqVVowRnJOZTZOb0FJdEVZX2p1Vk5mOTZ0ek1yWnByck5FQlpzaW5jVzd6cmY2RDdEeEdmaGtVa2E1VjNuWHdZdGNYWkN4Y2FmUUZqUlloMWJUS0FKNEpVaElXQW5tWXN5bEozX3VoLXdOT2hn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYVhDUldkbk0xNUl5TDJqVVowRnJOZTZOb0FJdEVZX2p1Vk5mOTZ0ek1yWnByck5FQlpzaW5jVzd6cmY2RDdEeEdmaGtVa2E1VjNuWHdZdGNYWkN4Y2FmUUZqUlloMWJUS0FKNEpVaElXQW5tWXN5bEozX3VoLXdOT2hn?oc=5",
-      "source": "Search Engine Land",
-      "source_id": "gnews-b2b",
-      "via": "Google News: B2B marketing",
-      "credibility": "aggregator",
-      "published_at": "2026-12-04T14:00:00Z",
-      "collected_at": "2026-12-04T17:14:03Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "b2b",
-        "demand generation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "ec3e669fc8d45421",
-      "title": "Anthropic rolling out a new look for Claude on the web",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFhfM1N6bzJ6NXpaM0pUMElzck50S3hhUk1Dd1dhM29qWnJoTW44MHcxdDd4WkpXNjd4NnZBbF9LaTZ4SkxoUzM5S1Z5UXBIbnZpV3hScV9jYml0dVU0eDZoVmFEaHhRMlcxUkw2NG5rTzhUeGJLZ0xyTGtiTHotbmc3QmItWUlpbGNTelpaMA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFhfM1N6bzJ6NXpaM0pUMElzck50S3hhUk1Dd1dhM29qWnJoTW44MHcxdDd4WkpXNjd4NnZBbF9LaTZ4SkxoUzM5S1Z5UXBIbnZpV3hScV9jYml0dVU0eDZoVmFEaHhRMlcxUkw2NG5rTzhUeGJLZ0xyTGtiTHotbmc3QmItWUlpbGNTelpaMA?oc=5",
-      "source": "TestingCatalog AI News",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-04T13:55:13Z",
-      "collected_at": "2026-12-04T17:14:03Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "37cf5d75bcd8e0c5",
-      "title": "Anthropic's Claude for Excel Takes On Invoice Cleanup and Dashboard Building as Add-in Cites Its Cells",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54UUp3ZDZNNU5mZEFTakZReVc2cVFPaDFQWlkwcmJyN3AxamZuNnowSU1qbm9SeFU2OHhveFZMZk52MXBiZFh3Z0pWdTFQU0ZGVTRkelp4bXlvdFd0TFVSY08wbnFycFhjMkRwZUMtX0NILXFMcFE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54UUp3ZDZNNU5mZEFTakZReVc2cVFPaDFQWlkwcmJyN3AxamZuNnowSU1qbm9SeFU2OHhveFZMZk52MXBiZFh3Z0pWdTFQU0ZGVTRkelp4bXlvdFd0TFVSY08wbnFycFhjMkRwZUMtX0NILXFMcFE?oc=5",
-      "source": "BigGo Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-04T13:55:00Z",
       "collected_at": "2026-12-04T17:14:03Z",
       "category": "ai",
       "category_label": "AI & Technology",

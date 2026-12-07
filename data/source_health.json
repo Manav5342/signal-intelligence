@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-07T08:30:39Z",
+  "checked_at": "2026-12-07T08:45:15Z",
   "total": 32,
-  "ok": 31,
-  "failed": 1,
+  "ok": 30,
+  "failed": 2,
   "sources": [
     {
       "id": "openai-news",
@@ -108,11 +108,11 @@
       "id": "gnews-b2b",
       "name": "Google News: B2B marketing",
       "url": "https://news.google.com/rss/search?q=%22B2B+marketing%22+OR+%22account-based+marketing%22+OR+%22demand+generation%22&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "status_code": 200,
-      "entries": 100,
-      "usable_items": 100,
-      "error": null
+      "ok": false,
+      "status_code": 429,
+      "entries": 0,
+      "usable_items": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22B2B+marketing%22+OR+%22account-based+marketing%22+OR+%22demand+generation%22&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "id": "litmus-blog",
@@ -190,8 +190,8 @@
       "url": "https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "status_code": 200,
-      "entries": 54,
-      "usable_items": 54,
+      "entries": 55,
+      "usable_items": 55,
       "error": null
     },
     {
