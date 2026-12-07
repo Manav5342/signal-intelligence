@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-07T08:45:15Z",
+  "checked_at": "2026-12-07T22:01:48Z",
   "total": 32,
-  "ok": 30,
-  "failed": 2,
+  "ok": 28,
+  "failed": 4,
   "sources": [
     {
       "id": "openai-news",
@@ -108,11 +108,11 @@
       "id": "gnews-b2b",
       "name": "Google News: B2B marketing",
       "url": "https://news.google.com/rss/search?q=%22B2B+marketing%22+OR+%22account-based+marketing%22+OR+%22demand+generation%22&hl=en-US&gl=US&ceid=US:en",
-      "ok": false,
-      "status_code": 429,
-      "entries": 0,
-      "usable_items": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22B2B+marketing%22+OR+%22account-based+marketing%22+OR+%22demand+generation%22&hl=en-US&gl=US&ceid=US:en"
+      "ok": true,
+      "status_code": 200,
+      "entries": 100,
+      "usable_items": 100,
+      "error": null
     },
     {
       "id": "litmus-blog",
@@ -188,11 +188,11 @@
       "id": "wati-blog",
       "name": "Google News: Wati",
       "url": "https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
-      "ok": true,
-      "status_code": 200,
-      "entries": 55,
-      "usable_items": 55,
-      "error": null
+      "ok": false,
+      "status_code": 429,
+      "entries": 0,
+      "usable_items": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en"
     },
     {
       "id": "gnews-whatsapp-global",
@@ -248,11 +248,11 @@
       "id": "gnews-hubspot",
       "name": "Google News: HubSpot",
       "url": "https://news.google.com/rss/search?q=HubSpot+announces+OR+HubSpot+launches+OR+HubSpot+AI&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "status_code": 200,
-      "entries": 100,
-      "usable_items": 100,
-      "error": null
+      "ok": false,
+      "status_code": 429,
+      "entries": 0,
+      "usable_items": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=HubSpot+announces+OR+HubSpot+launches+OR+HubSpot+AI&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "id": "martech-org",
@@ -318,11 +318,11 @@
       "id": "gnews-india-martech",
       "name": "Google News India: SaaS & martech",
       "url": "https://news.google.com/rss/search?q=India+SaaS+OR+martech+OR+%22B2B+marketing%22+OR+%22marketing+technology%22&hl=en-IN&gl=IN&ceid=IN:en",
-      "ok": true,
-      "status_code": 200,
-      "entries": 100,
-      "usable_items": 100,
-      "error": null
+      "ok": false,
+      "status_code": 429,
+      "entries": 0,
+      "usable_items": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+SaaS+OR+martech+OR+%22B2B+marketing%22+OR+%22marketing+technology%22&hl=en-IN&gl=IN&ceid=IN:en"
     }
   ]
 }
