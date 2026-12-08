@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-07T22:06:36Z",
-    "last_successful_update": "2026-12-07T22:06:36Z",
+    "generated_at": "2026-12-08T00:34:10Z",
+    "last_successful_update": "2026-12-08T00:34:10Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,27 +18,24 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-07T22:01:45Z",
-      "finished_at": "2026-12-07T22:06:36Z",
+      "started_at": "2026-12-08T00:30:36Z",
+      "finished_at": "2026-12-08T00:34:10Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
-      "sources_ok": 28,
-      "sources_failed": 4,
-      "new_articles": 58,
-      "skipped_stale": 405,
+      "sources_ok": 31,
+      "sources_failed": 1,
+      "new_articles": 60,
+      "skipped_stale": 460,
       "skipped_irrelevant": 199,
       "invalid_urls": 0,
-      "duplicates_merged": 2,
+      "duplicates_merged": 0,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 58,
+      "archived_out": 60,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
-        "source:wati-blog: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
-        "source:gnews-hubspot: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=HubSpot+announces+OR+HubSpot+launches+OR+HubSpot+AI&hl=en-US&gl=US&ceid=US:en",
-        "source:gnews-india-martech: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+SaaS+OR+martech+OR+%22B2B+marketing%22+OR+%22marketing+technology%22&hl=en-IN&gl=IN&ceid=IN:en"
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
       ]
     },
     "ai_enabled": true,
@@ -46,6 +43,124 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "e683b4789e330d11",
+      "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5",
+      "source": "The Defiant",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-08T00:28:48Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "c7be9da8b414c32d",
+      "title": "Claude likes to silently change your contracts",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0tlRnhuU1lNZm1iX3M3Vy1lT3ROd2EwVll5d2g5SllvSEU3OGpVYzQtTHNCWV9nR0NSQjdaYU9fSmJBdVpRY3IyalZuTDlkMkdSNjZxb0trV19yQm9rSHhZclhIc1dzUTBqMGJRbkYzNTJPU1lDbDRZalFNMjRjM09YbFpqTDhtOFVKLTFOcGVUVlBMaWJDbG9QZXJYTmtCY1kzTmJR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0tlRnhuU1lNZm1iX3M3Vy1lT3ROd2EwVll5d2g5SllvSEU3OGpVYzQtTHNCWV9nR0NSQjdaYU9fSmJBdVpRY3IyalZuTDlkMkdSNjZxb0trV19yQm9rSHhZclhIc1dzUTBqMGJRbkYzNTJPU1lDbDRZalFNMjRjM09YbFpqTDhtOFVKLTFOcGVUVlBMaWJDbG9QZXJYTmtCY1kzTmJR?oc=5",
+      "source": "The Register",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-07T23:52:05Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "2343c14ddcd14833",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "canonical_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T23:21:34Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The announcement involves US-based companies and does not specify an exclusive regional rollout for India.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "companies": [
+        "Instinct",
+        "DoorDash"
+      ],
+      "topics": [
+        "AI agents",
+        "Automation",
+        "Partnerships",
+        "Deliveries"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:30:47Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "TechCrunch reports that Instinct and DoorDash have formed a partnership to enable agent-led deliveries. The publication notes this collaboration introduces a new level of automation to food delivery by allowing AI to handle the ordering process.",
+        "summary": "TechCrunch reports that Instinct and DoorDash have partnered to introduce agent-led deliveries, enabling artificial intelligence to manage ordering processes. This development signals a shift toward autonomous agent interactions in consumer transactions, which will likely expand into business procurement and B2B ordering workflows over time. While the provided text is an excerpt, it indicates the early integration of AI agents with fulfillment networks. Marketers must observe how consumer-facing agent interactions eventually shape enterprise purchasing behaviours.",
+        "why_it_matters": "The rise of agent-led transactions challenges traditional B2B e-commerce and lead generation models where human web traffic and form submissions are the primary conversion points. If AI agents begin handling vendor selection, purchasing, and logistics, B2B marketers will need to optimise their digital assets and product catalogs for machine readability rather than human browsing.",
+        "applications": [
+          "Prepare product data feeds and APIs to ensure machine readability for autonomous purchasing agents.",
+          "Monitor emerging trends in agent-to-business commerce to identify shifts in B2B buyer journeys.",
+          "Evaluate how automated procurement systems might interact with existing B2B lead capture and quote-generation workflows."
+        ],
+        "recommendations": [
+          "Explore structured data and schema markup improvements on product and pricing pages, with the tool type being web analytics and SEO optimization, to ensure AI agents can parse offerings accurately.",
+          "Test API-driven product catalogs to enable seamless machine-to-machine transactions, providing the benefit of reduced friction in potential automated sales channels.",
+          "Assess readiness for machine-negotiated contracts by reviewing current digital quoting and procurement processes for automation compatibility.",
+          "Audit existing CRM and e-commerce infrastructure to determine if backend systems can support automated agent queries and transactions."
+        ],
+        "priority_reason": "It highlights a significant shift toward agent-led automation that will eventually impact B2B ordering and distribution channels, though the immediate operational impact is speculative based on the excerpt.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article to understand the technical mechanics of the Instinct and DoorDash integration, target audience, and availability timeline."
+      }
+    },
     {
       "id": "d45323ba70a07bad",
       "title": "Anthropic Randomized Trial: Claude Code Gave Social Scientists 14% More Projects, Not More Papers",
@@ -260,6 +375,66 @@
       }
     },
     {
+      "id": "2021d846d85a2505",
+      "title": "SaaS Labs rebrands as AtomsAI, eyes ₹1,000 crore revenue by 2028",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2EtdGx5OXhVS0JTSmJLR2piTjJTb1lZTEZBa24yQVRqZUVLaWRCcWFNRjJmbW1sSXdRd0ZfUUhCYlBPaTN6YTNwOXBSRjNSYmczSENDZE9TQlVjQkZxVEc2djBMTTJVdGQxOWNieGZsajRZRGgycGcxekJjMXdBZC1ZaG5hVWc0aFIyVERyYmY1aUtwLWtWVGpUQW1IQlJ0X3lXOFRDODh0TjZjN1paaWVfanZiUTNlcUwxd21ZbHBmWWROSkdGcm1VaV9xdXdu0gHWAUFVX3lxTE4tLTFBY0EtR1VqY0hCc3F4LWZNQ1FFbVg2ZFU2UzFkQXlkWDBIYXZESXpxWmc3eWwweGdtZVB0NnlkM1VoVjRGTkxER25QdGlBNHE0RVU1dk1fcjNkWDgtcnhCak5JNVFmZ21NOE5pYXFfWC12Q3lITWpTazFURXlkbjFNWllNci04cnJEc2J0SjNZa3M0ODFlZGN2YzRldG16T1FKVHhCZ0ZzakZCam9VcjNJc1NjZV92MGdsejZGZ1EtSXJJOUpSU0ZFVUhEeXlBSjBnYnc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2EtdGx5OXhVS0JTSmJLR2piTjJTb1lZTEZBa24yQVRqZUVLaWRCcWFNRjJmbW1sSXdRd0ZfUUhCYlBPaTN6YTNwOXBSRjNSYmczSENDZE9TQlVjQkZxVEc2djBMTTJVdGQxOWNieGZsajRZRGgycGcxekJjMXdBZC1ZaG5hVWc0aFIyVERyYmY1aUtwLWtWVGpUQW1IQlJ0X3lXOFRDODh0TjZjN1paaWVfanZiUTNlcUwxd21ZbHBmWWROSkdGcm1VaV9xdXdu0gHWAUFVX3lxTE4tLTFBY0EtR1VqY0hCc3F4LWZNQ1FFbVg2ZFU2UzFkQXlkWDBIYXZESXpxWmc3eWwweGdtZVB0NnlkM1VoVjRGTkxER25QdGlBNHE0RVU1dk1fcjNkWDgtcnhCak5JNVFmZ21NOE5pYXFfWC12Q3lITWpTazFURXlkbjFNWllNci04cnJEc2J0SjNZa3M0ODFlZGN2YzRldG16T1FKVHhCZ0ZzakZCam9VcjNJc1NjZV92MGdsejZGZ1EtSXJJOUpSU0ZFVUhEeXlBSjBnYnc?oc=5",
+      "source": "ET Enterprise AI",
+      "source_id": "gnews-india-martech",
+      "via": "Google News India: SaaS & martech",
+      "credibility": "aggregator",
+      "published_at": "2026-12-07T19:27:40Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "Headline references India-specific context (₹, crore).",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "saas"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "02a15cf7c372af89",
+      "title": "HubSpot wants workers back in the office",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbS1sampSYVlTM2wxcmRWZ0FiWldoVnRWc3haZ3ZmYmZoN24tRHJhMmRral94M2Z2aUR5MC1kUzU0UU8ya1RuYUdJNHNQYlZERktMYzlvNUFUTk1KcUp3YmZ4ejZMV3dqeWljRW1tZVNjcGZibWcwSkstdHh1ZHJSbVZRSFBTTGpCdlgyREkxWjZZZWpTRXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbS1sampSYVlTM2wxcmRWZ0FiWldoVnRWc3haZ3ZmYmZoN24tRHJhMmRral94M2Z2aUR5MC1kUzU0UU8ya1RuYUdJNHNQYlZERktMYzlvNUFUTk1KcUp3YmZ4ejZMV3dqeWljRW1tZVNjcGZibWcwSkstdHh1ZHJSbVZRSFBTTGpCdlgyREkxWjZZZWpTRXc?oc=5",
+      "source": "Boston.com",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-07T18:33:00Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "9719505c3df3e326",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -438,6 +613,36 @@
       }
     },
     {
+      "id": "e91618bda71a3608",
+      "title": "Claude Can Help Overhaul An Android Smartphone’s UI; One User Shows That Excessive Bloatware Is Removed, Making It More User-Friendly For The Elderly",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSElLMlo1VVN2V19LRkFiTEYwcDQ0d3d0R25FVmdUWVVfVHVGYlFlYzY3MnN2bEpzdTVQSWlENS1wWFFsTlZ5Y1hvdUI5VjJ2YVlNTkt3TGtrTEt1aHc5OFN0WEV4MTVMUlpmc05tQmltZ3JVbHFibkVMcENDVExMVE1hN1R1UdIBiwFBVV95cUxOamxTeWlSb1ZWbHFsY3FvOUsxd05xOTAtZDdNNlRDSnF4R2F0aERFWWl1UV9XUjYtLV9NU2t3Y2ZfUmR5Q3lIN2hlbWpfQVZHTmVSQmhVcW9wNG93NERtQ0M3ZDhrbk9RRGpyRnFPdXJRb05xSFFOSk5FZTBNU1RNbG1fWTRUTi1XZHUw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSElLMlo1VVN2V19LRkFiTEYwcDQ0d3d0R25FVmdUWVVfVHVGYlFlYzY3MnN2bEpzdTVQSWlENS1wWFFsTlZ5Y1hvdUI5VjJ2YVlNTkt3TGtrTEt1aHc5OFN0WEV4MTVMUlpmc05tQmltZ3JVbHFibkVMcENDVExMVE1hN1R1UdIBiwFBVV95cUxOamxTeWlSb1ZWbHFsY3FvOUsxd05xOTAtZDdNNlRDSnF4R2F0aERFWWl1UV9XUjYtLV9NU2t3Y2ZfUmR5Q3lIN2hlbWpfQVZHTmVSQmhVcW9wNG93NERtQ0M3ZDhrbk9RRGpyRnFPdXJRb05xSFFOSk5FZTBNU1RNbG1fWTRUTi1XZHUw?oc=5",
+      "source": "Wccftech",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-07T17:30:00Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "8f0776fbf077a36f",
       "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
       "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
@@ -493,6 +698,36 @@
         "priority_reason": "A major product deprecation with fixed retirement dates and automatic default setting changes that will directly impact reporting workflows for analytics users.",
         "needs_validation": false,
         "validation_note": ""
+      }
+    },
+    {
+      "id": "fa23d0495a8a2302",
+      "title": "Why Anthropic stock is falling over 7% on Monday?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajd6RG01bWtWOXJHXzlCOEduaGFSZmNUSUlXbkxYNDNodFVES3FONWZ2VjMtaXZoLUhMOHlFeHJrNVBuOXI4bll5aWRGU2xOcVJIZktnWGsybWowZDJpTTd5bDdnWlMxQlQ0MnZQbFV4VFFvTUJLOW05cjV0M2NmY3BKWkxEWmNWbUtXZFZqc3pDbXkyckktRQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajd6RG01bWtWOXJHXzlCOEduaGFSZmNUSUlXbkxYNDNodFVES3FONWZ2VjMtaXZoLUhMOHlFeHJrNVBuOXI4bll5aWRGU2xOcVJIZktnWGsybWowZDJpTTd5bDdnWlMxQlQ0MnZQbFV4VFFvTUJLOW05cjV0M2NmY3BKWkxEWmNWbUtXZFZqc3pDbXkyckktRQ?oc=5",
+      "source": "Invezz",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-07T16:40:42Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -886,6 +1121,36 @@
       }
     },
     {
+      "id": "6258cb6c46ce26b2",
+      "title": "HubSpot Flips 80% of Resources to Headless as Vendors Chase Real ROI",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOenBLTTVMNC1jZGdVUkEwc1l4eWxZMkVHcWZsRnVSVDhWWVRnaUYzLWw2d1dtWklBeXZmMGRJcjQ3NjBRbG5aUWllUGYzTlNLZmQ3TXAzTVdUR2ZfNE9KUldkMHhhOUFPaHZGM3puYlAzajdaMUhmUmRmcXRkSGhYZC1xQTBGekZkZjk4T2F3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOenBLTTVMNC1jZGdVUkEwc1l4eWxZMkVHcWZsRnVSVDhWWVRnaUYzLWw2d1dtWklBeXZmMGRJcjQ3NjBRbG5aUWllUGYzTlNLZmQ3TXAzTVdUR2ZfNE9KUldkMHhhOUFPaHZGM3puYlAzajdaMUhmUmRmcXRkSGhYZC1xQTBGekZkZjk4T2F3?oc=5",
+      "source": "CX Today",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-07T15:13:03Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "538d73ca52941c08",
       "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
       "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
@@ -1065,6 +1330,186 @@
       }
     },
     {
+      "id": "39fda4ddc076a530",
+      "title": "Your sales team knows buyers your marketing team doesn’t",
+      "url": "https://martech.org/your-sales-team-knows-buyers-your-marketing-team-doesnt/",
+      "canonical_url": "https://martech.org/your-sales-team-knows-buyers-your-marketing-team-doesnt",
+      "source": "MarTech",
+      "source_id": "martech-org",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T13:28:00Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "The article discusses general B2B sales and marketing alignment challenges without focusing specifically on India.",
+      "priority": "High",
+      "priority_score": 6,
+      "excerpt": "Your salespeople know who’s involved in their deals. They’ve met them at demos, exchanged emails with them, and sat across the table from them during final presentations. But your marketing team may not know who these people are. In research for my book, “The Hidden Buyer Journey,” we discovered…",
+      "companies": [
+        "MarTech",
+        "Semrush"
+      ],
+      "topics": [
+        "sales and marketing alignment",
+        "buyer journey",
+        "CRM hygiene",
+        "B2B lead generation",
+        "intent data"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:30:57Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "MarTech reports that research for the book \"The Hidden Buyer Journey\" found 85% of buyers involved in the late stages of B2B sales opportunities were missing from the selling company's database. The research across more than 50 accounts and 27 live sales opportunities showed that buying groups expand at predictable points like demos, trial setups, and final presentations. The text also notes an example where a company identified and profiled a late-entering CEO who searched for \"cashflow\" 35 times, allowing the sales team to tailor their final presentation and win a six-figure deal against a frequent competitor.",
+        "summary": "MarTech highlights a critical disconnect between sales and marketing teams where salespeople hold relationship intelligence about late-stage buyers who remain absent from central CRMs and marketing databases. The research reveals that buying groups expand predictably during demos, trials, and final presentations, but sales reps rarely prioritise manual data entry during these high-pressure closing phases. Consequently, marketing automation, AI tools, and intent data fail because they lack the identity links needed to connect digital buyer behaviour to active deals. When organisations bridge this gap by capturing and profiling all stakeholders, marketing data can successfully inform sales strategy and win competitive deals. Interpretation suggests that fixing data silos between sales outreach and marketing intelligence is a prerequisite for effective B2B personalisation and predictive analytics.",
+        "why_it_matters": "B2B marketing attribution and intent data strategies fail if a vast majority of late-stage buying committee members are missing from the CRM. Without these contact records, marketing analytics platforms cannot attribute digital touches, content downloads, or search behaviour to actual revenue-generating opportunities. Aligning sales and marketing around a shared database ensures that high-value stakeholders—such as late-entering executives—can be accurately profiled and targeted with relevant messaging.",
+        "applications": [
+          "Implement automated processes to capture new stakeholder contact details from sales calendar invites, demo attendance lists, and trial setup logs.",
+          "Correlate anonymous or newly added account-level web search and intent signals with specific individuals identified by sales reps during late-stage deals.",
+          "Refine late-stage sales presentations and content campaigns by aligning marketing intelligence on stakeholder personas with active deal discussions.",
+          "Audit existing CRM hygiene to measure the percentage of buying committee members who are actively tracked versus those known only to individual sales reps."
+        ],
+        "recommendations": [
+          "Explore automated data capture tools that sync calendar meetings and email threads directly into the CRM to reduce manual data entry burdens for sales reps.",
+          "Test account-based marketing (ABM) workflows that flag when unknown visitors from target accounts exhibit high-intent search behaviour during active sales cycles.",
+          "Measure the implementation benefit of improved lead-to-opportunity attribution accuracy by surveying pipeline velocity and win rates against tracked stakeholders.",
+          "Establish cross-functional service-level agreements (SLAs) requiring sales reps to log key decision-makers attending demos and final presentations."
+        ],
+        "priority_reason": "It addresses a fundamental flaw in B2B data management and attribution that directly impacts the ROI of expensive marketing automation, intent data, and AI investments.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "4f97b4adb416650f",
+      "title": "Ad measurement needs more speed and accuracy in 2027",
+      "url": "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/",
+      "canonical_url": "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027",
+      "source": "MarTech",
+      "source_id": "martech-org",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T13:10:00Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "The article discusses global ad measurement trends, standards, and commentary from international marketing technology executives without specific geographic restriction to India.",
+      "priority": "High",
+      "priority_score": 6,
+      "excerpt": "Advertisers want to know whether their campaigns work sooner, but getting reliable answers will become more complicated in 2027. AI agents offer opportunities to speed up measurement while making it harder to determine whether the activity advertisers measure comes from people, shopping agents, or…",
+      "companies": [
+        "IAB Tech Lab",
+        "DoubleVerify",
+        "Fyllo",
+        "Digital Remedy",
+        "Semrush"
+      ],
+      "topics": [
+        "ad measurement",
+        "ai agents",
+        "attribution",
+        "privacy",
+        "incrementality"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:31:07Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "MarTech reports that advertisers will demand faster and more accurate ad measurement in 2027 due to quicker budget reallocation cycles. Anthony Katsur of IAB Tech Lab notes that agentic approaches could help shorten measurement windows by analysing outcome data in real time. Dan Slivjanovski of DoubleVerify states that the industry must distinguish between human activity, authorized AI agents, and malicious bots. James Ramelli of Fyllo points out that alternative identity signals have reached their limitations, forcing a shift towards predicting consumer behaviours rather than identifying individuals.",
+        "summary": "MarTech outlines the future challenges and methodologies of ad measurement heading into 2027, driven by the rise of AI agents, privacy restrictions, and the demand for real-time campaign optimisation. Industry leaders highlight that faster budget shifts require accelerated measurement windows, which AI agents might facilitate. However, this proliferation of automated traffic introduces complexity in separating human audiences from shopping agents and malicious bots. Concurrently, the collapse of legacy privacy workarounds like fingerprinting means marketers must pivot from individual identification to predictive behaviour modelling and independent verification.",
+        "why_it_matters": "B2B marketing operations and analytics teams will face increasing pressure to shorten attribution cycles and adapt to cookieless, privacy-restricted environments where individual tracking fails. The emergence of AI agents acting on behalf of buyers means lead generation and traffic metrics will be heavily skewed unless attribution platforms can differentiate between human prospects and automated systems. Relying on publisher-reported data will no longer suffice, increasing the operational importance of independent verification and experiment-based incrementality frameworks.",
+        "applications": [
+          "Auditing current lead generation and web traffic analytics to establish detection capabilities for automated AI agents versus human visitors.",
+          "Transitioning measurement strategies away from deterministic user identity signals toward predictive behavioural modelling.",
+          "Developing independent incrementality testing frameworks rather than relying solely on platform-reported attribution data.",
+          "Preparing marketing analytics infrastructure to process real-time campaign outcome data to support agile budget reallocation."
+        ],
+        "recommendations": [
+          "Explore analytics tools and bot-detection vendors capable of classifying traffic types (human, authorised AI agent, or malicious bot). Benefit: Protects pipeline quality and campaign metrics from bot distortion. Implementation consideration: Review current data capture methods for compliance and capability.",
+          "Test experiment-based incrementality models decoupled from ad-selling platforms. Benefit: Provides unbiased proof of campaign effectiveness. Implementation consideration: Requires cross-functional alignment between data science and marketing ops.",
+          "Audit existing tracking mechanisms to identify reliance on deprecated identity signals like probabilistic IDs or legacy fingerprinting. Benefit: Prevents sudden strategy failure as privacy environments tighten. Implementation consideration: Shift focus toward contextual and predictive behavioural data.",
+          "Evaluate agentic AI applications for marketing analytics workflows. Benefit: Accelerates the speed of data ingestion and performance reporting. Implementation consideration: Ensure strict data governance protocols are in place for AI tool access."
+        ],
+        "priority_reason": "It addresses fundamental upcoming structural shifts in ad measurement, privacy constraints, and AI agent traffic that will impact all B2B measurement and attribution strategies by 2027.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "6b42ba279d5cdce8",
+      "title": "Why AI marketing projects fall short despite promising metrics",
+      "url": "https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics/",
+      "canonical_url": "https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics",
+      "source": "MarTech",
+      "source_id": "martech-org",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T13:05:00Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "Global",
+      "region_reason": "The article discusses general AI project management and marketing principles without regional restrictions.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "I recently read an update on an AI-powered email campaign our team was running. We sent 150 emails and recorded 78 opens, 27 clicks, and zero replies. By most activity measures, the campaign looked healthy. We were testing a new AI signal feature to reconnect with past prospects and introduce a…",
+      "companies": [
+        "MarTech",
+        "Semrush"
+      ],
+      "topics": [
+        "AI marketing",
+        "email campaigns",
+        "lead generation",
+        "marketing operations",
+        "campaign analytics"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:31:17Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "MarTech reports on an AI-powered email campaign that sent 150 emails resulting in 78 opens and 27 clicks, but yielded zero replies. The author notes that while activity metrics looked healthy, the team had not defined a measurable business outcome before launching the campaign. The article highlights that AI tools surface signals, drafts, lists, or recommendations, which often leads teams to organize projects around tool capabilities rather than business objectives.",
+        "summary": "An AI-powered re-engagement email campaign generated solid mid-funnel activity metrics like opens and clicks, yet failed to produce actual replies because the team lacked a defined business outcome. When marketing projects are built around what an AI tool can do rather than what the business wants to achieve, vanity metrics can mask a lack of real results. To fix this, the author outlines four principles: defining a measurable business outcome, assigning a clear owner with decision-making authority, designing the project backward from the result, and evaluating every step against that intended outcome. Ultimately, marketing teams must ensure human oversight validates whether AI-generated messages provide genuine context and value to the reader.",
+        "why_it_matters": "B2B marketing teams frequently invest in AI-driven tools for email campaigns, lead scoring, and content production, focusing heavily on operational output rather than pipeline generation. Without aligning AI workflows to clear commercial outcomes and assigning true ownership across sales and marketing, campaigns will produce misleading engagement metrics that fail to convert into revenue. Re-evaluating how AI projects are initiated prevents wasted effort on automated tactics that lack strategic context for the recipient.",
+        "applications": [
+          "Audit existing AI email and re-engagement campaigns to check if they are measured by replies and pipeline rather than just opens and clicks.",
+          "Establish clear accountability by appointing a single project owner with the authority to alter targeting or pause messaging when business outcomes lag.",
+          "Redesign AI-driven outreach workflows backward from desired discovery meetings rather than forward from available AI tool features.",
+          "Implement human-in-the-loop validation checkpoints to ensure AI-generated messaging provides credible context and a compelling reason for prospects to reply."
+        ],
+        "recommendations": [
+          "Explore marketing attribution models that link AI email interactions directly to CRM pipeline generation, to verify true campaign ROI.",
+          "Deploy campaign planning templates that mandate a defined business goal and assigned single ownership before any AI tool is configured.",
+          "Test adding human editorial and strategic review stages to AI account signal processing to improve message relevance and response rates.",
+          "Review cross-functional workflows between marketing operations and sales development to ensure engagement data translates into actionable follow-up."
+        ],
+        "priority_reason": "It addresses strategic planning and governance for AI marketing tools, helping marketers avoid vanity metrics.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
       "id": "768d5fffc404c9e2",
       "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
       "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
@@ -1118,6 +1563,127 @@
         "priority_reason": "The text is an early-stage funding announcement with no immediate actionable impact on day-to-day B2B marketing operations.",
         "needs_validation": true,
         "validation_note": "Verify the full article to check for specific enterprise features, B2B product offerings, or target market segments mentioned by QIZ Security."
+      }
+    },
+    {
+      "id": "5302fe342444c413",
+      "title": "BigBasket To Shut bbDaily In 18 Cities Amid Quick Commerce Push",
+      "url": "https://inc42.com/buzz/bigbasket-to-shut-bbdaily-in-18-cities-amid-quick-commerce-push/",
+      "canonical_url": "https://inc42.com/buzz/bigbasket-to-shut-bbdaily-in-18-cities-amid-quick-commerce-push",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T12:42:03Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on BigBasket, its Indian operations, and competitors operating within the Indian quick commerce market.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Tata Digital-owned BigBasket is discontinuing its delivery subscription service bbDaily across 18 cities beginning December 11. Cities like Ahmedabad, Bengaluru, Chennai, Delhi NCR, Mumbai will be impacted by this. The company told Inc42 that it took the decision as part of its broader focus on…",
+      "companies": [
+        "BigBasket",
+        "Tata Digital",
+        "Tata Sons",
+        "Blinkit",
+        "Zepto",
+        "Swiggy Instamart"
+      ],
+      "topics": [
+        "Quick Commerce",
+        "Subscription Delivery",
+        "Retail Strategy",
+        "Consumer Behavior"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:31:27Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that Tata Digital-owned BigBasket is discontinuing its delivery subscription service, bbDaily, across 18 cities starting December 11 to focus on its quick commerce business, BBNow. Customers will now need to purchase everyday essentials via BBNow or scheduled slots, while pending subscriptions will be fulfilled until December 11 and bbWallet balances will remain usable. The company previously acquired RainCan and DailyNinja to build bbDaily, but is shifting focus due to widening net losses and intense competition from quick commerce rivals like Blinkit, Zepto, and Swiggy Instamart.",
+        "summary": "BigBasket is shutting down its bbDaily subscription service across 18 major cities to pivot resources toward its quick commerce platform, BBNow, following mounting financial losses and intense market pressure. Customers can no longer place subscription or 7 AM delivery orders after December 11, though wallet balances will be honoured across other services. While the transition shifts existing workers to the quick commerce arm without job losses, it marks a significant retreat from the recurring-revenue grocery model in favour of ultra-fast delivery. This operational pivot reflects a broader industry reality where consumer demand heavily favours rapid fulfilment over scheduled routine deliveries.",
+        "why_it_matters": "For B2B marketers and operators in India, this move underscores the massive dominance of quick commerce models over traditional scheduled delivery infrastructure in the retail sector. It highlights how shifting consumer habits compel even established players to restructure supply chains, channel strategies, and customer engagement models towards instant gratification. Marketers partnering with quick commerce ecosystems must adapt their inventory, ad placements, and promotional cadence to hyper-fast, high-frequency buying patterns rather than predictable subscription intervals.",
+        "applications": [
+          "Audit existing B2B campaign targeting to account for the closure of bbDaily and the consolidation of grocery delivery audiences into quick commerce platforms like BBNow.",
+          "Review retail partnership strategies to align product promotions with dark store and quick commerce fulfillment constraints rather than subscription-based forecasting.",
+          "Adjust customer data platform (CDP) segmentation to remove active bbDaily subscription triggers and replace them with real-time, impulse-driven purchase behaviors.",
+          "Re-evaluate marketing attribution models to account for shorter customer decision cycles typical of quick commerce environments compared to scheduled subscription models."
+        ],
+        "recommendations": [
+          "Explore quick commerce retail media networks for B2B product placements; relevant tool types include retail media platforms and dark-store inventory APIs, with the benefit of reaching high-intent impulse buyers.",
+          "Test agile promotion strategies that match rapid delivery timeframes; implement real-time CRM triggers for high-frequency replenishment cycles.",
+          "Audit existing digital channel spend to shift budgets away from subscription-reliant partnership models toward instant delivery ecosystems.",
+          "Monitor shifts in customer retention metrics as consumer habits pivot from scheduled monthly routines to ad-hoc quick commerce orders."
+        ],
+        "priority_reason": "It signals a major shift in retail distribution and consumer engagement channels in India's grocery sector, affecting supply chain and marketing strategies.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "e71845b3d886fcc6",
+      "title": "IndiaAI mission to fund cancer AI Pilot testing across National Cancer Grid hospitals",
+      "url": "https://www.medianama.com/2026/12/223-indiaai-cancer-ai-pilot-testing-hospitals/",
+      "canonical_url": "https://medianama.com/2026/12/223-indiaai-cancer-ai-pilot-testing-hospitals",
+      "source": "MediaNama",
+      "source_id": "medianama",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T11:44:49Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "India",
+      "region_reason": "The initiative is driven by the Indian government's IndiaAI Mission and the National Cancer Grid, focusing on Indian hospitals and domestic start-ups.",
+      "priority": "Low",
+      "priority_score": 6,
+      "excerpt": "The IndiaAI Mission under the Ministry of Electronics and Information Technology (MeitY) and the National Cancer Grid (NCG) opened the second edition of the Cancer AI & Technology Challenge (CATCH 2.0) on December 1, 2026, inviting companies and hospitals to build AI tools for cancer care and test…",
+      "companies": [
+        "MediaNama",
+        "Press Information Bureau",
+        "AIKosh"
+      ],
+      "topics": [
+        "IndiaAI",
+        "National Cancer Grid",
+        "AI Grants",
+        "Healthcare AI",
+        "CATCH 2.0"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:31:37Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "MediaNama reports that the IndiaAI Mission and the National Cancer Grid (NCG) launched the second edition of the Cancer AI & Technology Challenge (CATCH 2.0) on December 1, 2026. The initiative invites proposals from Indian entities to build AI tools for cancer care and test them across more than 400 NCG-member institutions, with up to 10 teams receiving pilot implementation grants of up to Rs 50 lakh each. Selected awardees retain intellectual property ownership but must offer preferred pricing to clinical partners and contribute anonymised datasets to the AIKosh platform for non-commercial use.",
+        "summary": "The IndiaAI Mission and National Cancer Grid have opened CATCH 2.0 to fund and pilot AI solutions for cancer care across more than 400 hospital networks in India. Up to 10 teams will receive grants of up to Rs 50 lakh, with potential scale-up grants of up to Rs 1 crore for up to seven projects. Participants retain their intellectual property rights while contributing anonymised datasets to AIKosh and offering preferred pricing to clinical partners. This development highlights government-backed funding for clinical AI validation, though developers must navigate strict compliance terms regarding data sharing and liability disclaimers.",
+        "why_it_matters": "While primarily focused on clinical health tech rather than B2B marketing, this initiative signals the operational standards, data-sharing expectations, and compliance frameworks governing government-backed AI deployment in India. B2B marketers and tech providers targeting the healthcare sector must account for stringent national data contribution requirements (such as AIKosh integration) and intellectual property stipulations when positioning enterprise solutions.",
+        "applications": [
+          "Aligning B2B health tech messaging with government-backed clinical validation frameworks like CATCH 2.0 and AIKosh.",
+          "Targeting Indian healthcare institutions, research bodies, and medical start-ups with specialized enterprise software or integration services.",
+          "Structuring technology proposals to accommodate mandatory data-sharing and preferred-pricing stipulations required by public sector partnerships.",
+          "Monitoring public sector technology grants to identify early-stage health-tech companies expanding their infrastructure."
+        ],
+        "recommendations": [
+          "Explore AIKosh documentation and compliance requirements; relevant tool types include data governance platforms and secure data lakes; benefit is ensuring regulatory alignment; consider legal review of data contribution mandates.",
+          "Audit current B2B outreach strategies for health-tech clients; relevant tool types include CRM and account-based marketing (ABM) platforms; benefit is identifying eligible startups and research institutes; implementation requires mapping NCG partner networks.",
+          "Test messaging focused on clinical interoperability and validation; relevant tool types include content management and email automation systems; benefit is resonating with institutional buyers; implementation requires verifying clinical liability disclaimers."
+        ],
+        "priority_reason": "It is a specialized health-tech funding announcement that is unlikely to directly alter day-to-day B2B marketing operations or campaign execution.",
+        "needs_validation": false,
+        "validation_note": ""
       }
     },
     {
@@ -1306,6 +1872,68 @@
       }
     },
     {
+      "id": "dfd58a3e86cfcc2c",
+      "title": "Lenskart Backs AI Customer Engagement Startup Comify",
+      "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/",
+      "canonical_url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T10:41:58Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "The developing company Comify is headquartered in Delhi NCR, India, and the funding originates from an Indian retailer.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Eyewear retailer Lenskart has backed AI-based customer engagement startup Comify in its maiden funding round as it looks to expand in the US market. Besides doubling down on the international market, the Delhi NCR-based startup intends to strengthen its decisioning engine and hire across machine…",
+      "companies": [
+        "Lenskart",
+        "Comify",
+        "AjnaLens",
+        "GeoIQ",
+        "iiNeer"
+      ],
+      "topics": [
+        "martech",
+        "ai agents",
+        "customer engagement",
+        "funding",
+        "crm"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:31:47Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that eyewear retailer Lenskart has backed AI-based customer engagement startup Comify in its maiden funding round. Comify, founded in 2025 by ex-Lenskart executive Anurag Srivastava, builds a B2B customer engagement platform utilising 'one AI agent per customer' to autonomously manage communications, channels, and timing. Following the undisclosed investment, Lenskart's head of tech and product Ramneek Khurana will join Comify's board, and Comify plans to expand in the US market, strengthen its decisioning engine, and hire engineering and ML staff.",
+        "summary": "Inc42 reports that Delhi NCR-based startup Comify has secured investment from eyewear retailer Lenskart in its maiden funding round. Comify provides a B2B customer engagement platform built on the concept of allocating one autonomous AI agent per customer to handle interaction decisions regarding timing, channel, and messaging content. Lenskart, an existing customer of Comify, made the investment to support Comify's US market expansion and team growth, with Lenskart's Ramneek Khurana joining the startup's board. Comify claims to have scaled to 50 million customers in its first year and delivered over one billion decisions. This development highlights the growing adoption of autonomous AI agents for managing omnichannel customer journeys at scale.",
+        "why_it_matters": "For B2B marketing and CRM professionals, the shift toward autonomous AI agents that independently decide channel, timing, and messaging represents a potential evolution beyond traditional rule-based marketing automation and journey builders. Platforms like Comify signal a move away from manual segmentation towards systems where AI agents dynamically optimise outreach per individual. As more brands adopt agentic workflows for customer engagement, marketers will need to adapt their campaign strategies from crafting static paths to managing autonomous engagement rules.",
+        "applications": [
+          "Exploring autonomous AI agents to dynamically handle customer touchpoints across email, WhatsApp, and other channels without rigid pre-set workflows",
+          "Utilising AI-driven decisioning engines to determine optimal send times and suppression rules for individual contacts",
+          "Scaling personalised lifecycle marketing campaigns for large customer databases without proportionally increasing manual operations team size",
+          "Analysing performance metrics generated by AI-led decisioning engines to refine targeting parameters and engagement frequency"
+        ],
+        "recommendations": [
+          "Explore emerging martech platforms that utilise autonomous AI agents for omnichannel decision-making; expected benefit is reduced manual journey configuration and improved timing relevance",
+          "Test AI-driven send-time optimisation and channel selection tools within existing CRM or email marketing stacks to benchmark against standard rule-based triggers",
+          "Audit current customer engagement workflows to identify touchpoints that could benefit from autonomous AI agent oversight, particularly in retention and lifecycle management",
+          "Evaluate vendor claims regarding autonomous decision-making against internal data privacy and compliance standards before implementation"
+        ],
+        "priority_reason": "It highlights an emerging trend in autonomous AI agents for customer engagement that may influence future martech stack capabilities, though the startup is in its early stages.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
       "id": "b1983aa9f6cf6d81",
       "title": "Travelstack IPO: Offer size, financial report card, risk factors & other takeaways",
       "url": "https://www.medianama.com/2026/12/223-travelstack-ipo-offer-size-financials-risks/",
@@ -1436,6 +2064,36 @@
       }
     },
     {
+      "id": "f84d43ab5a6045e1",
+      "title": "HubSpot (HUBS) Is Shifting 80% Of Resources To AI Customer Engagement",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2RpR0FnMkdneGV1Tm5Lb3JyeTh3LTlwUVhEWGUwRTFfWEE5Ul93NFdDdVFpalFQQ1pNZkR6UFo1clFZcmVyWGY3ZTI5OElnM3pQMWk5WGxWV3FjZEhfZHRZWWh0SXFrTFdXaHNQTlFBdmJDLVc4Z052YUppZkg5bG00bzlWMDJFekU4YXY0d1kzOU05U1JPYUJMdVZQUEFWUGhyeFI0TktRWVNDUFVHVHhwcmE0V3lVLTR3WlFEbDFURkxpS1A40gHHAUFVX3lxTE5TZGlHQWcyR2d4ZXVObktvcnJ5OHctOXBRWERYZTBFMV9YQTlSX3c0V0N1UWlqUVBDWk1mRHpQWjVyUVlyZXJYZjdlMjk4SWczelAxaTlYbFZXcWNkSF9kdFlZaHRJcWtMV1doc1BOUUF2YkMtVzhnTnZhSmlmSDlsbTRvOVYwMkV6RThhdjR3WTM5TTlTUk9hQkx1VlBQQVZQaHJ4UjROS1FZU0NQVUdUeHByYTRXeVUtNHdaUURsMVRGTGlLUDg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2RpR0FnMkdneGV1Tm5Lb3JyeTh3LTlwUVhEWGUwRTFfWEE5Ul93NFdDdVFpalFQQ1pNZkR6UFo1clFZcmVyWGY3ZTI5OElnM3pQMWk5WGxWV3FjZEhfZHRZWWh0SXFrTFdXaHNQTlFBdmJDLVc4Z052YUppZkg5bG00bzlWMDJFekU4YXY0d1kzOU05U1JPYUJMdVZQUEFWUGhyeFI0TktRWVNDUFVHVHhwcmE0V3lVLTR3WlFEbDFURkxpS1A40gHHAUFVX3lxTE5TZGlHQWcyR2d4ZXVObktvcnJ5OHctOXBRWERYZTBFMV9YQTlSX3c0V0N1UWlqUVBDWk1mRHpQWjVyUVlyZXJYZjdlMjk4SWczelAxaTlYbFZXcWNkSF9kdFlZaHRJcWtMV1doc1BOUUF2YkMtVzhnTnZhSmlmSDlsbTRvOVYwMkV6RThhdjR3WTM5TTlTUk9hQkx1VlBQQVZQaHJ4UjROS1FZU0NQVUdUeHByYTRXeVUtNHdaUURsMVRGTGlLUDg?oc=5",
+      "source": "Simply Wall St",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-07T09:10:38Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "e60a4f4efc1de777",
       "title": "Healthcare focused VC firm HealthKois raises $80M as first close for Fund III",
       "url": "https://yourstory.com/2026/12/healthcare-vc-firm-healthkois-80-million-first-close-fund-iii",
@@ -1446,23 +2104,57 @@
       "credibility": "publication",
       "published_at": "2026-12-07T09:01:31Z",
       "collected_at": "2026-12-07T22:01:45Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "Global",
-      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The announcement explicitly highlights India as a key market and features prominent Indian healthtech startups like Qure.ai, Redcliffe Labs, and ekincare in its portfolio.",
       "priority": "Medium",
       "priority_score": 7,
       "excerpt": "HealthKois, a healthcare-focused impact investment platform, has raised $80 million in the first close of its third fund, which has a target corpus of $250 million. The fund has attracted a mix of domestic and international investors, including development finance institutions, strategic healthcare…",
-      "companies": [],
+      "companies": [
+        "HealthKois",
+        "DEG",
+        "J&J Impact Ventures",
+        "Wire Group",
+        "Qure.ai",
+        "GoApptiv",
+        "Redcliffe Labs",
+        "Medikabazaar"
+      ],
       "topics": [
-        "raises"
+        "venture capital",
+        "healthtech",
+        "artificial intelligence",
+        "impact investing",
+        "funding"
       ],
       "also_covered_by": [],
       "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
+      "classification": "ai",
+      "ai_attempts": 1,
       "analysis": {
-        "status": "pending"
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:31:57Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that healthcare-focused impact investment platform HealthKois has raised $80 million in the first close of its third fund, targeting a total corpus of $250 million. The fund's investors include DEG, J&J Impact Ventures, and Wire Group, with capital directed toward early-growth and growth-stage companies in healthtech, medtech, life sciences, healthcare delivery, and climate health. The firm's existing portfolio includes companies such as Qure.ai, GoApptiv, Redcliffe Labs, Medikabazaar, Wysa, and ekincare.",
+        "summary": "HealthKois has successfully secured an $80 million first close for its Fund III, aiming for a total corpus of $250 million to invest in healthcare and healthtech startups. Backed by institutional investors like DEG and J&J Impact Ventures, the fund will target sectors including healthtech, medtech, and life sciences, with a specific focus on artificial intelligence and deeptech applications. The firm's leadership highlights a strategy of backing businesses that enhance healthcare affordability, accessibility, and quality across markets like India, Europe, and Asia. Portfolio companies from previous funds include notable healthtech and AI-driven platforms like Qure.ai and Wysa.",
+        "why_it_matters": "This development signals a significant influx of capital into the healthtech and AI-driven healthcare sectors, which directly impacts B2B marketers operating within the healthcare, pharmaceutical, and medtech spaces. As HealthKois portfolio companies expand their operations using this fresh funding, demand for specialized B2B marketing, lead generation, and CRM automation tailored to the healthcare ecosystem will increase. B2B vendors servicing these funded startups may see enhanced budgets for marketing technology and sales-marketing alignment initiatives.",
+        "applications": [
+          "Targeting newly funded HealthKois portfolio companies (such as healthtech startups) for B2B martech, CRM, or analytics solutions",
+          "Aligning B2B email campaign messaging with healthcare productivity and AI adoption themes emphasized by the fund",
+          "Developing specialized WhatsApp automation workflows for healthcare delivery and life sciences B2B engagement",
+          "Pitching marketing analytics and lead generation services to early-growth healthtech firms scaling their operations"
+        ],
+        "recommendations": [
+          "Explore outbound campaigns targeting HealthKois portfolio companies; relevant tool types include CRM and sales intelligence platforms; likely benefit is capturing early-stage B2B contract opportunities; implementation consideration requires tailoring messaging to healthcare compliance and clinical efficiency.",
+          "Monitor funding announcements from specialized venture firms to identify high-potential B2B accounts; relevant tool types include funding intelligence databases; likely benefit is prioritized pipeline generation; implementation consideration involves cross-referencing tech stack requirements of target healthtech firms.",
+          "Test industry-specific content marketing focusing on AI adoption in healthcare; relevant tool types include content management and email automation platforms; likely benefit is higher engagement from healthtech decision-makers; implementation consideration requires keeping content grounded in clinical productivity themes."
+        ],
+        "priority_reason": "While it represents a major funding event for the healthtech sector that creates B2B sales opportunities, it does not directly change day-to-day marketing operations or platform policies.",
+        "needs_validation": false,
+        "validation_note": ""
       }
     },
     {
@@ -1479,23 +2171,54 @@
       "category": "martech",
       "category_label": "Marketing Technology",
       "region": "India",
-      "region_reason": "Article body references Indian market context (bharat, crore, hyderabad).",
-      "priority": "Medium",
+      "region_reason": "The article focuses entirely on Indian startups, regional state policies in Telangana, and executive appointments at Google India.",
+      "priority": "Low",
       "priority_score": 8,
       "excerpt": "From Namma Yatri raising Rs 27 crore in funding to Trackk raising $8 million to Google India's new Vice President of Government Affairs and Public Policy, YourStory brings you today’s headlines with the latest developments across sectors. Latest News Telangana unveils 13 new policies, 51 industrial…",
-      "companies": [],
+      "companies": [
+        "Google",
+        "Trackk",
+        "HealthKois",
+        "PathnSitu Biotechnologies",
+        "Moving Tech Innovations",
+        "The Sweet Change",
+        "Z47",
+        "Lightspeed"
+      ],
       "topics": [
-        "acquisition",
-        "raises",
-        "funding round",
-        "series a"
+        "startup funding",
+        "india tech ecosystem",
+        "policy updates",
+        "venture capital"
       ],
       "also_covered_by": [],
       "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
+      "classification": "ai",
+      "ai_attempts": 1,
       "analysis": {
-        "status": "pending"
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:32:07Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports several funding rounds and leadership updates in its December 7, 2026 daily roundup, including Telangana unveiling 13 sector-specific policies and 51 industrial parks, HealthKois raising $80 million in the first close of its third fund, and Shivnath Thukral joining Google India as Vice President of Government Affairs and Public Policy. Additional items include Trackk raising $8 million in Series A funding, PathnSitu Biotechnologies securing Rs 105 crore, Moving Tech Innovations (Namma Yatri's parent company) raising Rs 27 crore, and The Sweet Change raising Rs 7.5 crore in a Pre-Series A round. The provided text cuts off before detailing the full revenue figures of The Sweet Change.",
+        "summary": "The YourStory daily roundup covers multiple ecosystem updates spanning regional policy announcements, venture funding, and executive appointments in India. Key developments include Telangana launching industrial policies targeting a $3-trillion economy by 2047, Google consolidating its India policy engagement under newly appointed VP Shivnath Thukral, and several startups—such as Trackk and Moving Tech Innovations—securing capital to scale operations. While these items represent general business news rather than direct marketing tools, they reflect broader economic growth and regulatory shifts in the Indian market. B2B marketers can use this high-level intelligence to map enterprise growth, regional expansion, and shifts in target industries.",
+        "why_it_matters": "For B2B marketers targeting the Indian ecosystem, these funding rounds and regional expansions signal pockets of growth and increased budget availability in fintech, healthcare, and mobility sectors. Google's structural shift to unite all product policy engagement under a single leader indicates an evolving regulatory environment that may influence digital advertising, data compliance, and AI deployments in India. Furthermore, regional policy pushes like Telangana's industrial parks create new geographic clusters for B2B tech adoption and regional marketing initiatives.",
+        "applications": [
+          "Identify newly funded companies like Trackk or Moving Tech Innovations for targeted account-based marketing (ABM) campaigns.",
+          "Monitor regulatory and compliance updates driven by Google India's unified policy leadership to adjust digital advertising and data strategies.",
+          "Target B2B outreach toward expanding industrial and technology sectors in Telangana as new business parks are established.",
+          "Incorporate healthcare and fintech sector trends into content marketing and thought leadership strategies based on recent capital inflows."
+        ],
+        "recommendations": [
+          "Review CRM target accounts to flag startups that recently closed funding rounds for immediate outbound sales alignment.",
+          "Monitor regulatory announcements from Google India's policy division to ensure upcoming email and ad campaigns comply with shifting standards.",
+          "Audit regional market segments in India to identify opportunities for localized campaigns tied to new state industrial policies.",
+          "Track competitor movements in sectors experiencing high venture activity, such as fintech and health tech, to optimize value propositions."
+        ],
+        "priority_reason": "The roundup provides general startup and funding news rather than immediate actionable platform changes for marketing operations.",
+        "needs_validation": true,
+        "validation_note": "Verify the complete text of the original YourStory article to capture any trailing sentences regarding The Sweet Change or other listed startups."
       }
     },
     {
@@ -2234,6 +2957,70 @@
           "Implement marketing analytics dashboards to track cross-border lead attribution and sales pipeline velocity following the expansion."
         ],
         "priority_reason": "While interesting for healthcare sector growth, it does not directly change day-to-day tactics for general B2B marketing operations.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "36b6fcccf829493c",
+      "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
+      "url": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/",
+      "canonical_url": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-07T04:19:28Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on an Indian startup's IPO on the BSE and NSE, operating within the Indian financial and lending market.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Lending tech startup Fibe has fixed a price band of ₹170 to ₹179 per share for its upcoming IPO, targeting a post-issue valuation of about ₹6,800.8 Cr (about $730 Mn) at the upper end. The IPO of its parent, Social Worth Technologies, comprises a fresh issue worth ₹750 Cr and an OFS of up to 3.73…",
+      "companies": [
+        "Fibe",
+        "Social Worth Technologies",
+        "EarlySalary Services",
+        "TPG",
+        "Norwest Capital",
+        "Eight Roads Ventures India III",
+        "Piramal Finance",
+        "Kariba Holdings V Mauritius II"
+      ],
+      "topics": [
+        "IPO",
+        "Fintech",
+        "Customer Acquisition",
+        "Merchant Ecosystem",
+        "India"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:32:18Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that lending tech startup Fibe has fixed an IPO price band of ₹170 to ₹179 per share, targeting a post-issue valuation of about ₹6,800.8 Cr. The parent entity, Social Worth Technologies, is raising a fresh issue of ₹750 Cr alongside an offer for sale (OFS) of up to 3.73 Cr shares, with the IPO scheduled to open on Thursday and close on December 14. Inc42 also notes that Fibe's consolidated net profit jumped 78.5% to ₹224.6 Cr in H1 FY27, with operating revenue reaching ₹1,101.5 Cr.",
+        "summary": "Lending tech startup Fibe has announced its IPO price band of ₹170 to ₹179 per share, aiming for a valuation of around ₹6,800.8 Cr. The public offering comprises a fresh issue of ₹750 Cr and an offer for sale, with listing expected on the BSE and NSE on December 17. Financially, Fibe reported strong growth with operating revenue surging 57.7% to ₹1,101.5 Cr in H1 FY27, backed by an expanding merchant network and purpose-driven financing initiatives. B2B marketers should note the company's reliance on a vast merchant network and high organic customer acquisition metrics.",
+        "why_it_matters": "Fibe's heavy reliance on a merchant network spanning nearly 13,000 touchpoints across India highlights the effectiveness of B2B2C channel partnerships in scaling customer acquisition cost-efficiently. Marketers working in fintech, embedded finance, or B2B SaaS serving lending institutions can observe how purpose-driven financing drives over half of new customer acquisition. As Fibe transitions into a publicly listed entity, its disclosures offer benchmarks on unit economics, merchant ecosystem scaling, and zero-cost customer acquisition models in the Indian fintech sector.",
+        "applications": [
+          "Evaluate partnership models with fintech platforms like Fibe to offer embedded finance or purpose-driven financing to B2B customers in education, healthcare, and ecommerce sectors.",
+          "Analyze Fibe's zero-cost customer acquisition methods through merchant touchpoints to optimize indirect distribution and channel partner strategies.",
+          "Benchmark customer acquisition cost (CAC) and merchant network expansion metrics against Fibe's reported performance in the Indian digital lending market.",
+          "Incorporate unsecured lending risk metrics and asset quality indicators into B2B financial services marketing campaigns targeting lending partners."
+        ],
+        "recommendations": [
+          "Explore co-marketing initiatives with digital lenders; relevant tool types include partner portal software and ecosystem analytics; likely benefit is reduced CAC through shared merchant networks; implementation requires establishing clear attribution models for partner-led customer acquisition.",
+          "Test embedded finance widgets on B2B e-commerce platforms; relevant tool types include API-driven lending integrations; likely benefit is higher average order value and conversion rates; implementation considerations involve regulatory compliance in the Indian lending market.",
+          "Audit current B2B channel partner programs; relevant tool types include PRM (Partner Relationship Management) software; likely benefit is improved visibility into indirect sales touchpoints; implementation requires aligning sales incentives with partner activation rates."
+        ],
+        "priority_reason": "It provides useful market intelligence on scaling B2B2C merchant networks and unit economics in the Indian fintech ecosystem, though it does not directly alter marketing operations tools.",
         "needs_validation": false,
         "validation_note": ""
       }
@@ -3013,6 +3800,63 @@
       "ai_attempts": 0,
       "analysis": {
         "status": "pending"
+      }
+    },
+    {
+      "id": "548b4d663bb71f1b",
+      "title": "Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
+      "canonical_url": "https://searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389",
+      "source": "Search Engine Journal",
+      "source_id": "search-engine-journal",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-06T21:33:11Z",
+      "collected_at": "2026-12-08T00:30:36Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "The guidance concerns Google Ads Smart Bidding functionality globally rather than being specific to the Indian market.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. The post Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals appeared first on Search Engine Journal .",
+      "companies": [
+        "Google"
+      ],
+      "topics": [
+        "Smart Bidding",
+        "B2B Marketing",
+        "Lead Generation",
+        "Google Ads",
+        "Conversion Tracking"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-08T00:32:28Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Search Engine Journal reports that Google's Ginny Marvin has explained how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. The provided text does not contain further specifics regarding implementation steps or thresholds.",
+        "summary": "Google has provided guidance for low-volume B2B accounts on how to configure Smart Bidding goals using qualified leads and closed deals as secondary conversions. Based on the excerpt, this approach helps B2B marketers feed necessary conversion signals back into Google Ads when lead volumes are traditionally low. Interpreting this development, it addresses a common constraint in B2B performance marketing where top-of-funnel volume is insufficient for standard algorithmic learning. By leveraging secondary conversion actions linked to closed deals, campaigns can optimize closer to actual revenue rather than raw form fills.",
+        "why_it_matters": "B2B marketers frequently struggle with low conversion volumes in Google Ads, which hampers the performance of automated bidding strategies like target CPA or target ROAS. Utilizing closed-deal data as secondary conversions bridges the gap between top-of-funnel lead generation and bottom-line revenue. This alignment improves lead quality and helps marketing operations prove pipeline value directly within ad platforms.",
+        "applications": [
+          "Map CRM closed-deal stages back into Google Ads as secondary conversion actions.",
+          "Structure B2B lead generation campaigns to optimize for qualified lead milestones alongside final sales.",
+          "Adjust Smart Bidding target parameters to accommodate sparse conversion data in niche B2B sectors.",
+          "Align marketing analytics reporting between CRM revenue data and ad platform conversion tracking."
+        ],
+        "recommendations": [
+          "Review current CRM integration with Google Ads to assess readiness for importing closed-deal conversion data; tool type: CRM and ad platform connectors; benefit: feeds accurate offline conversion data to algorithms; consideration: requires robust data hygiene and matching keys.",
+          "Test secondary conversion configurations on a low-volume B2B campaign to evaluate algorithm stability; tool type: Google Ads; benefit: improves bidding accuracy without requiring massive lead volume; consideration: monitor for sufficient conversion frequency over a rolling window.",
+          "Audit existing lead status definitions to ensure marketing and sales teams agree on what constitutes a qualified lead for ad targeting; tool type: sales enablement and alignment frameworks; benefit: prevents bidding on low-intent traffic; consideration: requires ongoing cross-departmental communication."
+        ],
+        "priority_reason": "It offers useful strategic direction for B2B marketers managing low-volume ad accounts, though the full implementation details require checking the source article.",
+        "needs_validation": true,
+        "validation_note": "Verify the exact conversion volume thresholds mentioned in the original Search Engine Journal article and any specific setup instructions provided by Ginny Marvin."
       }
     },
     {
@@ -3837,652 +4681,6 @@
       "ai_attempts": 0,
       "analysis": {
         "status": "pending"
-      }
-    },
-    {
-      "id": "933141f20c82638f",
-      "title": "Anthropic wants to teach Claude morality. Religious scholars have doubts.",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1k4dHVhSE9BSk5aakVhdzFTUUNUOGl5Y0VYamR5UjExSzREcHpObG9adzkzU09kOUdhLWE0eHJFeGE3b0stLTFZY2xlRlBfWUxFbHFlWDJWejh4TWxiaVI5Z01hY3J5Ukp0R0M0Y0UxaWFHbXdIYjhIeFVzNG1NN2ZhMTRQQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1k4dHVhSE9BSk5aakVhdzFTUUNUOGl5Y0VYamR5UjExSzREcHpObG9adzkzU09kOUdhLWE0eHJFeGE3b0stLTFZY2xlRlBfWUxFbHFlWDJWejh4TWxiaVI5Z01hY3J5Ukp0R0M0Y0UxaWFHbXdIYjhIeFVzNG1NN2ZhMTRQQQ?oc=5",
-      "source": "Vox",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T12:30:00Z",
-      "collected_at": "2026-12-05T17:23:20Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "92d205b930325cfe",
-      "title": "Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week",
-      "url": "https://inc42.com/buzz/groww-physicswallah-gain-as-new-age-tech-stocks-add-4-bn-in-m-cap-this-week/",
-      "canonical_url": "https://inc42.com/buzz/groww-physicswallah-gain-as-new-age-tech-stocks-add-4-bn-in-m-cap-this-week",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-05T12:00:11Z",
-      "collected_at": "2026-12-05T17:23:20Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The developments focus entirely on Indian tech stocks, local stock exchanges, the Reserve Bank of India, and Indian startups.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "A majority of new-age tech stocks advanced this week, although gains across the pack contrasted with sharp declines in some counters. Of the 69 new-age tech stocks under Inc42’s coverage, 38 gained between 0.15% and 13.3%, while the remaining 31 declined between 0.05% and 18.2%. LEAP India led the…",
-      "companies": [
-        "Groww",
-        "PhysicsWallah",
-        "LEAP India",
-        "ideaForge",
-        "Urban Company",
-        "Eternal",
-        "Nykaa",
-        "Shadowfax"
-      ],
-      "topics": [
-        "Tech Stocks",
-        "Enterprise AI",
-        "Market Capitalisation",
-        "IPO Pipeline",
-        "RBI Policy"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-05T17:23:42Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that new-age Indian tech stocks added $4 Bn in market capitalisation this week, bringing the total to $178.3 Bn. Groww gained 8.3% to close at ₹240.85, while companies like LEAP India and ideaForge also saw strong rises. Meanwhile, Eternal launched an enterprise AI platform named Ether, enabling employees to build applications and workflows without coding expertise.",
-        "summary": "Inc42's weekly market roundup highlights a broad advance across Indian new-age tech stocks, pushing combined market capitalisation up by $4 Bn despite mixed counter performances and notable declines in firms like TAC Infosec. Key corporate moves included multiple firms touching fresh 52-week highs, major stakeholder share sales by SoftBank and Resilient Asset Management, and pipeline updates on upcoming IPOs like InCred Holdings and OYO parent PRISM. Additionally, Eternal launched 'Ether' for enterprise AI development, while broader macroeconomic indicators showed the RBI raising the repo rate by 50 basis points to 6%.",
-        "why_it_matters": "The expansion of enterprise AI platforms like Eternal's Ether within the Indian tech ecosystem signals a growing accessibility of no-code AI tooling for local businesses. For B2B marketers, the availability of platforms supporting extensive integrations and autonomous AI agents allows for faster internal workflow automation and campaign deployment without heavy engineering reliance. Simultaneously, the robust activity in India's tech stock and IPO markets points to healthy corporate capitalization, which generally translates into stronger B2B tech budgets and enterprise spending in the region.",
-        "applications": [
-          "Explore Eternal's Ether platform to test no-code AI agents for automating lead routing and qualification workflows.",
-          "Benchmark tech stack integrations against platforms boasting over 1,100 integrations to streamline marketing analytics and data orchestration.",
-          "Target scaling Indian tech companies and newly capitalized startups for B2B SaaS solutions and marketing services.",
-          "Incorporate macroeconomic shifts, such as RBI interest rate changes, into quarterly B2B marketing budget planning and customer acquisition cost forecasts."
-        ],
-        "recommendations": [],
-        "priority_reason": "While the broader market update is background information, the launch of enterprise AI tooling and robust tech sector funding metrics directly impact local B2B operational strategies.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "333fd5b5b016c71c",
-      "title": "Polestar Analytics promotes Sonali Srivastava to AVP - Marketing",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHNKeFNUVVpiRDU5YUdOM1d5Qjd4c1BQRTFjOERMOUM5amRsckpaZWxjcTRoWGhPaFkwWE1XX3ozdE1LcGduUWhXS2ZIcUJfOWQ4TjI3WHJaU3pIc3dxanQzeGFsbk5XdG0ya0ZSTlRSUUQ1VGNfQXpVSllaOXlRa0dhUHp3V2QyemxQRG40ZS1vOFNUeGxEdThFSVZJTlJpdnJXeUFoaFd5dFc1T0dQeGFlenk1dEVSOEVxSEVRVDh2UGlW?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHNKeFNUVVpiRDU5YUdOM1d5Qjd4c1BQRTFjOERMOUM5amRsckpaZWxjcTRoWGhPaFkwWE1XX3ozdE1LcGduUWhXS2ZIcUJfOWQ4TjI3WHJaU3pIc3dxanQzeGFsbk5XdG0ya0ZSTlRSUUQ1VGNfQXpVSllaOXlRa0dhUHp3V2QyemxQRG40ZS1vOFNUeGxEdThFSVZJTlJpdnJXeUFoaFd5dFc1T0dQeGFlenk1dEVSOEVxSEVRVDh2UGlW?oc=5",
-      "source": "Exchange4Media",
-      "source_id": "gnews-exchange4media",
-      "via": "Google News: exchange4media",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T10:42:26Z",
-      "collected_at": "2026-12-05T17:23:20Z",
-      "category": "analytics",
-      "category_label": "Marketing Analytics",
-      "region": "Global",
-      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
-      "priority": "Low",
-      "priority_score": 5,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "analytics"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "41987f2187690682",
-      "title": "Google's Gemini Steals 14% of Claude's Coding Calls in Two Weeks; $200 Monthly Plan Now Offers Better Value",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tU0ZpamVmSUkxRGR4TkhldUh0azhzM1duRUJQSF9WbmdlUGVSelRDWngwZURUaldBOXhDQjdJd0dmWHNPbm1vR2xleEV0VEhYOEsweDB4TUN4czBCczkySUJaOTlfc2tpWnhEeFNGZ21iaGotUUE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tU0ZpamVmSUkxRGR4TkhldUh0azhzM1duRUJQSF9WbmdlUGVSelRDWngwZURUaldBOXhDQjdJd0dmWHNPbm1vR2xleEV0VEhYOEsweDB4TUN4czBCczkySUJaOTlfc2tpWnhEeFNGZ21iaGotUUE?oc=5",
-      "source": "BigGo Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T10:36:00Z",
-      "collected_at": "2026-12-05T17:23:20Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "gemini",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "38e6998e49d0cd76",
-      "title": "OpenAI appoints Karthik Sathuragiri as B2B marketing lead for India",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTWE4X3YtUXBmb0ZpWTdwclZHcWwzcE92R1o2WGVPOGU3cXhCUFdqeFhEa2ttQmZqQ1dyNWNKSkFFME9PVmNkZ3dGOU5TaGtfbHBaX3Y3V0ZJTGdicDZ3OTNmMEpYN2lGd0ZQQUZkb1Eta2RpX3lqZTZpal9kazRMQkw4MWhTVUJJRDhnWW1ERlZtc1diTUE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTWE4X3YtUXBmb0ZpWTdwclZHcWwzcE92R1o2WGVPOGU3cXhCUFdqeFhEa2ttQmZqQ1dyNWNKSkFFME9PVmNkZ3dGOU5TaGtfbHBaX3Y3V0ZJTGdicDZ3OTNmMEpYN2lGd0ZQQUZkb1Eta2RpX3lqZTZpal9kazRMQkw4MWhTVUJJRDhnWW1ERlZtc1diTUE?oc=5",
-      "source": "MediaBrief",
-      "source_id": "gnews-b2b",
-      "via": "Google News: B2B marketing",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T10:26:31Z",
-      "collected_at": "2026-12-05T17:23:20Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "Headline references India-specific context (india).",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "b2b"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "d43991b13572aa05",
-      "title": "AWS, Anthropic & OpenAI: This Week's Top Five Stories in AI",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3BmWlZfVFhjb3lYZVdISGU5WFJFTVczMldIc1pYd3FsYzZ2Mk9UdWpNR0NwdU1SdTgyUWZzellvSGZmUnBsUS1MUXdoMGYtQnB2VDlhay1ZQ1llTmpRQ1VzWjhBRDh0dlFDMF80RkJlZjQwSkxCWWNITGdfbGp0SE9OM0QtRDcwX1NPS3FTQk9NT0szSE1yWjJpV3RkQTJIeElKQTNXTl9qUkpiTG1BMnc4Yw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3BmWlZfVFhjb3lYZVdISGU5WFJFTVczMldIc1pYd3FsYzZ2Mk9UdWpNR0NwdU1SdTgyUWZzellvSGZmUnBsUS1MUXdoMGYtQnB2VDlhay1ZQ1llTmpRQ1VzWjhBRDh0dlFDMF80RkJlZjQwSkxCWWNITGdfbGp0SE9OM0QtRDcwX1NPS3FTQk9NT0szSE1yWjJpV3RkQTJIeElKQTNXTl9qUkpiTG1BMnc4Yw?oc=5",
-      "source": "AI Magazine",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T09:30:00Z",
-      "collected_at": "2026-12-05T17:23:20Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "openai",
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "04a1bd4ebc04262e",
-      "title": "Daiichi Life to Deploy Anthropic's Mythos on 36.5M Records",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTFTUFdqR3d2dk1YM3ZjbTZ5Mnctc25zWUJwek5oZUNmY215NEJmV21WV25hcTRpTmhSTnNyYkpCYUdmdExCclFyRlU2ZjMzemFMS1ZKeGdNalJwWTBaOHBMNUlqbFZvQVVFVTNTRmtXeTR2WW9oN05JbmM1ZW05R091eHpvTWFiTlFV?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTFTUFdqR3d2dk1YM3ZjbTZ5Mnctc25zWUJwek5oZUNmY215NEJmV21WV25hcTRpTmhSTnNyYkpCYUdmdExCclFyRlU2ZjMzemFMS1ZKeGdNalJwWTBaOHBMNUlqbFZvQVVFVTNTRmtXeTR2WW9oN05JbmM1ZW05R091eHpvTWFiTlFV?oc=5",
-      "source": "AI Weekly",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T09:28:54Z",
-      "collected_at": "2026-12-05T17:23:20Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "819f28e69b8a52d5",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "canonical_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI News",
-      "source_id": "openai-news",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-05T09:00:00Z",
-      "collected_at": "2026-12-06T00:30:26Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The announcement concerns global web cryptography standards and involves multinational AI organisations OpenAI and Anthropic.",
-      "priority": "Medium",
-      "priority_score": 13,
-      "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "companies": [
-        "OpenAI",
-        "Anthropic",
-        "NIST"
-      ],
-      "topics": [
-        "Cryptography",
-        "Security",
-        "Post-quantum standards",
-        "Infrastructure"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-06T00:30:37Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "OpenAI News reports that OpenAI and Anthropic have issued a joint statement regarding recent advances in cryptography. The publishers note that weaknesses exist in some cryptography currently used online. Additionally, they state that both organisations support the faster adoption of NIST's post-quantum standards, which remain unaffected by these weaknesses.",
-        "summary": "OpenAI and Anthropic have jointly highlighted vulnerabilities in certain online cryptographic methods. To address these security concerns, both companies are advocating for the accelerated industry-wide adoption of National Institute of Standards and Technology (NIST) post-quantum standards. While the text is brief, it signals a significant collaborative warning from leading AI developers regarding underlying web security infrastructure.",
-        "why_it_matters": "Cryptographic vulnerabilities and subsequent shifts towards post-quantum standards can impact web infrastructure, data security protocols, and the reliability of digital communication channels that B2B marketers rely on. Ensuring secure data transmission and maintaining compliance with evolving encryption standards is vital for protecting sensitive CRM data, lead information, and customer interactions.",
-        "applications": [
-          "Review current web infrastructure and data transfer security protocols used for landing pages and lead capture forms",
-          "Consult with IT and cybersecurity teams regarding the organisation's roadmap for adopting NIST post-quantum cryptographic standards",
-          "Audit third-party MarTech and CRM integrations to ensure vendor compliance with modern security and encryption requirements"
-        ],
-        "recommendations": [
-          "Explore current SSL/TLS certificate configurations and encryption algorithms across all marketing domains; tool type: security audit platforms; benefit: mitigates risk of data interception; implementation consideration: requires coordination with IT security teams",
-          "Review vendor roadmaps for email service providers and CRM platforms regarding post-quantum cryptography readiness; tool type: vendor assessment questionnaires; benefit: ensures long-term data protection; implementation consideration: potential need to switch non-compliant vendors",
-          "Monitor official NIST guidelines on post-quantum cryptography for updates affecting enterprise software; tool type: regulatory tracking alerts; benefit: proactive compliance; implementation consideration: assign a designated compliance owner"
-        ],
-        "priority_reason": "While it impacts underlying internet security and infrastructure relevant to MarTech, the short excerpt lacks specific implementation deadlines for B2B marketers.",
-        "needs_validation": true,
-        "validation_note": "Verify the full joint statement on OpenAI or Anthropic's newsroom to check for specific timelines, affected systems, or recommended actions for enterprise technology stacks."
-      }
-    },
-    {
-      "id": "a827410e545dfa19",
-      "title": "Copilot Cowork Learns Account-Based Marketing From Dynamics 365 Data",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTzJpN2JnQWdKZTBkMnNSY1J0VjFWNERlbUNwYl9uVFBQSlNjTmJIQ3V6ZmQ5YWo2TDdyek94RlMtQWxUY2pwdEZKSlVGdktVWlFlQm85SGplRXBHQW9xeW1nSF92QkZZRFA0NmhDTGw0dFA4R2lFRjF1OWZDeVRTNmM4R2d2TGtDRjVXSGdGbVh5SS1NQ2ZKakQxVU0tUQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTzJpN2JnQWdKZTBkMnNSY1J0VjFWNERlbUNwYl9uVFBQSlNjTmJIQ3V6ZmQ5YWo2TDdyek94RlMtQWxUY2pwdEZKSlVGdktVWlFlQm85SGplRXBHQW9xeW1nSF92QkZZRFA0NmhDTGw0dFA4R2lFRjF1OWZDeVRTNmM4R2d2TGtDRjVXSGdGbVh5SS1NQ2ZKakQxVU0tUQ?oc=5",
-      "source": "CX Today",
-      "source_id": "gnews-b2b",
-      "via": "Google News: B2B marketing",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T08:25:18Z",
-      "collected_at": "2026-12-05T08:30:30Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "account-based marketing"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "7b34743d6c3f031c",
-      "title": "Riemann hypothesis proven, claims Anthropic mathematician",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanRMbXYxSm1keXRnUENuc3NGdEJjVmp0STMzTVd5X29kOEwxZ1Bndk5IR05wYmt1Mml6Nm9zRGp2QUJXT3ZKZlRYcXVFLVRIYkdtVldySEJWOVYxMXo3QzhUZnEtb0NmZlBZZi1qdU1qd01aS01vRFE5TXExemFLNHdCWVc4X1pQbDVwMHl2ekcwTFZzeG5lOG83UdIBoAFBVV95cUxNOHl3Rl9OZVp3cTJVaVVtUXY5VFN3aGJPa2pyaklMUzRVQmVtR19CLVA4eGc4ZllPYjFMR3VxTl9CN0hEYnV2dW92eEc2TFVRa0JmcE5rYXgyZlVCOFR5eHhJM0l2VXdkZEs1ckxaajhFb0hoZkt3ajhjb3F4bENkVm5USGZRMjVrbXlvWXNlem9XQVkyUk1MTXAwOVBERUo3?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanRMbXYxSm1keXRnUENuc3NGdEJjVmp0STMzTVd5X29kOEwxZ1Bndk5IR05wYmt1Mml6Nm9zRGp2QUJXT3ZKZlRYcXVFLVRIYkdtVldySEJWOVYxMXo3QzhUZnEtb0NmZlBZZi1qdU1qd01aS01vRFE5TXExemFLNHdCWVc4X1pQbDVwMHl2ekcwTFZzeG5lOG83UdIBoAFBVV95cUxNOHl3Rl9OZVp3cTJVaVVtUXY5VFN3aGJPa2pyaklMUzRVQmVtR19CLVA4eGc4ZllPYjFMR3VxTl9CN0hEYnV2dW92eEc2TFVRa0JmcE5rYXgyZlVCOFR5eHhJM0l2VXdkZEs1ckxaajhFb0hoZkt3ajhjb3F4bENkVm5USGZRMjVrbXlvWXNlem9XQVkyUk1MTXAwOVBERUo3?oc=5",
-      "source": "Inquirer Technology",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T07:22:00Z",
-      "collected_at": "2026-12-05T08:13:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "635aa24dc68b52b6",
-      "title": "Claude for Education: Price, Schools and vs Claude Pro",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tNDB1NmhhUzNEeUNfR2ZoWXhRR1Z1Q0k4MGJBSk9wbEFhX2RmcVhPRzFuUF9sOFJMUGVsc19xQWpfSUlJWmJqR3QtdWhSX2w0a2pB?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tNDB1NmhhUzNEeUNfR2ZoWXhRR1Z1Q0k4MGJBSk9wbEFhX2RmcVhPRzFuUF9sOFJMUGVsc19xQWpfSUlJWmJqR3QtdWhSX2w0a2pB?oc=5",
-      "source": "Fello AI",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T07:10:12Z",
-      "collected_at": "2026-12-05T08:13:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "32dcd5d1bb39c28e",
-      "title": "Adobe and Microsoft Face Anthropic's AI Push, but Only One Looks Well Insulated",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpN0NHY0cyLWNjR2JValB6b2dVdDRVWFdBODhsaEo5UVRHdk9qV0hVa3h3VF83djJMSzdFZndOS2xWdnhxcjBIWVlkTHU1dVZSdmZaOWEzb3RqVHlDTzBQN0hiYWdONGtFakI5V3BJMmxMNW5mWWc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpN0NHY0cyLWNjR2JValB6b2dVdDRVWFdBODhsaEo5UVRHdk9qV0hVa3h3VF83djJMSzdFZndOS2xWdnhxcjBIWVlkTHU1dVZSdmZaOWEzb3RqVHlDTzBQN0hiYWdONGtFakI5V3BJMmxMNW5mWWc?oc=5",
-      "source": "BigGo Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T07:05:00Z",
-      "collected_at": "2026-12-05T08:13:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "6d64be205b60e159",
-      "title": "If Claude rewrote a dating app with its own moral code, what might it impose next?",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TZ1p1MExwSDJjbGQwRmJ1UWRBakhFTFRwUGtoMDJHNkxjUmVScXJISXh3U1lTYjUwcW9DdmQySGZlNFl6VjB2YU5melNOOWM5LUpzdzMxQmxUbmIxWDVBMmluSDFoYmxXVjV4TmRMWFlWdlJ6bDlVMUR3?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TZ1p1MExwSDJjbGQwRmJ1UWRBakhFTFRwUGtoMDJHNkxjUmVScXJISXh3U1lTYjUwcW9DdmQySGZlNFl6VjB2YU5melNOOWM5LUpzdzMxQmxUbmIxWDVBMmluSDFoYmxXVjV4TmRMWFlWdlJ6bDlVMUR3?oc=5",
-      "source": "Yahoo News UK",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T07:00:00Z",
-      "collected_at": "2026-12-05T08:13:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "d8238dbcffa5471b",
-      "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYlp5ZlVVZWtDZjY4VEI3cWNucWJIWndsXzVHVmM2MGxYRnRRT3BmTmdyNEpjaGdkeHA4aUl6OUtkVndOQXdPZ3VNeWFUMDBGTTFDdXNtcmVpR0c0clNCdHNGVVhfT2Q1SXlVT0hmVVM1VkFFa29mQXFvbG5ncGhPY19WWWhmTno1NDNQMGhnY1Z2eTFhbzBnamtCeUtKUy1RVVRRNnpGRWltY3ktYmktZVNhRVhmTTdRUUZ5c0RNYnJ5YVgy?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYlp5ZlVVZWtDZjY4VEI3cWNucWJIWndsXzVHVmM2MGxYRnRRT3BmTmdyNEpjaGdkeHA4aUl6OUtkVndOQXdPZ3VNeWFUMDBGTTFDdXNtcmVpR0c0clNCdHNGVVhfT2Q1SXlVT0hmVVM1VkFFa29mQXFvbG5ncGhPY19WWWhmTno1NDNQMGhnY1Z2eTFhbzBnamtCeUtKUy1RVVRRNnpGRWltY3ktYmktZVNhRVhmTTdRUUZ5c0RNYnJ5YVgy?oc=5",
-      "source": "The Motley Fool",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T05:53:02Z",
-      "collected_at": "2026-12-05T08:13:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [
-        {
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWVmVENhMm5UTS13a0QzY2N1MGFpVURfUjVBS2w1Q0tNNGJLbnpBRC1sVkhWbDNKSllfUWZkR3VZdVJteF9oVTctX2xTcXZaOWV6U21sSHN1a28wcDh4cDhIQno4bFpSc0RVYVM5OUJkT1RFRVdBcDlWa2x1OHNTSGxCZHlDR1ZLWHVvN2J5RFJfak5MeGVmdVJRVmFMT2F3MFo0?oc=5",
-          "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me."
-        }
-      ],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "05e952d93ce1db55",
-      "title": "Anthropic Rarely Publicizes Pre-Training Loss Curves, Warning the World Severely Overestimates the Training Compute Power of Its Most Powerful AI Models",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5c3RoajNfWkdzT2FYTng1T2JSX28tNHk4eENrMmxBSVl0VW9XNXhNV0xtdWxWODVQcUxoeG1iSC16MF83VkR6VmFxSUhjclNORE1V?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5c3RoajNfWkdzT2FYTng1T2JSX28tNHk4eENrMmxBSVl0VW9XNXhNV0xtdWxWODVQcUxoeG1iSC16MF83VkR6VmFxSUhjclNORE1V?oc=5",
-      "source": "eu.36kr.com",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-05T04:13:35Z",
-      "collected_at": "2026-12-05T08:13:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "ai models"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "e8c39171b790ff51",
-      "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
-      "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
-      "canonical_url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-05T03:30:05Z",
-      "collected_at": "2026-12-05T08:13:30Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "The report focuses entirely on Indian startup funding rounds, venture capital activity, and domestic M&A deals.",
-      "priority": "Medium",
-      "priority_score": 8,
-      "excerpt": "After a relatively muted November, Indian startup funding activity bounced back sharply in the first week of December. Homegrown new-age tech ventures raised around $219 Mn between November 30 and December 4, up 49% from the $147 Mn raised in the preceding week. The deal count also rose 20% to 18…",
-      "companies": [
-        "Astrobase",
-        "FarMart",
-        "Soket AI",
-        "Ixana",
-        "Ambak",
-        "Ripik.ai",
-        "Magic Inc",
-        "Secret Alchemist"
-      ],
-      "topics": [
-        "Startup Funding",
-        "Venture Capital",
-        "B2B Tech",
-        "AI Startups",
-        "M&A"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-05T08:13:52Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that Indian startup funding rose to about $219 Mn across 18 transactions between November 30 and December 4, representing a 49% increase from the previous week's $147 Mn. B2B and enterprise AI startups secured $55.6 Mn across six deals, with notable rounds including Soket AI ($23 Mn) and Ripik.ai ($14 Mn). The report also highlights several M&A transactions, including ITC in talks to acquire Vahdam India and PhysicsWallah acquiring stakes in Blackboard E-Learning and TeamLease.",
-        "summary": "Inc42 outlines the weekly venture capital funding and M&A activity within the Indian startup ecosystem. Funding bounced back strongly following a muted November, driven heavily by hardware, enterprise AI, and agritech sectors. For B2B marketers, this capital influx signals growing enterprise tech maturity and increased marketing budgets among well-funded local software and hardware vendors. The data provides a macro-level overview of which sectors are scaling up operations and attracting institutional backers.",
-        "why_it_matters": "An increase in venture funding for Indian B2B, AI, and martech-adjacent startups typically results in aggressive customer acquisition campaigns, larger marketing budgets, and expanded vendor ecosystems. B2B marketers can leverage this data to identify newly capitalized prospects who may have immediate software, agency, or consultancy needs. Furthermore, tracking M&A activities like adtech and enterprise software acquisitions helps anticipate market consolidation and shifts in vendor landscapes.",
-        "applications": [
-          "Identify newly funded B2B startups (such as Soket AI, Ripik.ai, and Isomorph AI) as high-potential targets for outbound sales and account-based marketing (ABM) campaigns.",
-          "Monitor enterprise software and AI infrastructure vendors for partnership or integration opportunities as they scale their operations.",
-          "Adjust competitive intelligence strategies based on M&A movements involving adtech and digital platforms.",
-          "Benchmark sales outreach timing against weekly funding announcements to approach prospects right after capital infusion."
-        ],
-        "recommendations": [
-          "Create a targeted ABM list using the weekly funding report to pitch vendor solutions to freshly funded B2B companies; benefit: engage prospects when budgets are newly allocated; consideration: tailor messaging to post-funding growth phases.",
-          "Track AI application layer and foundation model startups for potential co-marketing or technology integration partnerships; benefit: enhance product capabilities; consideration: ensure alignment with early-stage partner roadmaps.",
-          "Monitor M&A targets like adtech and edtech consolidations to preemptively update CRM account hierarchies; benefit: maintain accurate account intelligence; consideration: enterprise consolidation can alter decision-making stakeholders.",
-          "Incorporate regional tech funding reports into lead generation workflows to spot rising industry verticals; benefit: early identification of emerging market demands; consideration: filter for relevant B2B business models versus D2C plays."
-        ],
-        "priority_reason": "Provides useful macroeconomic context on Indian tech funding and highlights specific newly-funded B2B accounts for targeted outreach.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "7f1ffe893d4b0043",
-      "title": "50 years of Indian women breaking boundaries; What’s next for Indian edtech?",
-      "url": "https://yourstory.com/2026/12/50-years-of-indian-women-breaking-boundaries",
-      "canonical_url": "https://yourstory.com/2026/12/50-years-of-indian-women-breaking-boundaries",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-05T03:00:00Z",
-      "collected_at": "2026-12-05T08:13:30Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "The text covers specific Indian market developments including edtech recalibration, upcoming IPOs for domestic firms, and local startup funding.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "Dear Reader, Is the AI boom beginning to lose some of its shine? OpenAI is reportedly falling short of its internal fourth-quarter revenue targets , with growth stalling since September. Its annualised revenue stood at around $50 billion at the end of November, nearly 20% below its forecast. The…",
-      "companies": [
-        "OpenAI",
-        "Nvidia",
-        "Google",
-        "Microsoft",
-        "Anthropic",
-        "OYO",
-        "PRISM",
-        "InCred Holdings"
-      ],
-      "topics": [
-        "AI revenue growth",
-        "Edtech recalibration",
-        "Data security",
-        "Startup funding",
-        "IPO"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-05T08:14:03Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that OpenAI is reportedly falling short of its internal fourth-quarter revenue targets, with annualised revenue standing at around $50 billion at the end of November, nearly 20% below forecast. Nvidia CEO Jensen Huang faced questioning by US senators over allegations that AI chips were diverted to China and ties to a Singapore-based company. Additionally, enterprise software startup Isomorph raised $3.5 million from RTP Global and angel investors to build teams in San Francisco and Bengaluru and expand its US go-to-market presence, while the Indian edtech sector is shifting focus towards profitability, learner outcomes, and sustainable growth.",
-        "summary": "YourStory covers multiple global and domestic technology developments, highlighting OpenAI's revenue growth stalling and subsequent tech stock sell-offs, alongside US Senate scrutiny on Nvidia's chip exports to China. The newsletter also notes Bitcoin hitting a two-year low due to quantum and AI encryption concerns, prompting tech giants like OpenAI, Anthropic, Microsoft, and Google to urge data security upgrades. In India-specific updates, PRISM and InCred are moving forward with their IPO plans, enterprise software startup Isomorph secured $3.5 million in funding, and the Indian edtech sector is recalibrating toward profitability and AI-led learning. These updates collectively point to a tighter funding environment, increased regulatory oversight, and a greater emphasis on financial sustainability across technology markets.",
-        "why_it_matters": "A slowdown in major AI revenue growth and stricter regulatory scrutiny on hardware supply chains signal potential market corrections that could impact enterprise software pricing and technology adoption timelines. For B2B marketers, shifts in the Indian edtech sector toward profitability and retention over raw enrolment numbers require a parallel pivot in customer acquisition strategies. Increased focus on encryption standards by major technology providers also underscores the growing enterprise need for robust, secure data handling in marketing automation and CRM systems.",
-        "applications": [
-          "Refine B2B lead generation metrics for edtech clients to prioritize long-term customer retention and learning outcomes over sheer volume.",
-          "Audit existing CRM and marketing automation database security protocols in response to industry-wide pushes for upgraded encryption standards.",
-          "Adjust pipeline forecasts and customer acquisition budgets to account for tighter capital markets and slower growth forecasts in foundational AI technologies.",
-          "Target enterprise software buyers by aligning marketing messaging with efficiency and profitability rather than rapid, unverified expansion."
-        ],
-        "recommendations": [
-          "Explore enhanced data security and compliance measures in email and WhatsApp marketing platforms; relevant tool types include enterprise-grade secure messaging and CRM integrations; likely benefit is mitigating data breach risks and maintaining enterprise trust; implementation considerations include cross-functional alignment with IT and legal teams.",
-          "Test value-driven B2B campaign messaging focusing on ROI and sustainability for edtech and tech clients; relevant tool types include analytics and A/B testing platforms; likely benefit is higher resonance with cost-conscious buyers; implementation considerations require updating audience segmentation criteria.",
-          "Review customer lifecycle analytics to shift marketing focus from top-of-funnel acquisition to retention and lifetime value; relevant tool types include customer data platforms (CDPs); likely benefit is better alignment with current sector recalibration trends; implementation considerations involve unifying disparate data silos."
-        ],
-        "priority_reason": "The developments highlight broader financial corrections and strategic shifts in edtech and AI markets that influence B2B marketing budgets and operational priorities.",
-        "needs_validation": true,
-        "validation_note": "Verify the original source for complete figures on OpenAI's revenue and the full context of the edtech sector analysis, as the provided feed text cuts off abruptly."
       }
     }
   ]
