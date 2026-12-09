@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-09T08:34:04Z",
-    "last_successful_update": "2026-12-09T08:34:04Z",
+    "generated_at": "2026-12-09T11:54:31Z",
+    "last_successful_update": "2026-12-09T11:54:31Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,25 +18,25 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-09T08:30:39Z",
-      "finished_at": "2026-12-09T08:34:04Z",
+      "started_at": "2026-12-09T11:50:38Z",
+      "finished_at": "2026-12-09T11:54:31Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
-      "new_articles": 58,
-      "skipped_stale": 1984,
-      "skipped_irrelevant": 198,
+      "new_articles": 59,
+      "skipped_stale": 1982,
+      "skipped_irrelevant": 207,
       "invalid_urls": 0,
-      "duplicates_merged": 2,
+      "duplicates_merged": 1,
       "ai_processed": 19,
       "ai_failed": 1,
       "ai_rate_limited": false,
-      "archived_out": 58,
+      "archived_out": 59,
       "errors": [
         "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
-        "ai:b104b6cdcf98d029: ValueError: AI response missing summary or why_it_matters"
+        "ai:67ab752a9c08c787: ValueError: AI response missing summary or why_it_matters"
       ]
     },
     "ai_enabled": true,
@@ -44,6 +44,462 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "c4600000fbd50c75",
+      "title": "RBI proposes NBFCs disclose loan interest rates and APRs online",
+      "url": "https://www.medianama.com/2026/12/223-rbi-nbfcs-disclose-loan-interest-rates-apr/",
+      "canonical_url": "https://medianama.com/2026/12/223-rbi-nbfcs-disclose-loan-interest-rates-apr",
+      "source": "MediaNama",
+      "source_id": "medianama",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-09T11:15:49Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "The development involves the Reserve Bank of India (RBI) and its regulatory framework for Indian non-banking financial companies.",
+      "priority": "High",
+      "priority_score": 6,
+      "excerpt": "Download the proposed amendment by RBI here. The Reserve Bank of India (RBI) has proposed requiring non-banking financial companies (NBFCs) to display loan interest rates and annual percentage rates (APRs) on their websites, mobile applications and digital lending apps. The proposal forms part of…",
+      "companies": [
+        "Reserve Bank of India"
+      ],
+      "topics": [
+        "RBI",
+        "NBFC",
+        "Digital Lending",
+        "APR Disclosure",
+        "Compliance"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-09T11:50:52Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "MediaNama reports that the Reserve Bank of India (RBI) has proposed draft amendments requiring non-banking financial companies (NBFCs) to display loan interest rates and annual percentage rates (APRs) on their websites, mobile apps, and digital lending platforms. The proposed rules, set to come into effect on April 1, 2027, extend beyond microfinance to cover all individual and MSME loan categories using a standardised format. Additionally, lenders must promptly update disclosures when rates change and publish historical quarter data including weighted averages.",
+        "summary": "The RBI has issued draft amendments under the Responsible Business Conduct Fourth Amendment Directions, 2026, mandating stricter and more transparent digital disclosures for NBFCs. Lenders must publish minimum, maximum, and weighted average interest rates alongside APRs in a standardised format across websites, mobile apps, and digital lending apps (DLAs). Interpretation: This policy shift aims to curb predatory lending and improve pricing transparency in digital credit, directly impacting how fintech lenders and NBFCs market their loan products. Marketers at these institutions will need to integrate these mandatory disclosures seamlessly into their digital acquisition funnels without hurting conversion rates.",
+        "why_it_matters": "For B2B marketers, digital lending platforms, and fintechs operating in India, this regulation alters how loan products are presented online and via mobile apps. Compliance mandates real-time alignment between core financial systems and front-end marketing assets, requiring tight coordination between compliance, product, and marketing operations teams.",
+        "applications": [
+          "Updating digital ad landing pages and lead capture flows to dynamically display required APRs and standardised interest rate disclosures.",
+          "Integrating CRM and loan origination systems with front-end mobile apps to ensure instant updates of minimum, maximum, and weighted average rates.",
+          "Restructuring email and WhatsApp automation campaigns to include mandated transparent pricing links and accurate product disclosures.",
+          "Auditing digital lending partner (LSP) networks to ensure unbiased display formats and verified regulatory compliance across all marketing touchpoints."
+        ],
+        "recommendations": [
+          "Explore dynamic content injection tools for web and mobile apps to automate real-time interest rate and APR updates. Relevant tool type: Content Management Systems and API-driven front-end components. Likely benefit: Ensures continuous compliance without manual web updates. Implementation consideration: Requires robust data pipelines from core lending systems.",
+          "Audit existing WhatsApp and email marketing templates that quote indicative loan rates. Relevant tool type: Marketing asset management and compliance review workflows. Likely benefit: Prevents distribution of non-compliant promotional material. Implementation consideration: Must align with the April 1, 2027 deadline.",
+          "Test transparent pricing presentation styles on digital landing pages to maintain conversion rates while fully complying with the mandated Annex AI format. Relevant tool type: A/B testing and CRO platforms. Likely benefit: Mitigates potential drop-offs caused by more prominent APR disclosures. Implementation consideration: Keep user experience clean and readable.",
+          "Coordinate with legal and compliance teams to map out digital lending app (DLA) inventory and LSP relationships. Relevant tool type: Governance, Risk, and Compliance (GRC) software. Likely benefit: Avoids regulatory penalties and ensures all partner apps display correct information. Implementation consideration: Early mapping prevents last-minute implementation bottlenecks."
+        ],
+        "priority_reason": "The mandatory April 2027 regulatory deadline requires NBFCs and digital lenders to overhaul their digital asset disclosures, impacting marketing presentation and technical architecture.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "ebbcbf440c4a143c",
+      "title": "Punctua Gets 2 Big Backers: Anthropic and Lightspeed",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYnV4Q1hTTWh1NWVIanFhYllRLVFXRC03aWdHWEJTdzF4S2RsWm10cVBJWGZqdFoxTVRSUWFqNmVvVXJoUDRHOWlRSHA1NmJqSW1MUnlra09FcmpoYzBUN3BORUhMcFFpcU81REJxek9kUzNmRE5WaVNXMS13NTZLVDBBS0IwTUljUDdMb1FqTVFFV3p0ZVJkZEF2MUttZjZIckhyRlU2eUg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYnV4Q1hTTWh1NWVIanFhYllRLVFXRC03aWdHWEJTdzF4S2RsWm10cVBJWGZqdFoxTVRSUWFqNmVvVXJoUDRHOWlRSHA1NmJqSW1MUnlra09FcmpoYzBUN3BORUhMcFFpcU81REJxek9kUzNmRE5WaVNXMS13NTZLVDBBS0IwTUljUDdMb1FqTVFFV3p0ZVJkZEF2MUttZjZIckhyRlU2eUg?oc=5",
+      "source": "shattered.io",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-09T11:04:09Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "a3dd4a8f29a28246",
+      "title": "Anthropic Bans Using Claude to Develop New Code-Breaking Methods",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2NyUHRVSlhVTlBxMXlpOVJYZC1XT2hmekYzVmRaRUtwOW9IYmFNdWdQbUxPYnpld2NWakRZMkxvZk5FaDZFdWsyQW4tcnp5d3BBRVFNWnU0WUpwVVV5RVdEeXhrNF83ZmgySF92bTNxOG1YUnRQYW5HV1NSM3NhUU5EdmpNbm50OV91a3VPeFQzMHJuLVhHWDVJV3RseXlXR1dV?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2NyUHRVSlhVTlBxMXlpOVJYZC1XT2hmekYzVmRaRUtwOW9IYmFNdWdQbUxPYnpld2NWakRZMkxvZk5FaDZFdWsyQW4tcnp5d3BBRVFNWnU0WUpwVVV5RVdEeXhrNF83ZmgySF92bTNxOG1YUnRQYW5HV1NSM3NhUU5EdmpNbm50OV91a3VPeFQzMHJuLVhHWDVJV3RseXlXR1dV?oc=5",
+      "source": "Technology Org",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-09T10:48:00Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "d923fc698d9752a6",
+      "title": "Anthropic Bans Claude From Breaking Encryption: Dec. 2026 Usage Policy & Post-Quantum Shift",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80QzZmS3NSZHFtZGVfRnRTd0JhZ2pYRko2VmxkV1FmczU2Y0VIUi04d21zT0NTQ2x3dzlCUHNPd0RLY1NjYjF0elJUNGhtOTZXTWxod2d2RjN0R0hCZ1pyeGpRQlpKZ3dscUpmcnZIeVhIZVdHY0dyT3ZJLWJmSkE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80QzZmS3NSZHFtZGVfRnRTd0JhZ2pYRko2VmxkV1FmczU2Y0VIUi04d21zT0NTQ2x3dzlCUHNPd0RLY1NjYjF0elJUNGhtOTZXTWxod2d2RjN0R0hCZ1pyeGpRQlpKZ3dscUpmcnZIeVhIZVdHY0dyT3ZJLWJmSkE?oc=5",
+      "source": "theoptimist.news",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-09T10:07:58Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "High",
+      "priority_score": 13,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "82ed9df91a91a485",
+      "title": "Claude AI spots potential dwarf planet in NASA telescope data, Anthropic says",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzhDbTN2Mkl5OC00VUJCdV84ZFZzeDltYXNkMGtFM05WMlVzOEtLSDZybjE2aEh0Zm05QmlzbVFYWVB3MUZiNzRCNFJsdnA0bU5RLXBHU19yeGdLUVJRaktSMnVxZmhDQXZzelJWSDBQb1BLRDN3ZDlYZkJuMDJWdmo5bGZZS0QwRFJMaFUzX2gxcjBZUlhpcmtCRHlnUFY3ZzhqQmhfM1JZZ3U4TmRwYWVCR2dibTgyV1HSAb8BQVVfeXFMTWxObU5PcnpZUE10VWhOTkpSV0o4QlJPa1JMYzBRUlN3OXM3VzhsaEc3Q1g2UmlveEZjc0dORGFNRlZjREZEbDcxSFVzOU5VcXpfUjR3c2dhLUNkZm0zRUJ0ZlBGajhVN3NuX2tlQjNFeDN1LV9WTWo3WDZaMVFJVkRDRi0wN1lrU1FHNVRGZHRrZTRtVnY3ZTRSYkJkdXBRd1g2WFZBd1hDYnhHVGJjWVRtUUlWODdGM25Sd3ZnMXM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzhDbTN2Mkl5OC00VUJCdV84ZFZzeDltYXNkMGtFM05WMlVzOEtLSDZybjE2aEh0Zm05QmlzbVFYWVB3MUZiNzRCNFJsdnA0bU5RLXBHU19yeGdLUVJRaktSMnVxZmhDQXZzelJWSDBQb1BLRDN3ZDlYZkJuMDJWdmo5bGZZS0QwRFJMaFUzX2gxcjBZUlhpcmtCRHlnUFY3ZzhqQmhfM1JZZ3U4TmRwYWVCR2dibTgyV1HSAb8BQVVfeXFMTWxObU5PcnpZUE10VWhOTkpSV0o4QlJPa1JMYzBRUlN3OXM3VzhsaEc3Q1g2UmlveEZjc0dORGFNRlZjREZEbDcxSFVzOU5VcXpfUjR3c2dhLUNkZm0zRUJ0ZlBGajhVN3NuX2tlQjNFeDN1LV9WTWo3WDZaMVFJVkRDRi0wN1lrU1FHNVRGZHRrZTRtVnY3ZTRSYkJkdXBRd1g2WFZBd1hDYnhHVGJjWVRtUUlWODdGM25Sd3ZnMXM?oc=5",
+      "source": "Free Press Kashmir",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-09T10:03:09Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "835b1e04b60372f0",
+      "title": "Exclusive: Anthropic, Lightspeed back startup to tackle AI usage",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xRGZVOGhERmN0c3NEWUR2cVBDZmx0bmYxMDZjcXNrcGdsTnF6MjROMmRwajE1Mml1Tjg3QWRkTm5LWjVNQzFiZVFvV1R3LVh6M3J2QVBRNnRHNV9MZXBEV2d3RUVHQ3ptSVB6bGxCdHVnU2ZoYkNTWDEwUnM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xRGZVOGhERmN0c3NEWUR2cVBDZmx0bmYxMDZjcXNrcGdsTnF6MjROMmRwajE1Mml1Tjg3QWRkTm5LWjVNQzFiZVFvV1R3LVh6M3J2QVBRNnRHNV9MZXBEV2d3RUVHQ3ptSVB6bGxCdHVnU2ZoYkNTWDEwUnM?oc=5",
+      "source": "Axios",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-09T10:01:50Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "e8011fd1e3bcddb7",
+      "title": "Anthropic Expands Claude AI Cyber Safeguards to Prevent Encryption-Breaking Attacks",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkcDY4VWJIdzlfc1VZTzhQR2Y5aDkySVpZVUpGcGZMNW9uMUotUjdJYUI3TUhKcHpBYkZUM0Y5VnZoWl9FYktXWkhUYlgzWVViLUNKT0xFSnRWakpnWllZNUhQZW1wblh4TkU4U3ZPblRCek5DRVHSAXtBVV95cUxQMUVTX003OGZPSmRyZ1JxYlJqa0poaENvVVVnZFZGVXk3Z19kM2lPWi1YU1lYd2VYLVdCc2M3M3VwR1pNRDM3RUlFTWNHZUl4SUVIeElDUE54Nzk3YUxqTFdHem9ZdGVlVGZHZWswOWJqdk5wX05OaUxaOEU?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkcDY4VWJIdzlfc1VZTzhQR2Y5aDkySVpZVUpGcGZMNW9uMUotUjdJYUI3TUhKcHpBYkZUM0Y5VnZoWl9FYktXWkhUYlgzWVViLUNKT0xFSnRWakpnWllZNUhQZW1wblh4TkU4U3ZPblRCek5DRVHSAXtBVV95cUxQMUVTX003OGZPSmRyZ1JxYlJqa0poaENvVVVnZFZGVXk3Z19kM2lPWi1YU1lYd2VYLVdCc2M3M3VwR1pNRDM3RUlFTWNHZUl4SUVIeElDUE54Nzk3YUxqTFdHem9ZdGVlVGZHZWswOWJqdk5wX05OaUxaOEU?oc=5",
+      "source": "GBHackers News",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-09T09:58:46Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "afeb4db078412960",
+      "title": "WhatsApp Partners With SEBI To Flag Potential Investment Scams Circulating On Platform",
+      "url": "https://inc42.com/buzz/whatsapp-partners-with-sebi-to-flag-potential-investment-scams-circulating-on-platform/",
+      "canonical_url": "https://inc42.com/buzz/whatsapp-partners-with-sebi-to-flag-potential-investment-scams-circulating-on-platform",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-09T09:33:30Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "whatsapp",
+      "category_label": "WhatsApp Marketing",
+      "region": "India",
+      "region_reason": "The development directly involves SEBI and addresses cyber fraud trends within the Indian market.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Messaging platform WhatsApp has launched a new feature that flashes scam alerts to users to prevent investment fraud. Launched in collaboration with the SEBI, the optional feature sends users warnings on potentially suspicious messages from unknown senders before they take the conversation forward…",
+      "companies": [
+        "WhatsApp",
+        "SEBI",
+        "Meta",
+        "Google"
+      ],
+      "topics": [
+        "WhatsApp",
+        "SEBI",
+        "Fraud Prevention",
+        "Messaging Compliance",
+        "India"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-09T11:51:02Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that WhatsApp has partnered with SEBI to launch an optional scam alert feature that warns users about potentially suspicious investment-related messages from unknown senders. According to a Meta blog cited in the article, the feature pauses chats from unknown senders and displays information such as the sender's location and mutual groups to help users decide whether to block or continue the conversation. SEBI will share insights into emerging investment scam patterns with WhatsApp to assist in identifying and addressing fraudulent activity.",
+        "summary": "WhatsApp has introduced a new scam alert feature developed in collaboration with SEBI to combat investment fraud on the messaging platform. When users receive potentially suspicious messages from unknown senders, the optional feature pauses the conversation and provides contextual details like location and shared groups to help users choose between blocking or continuing the chat. SEBI will supply WhatsApp with intelligence on emerging scam patterns to improve fraud detection. This initiative addresses rising cyber fraud in India, where bad actors frequently use messaging apps to circulate fake financial recommendations and impersonate advisers.",
+        "why_it_matters": "For B2B marketers and businesses utilising WhatsApp for communication, heightened regulatory scrutiny and platform-level anti-fraud measures underscore the importance of maintaining verified, transparent sender profiles. As messaging platforms implement stricter friction points for interactions involving unknown senders or financial topics, businesses must ensure their outreach adheres to strict opt-in protocols to avoid being flagged or blocked. Building verified brand identity on WhatsApp will be critical to maintaining deliverability and customer trust.",
+        "applications": [
+          "Ensure all commercial WhatsApp accounts complete official business verification to prevent being misidentified as suspicious unknown senders.",
+          "Review conversational flows and automated messaging templates to avoid triggering anti-scam keywords or suspicious messaging patterns.",
+          "Strengthen explicit opt-in mechanisms for any high-intent or transactional WhatsApp marketing campaigns.",
+          "Educate sales and support teams on maintaining transparent sender details when initiating customer outreach."
+        ],
+        "recommendations": [
+          "Explore WhatsApp Business API verification tools to establish institutional credibility; Tool type: Business Messaging Solutions; Likely benefit: Reduced risk of being flagged by automated warnings; Implementation considerations: Must provide official business registration documents.",
+          "Audit existing automated broadcast templates for compliance with financial and commercial messaging guidelines; Tool type: Content Audit; Likely benefit: Prevention of account suspension or high block rates; Implementation considerations: Review against current Meta and regulatory guidelines."
+        ],
+        "priority_reason": "It highlights evolving platform safety features and regulatory oversight that impact how businesses interact with users on WhatsApp in India.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "225b7c0c6bf87a15",
+      "title": "Quest Global Acquisition News, Insights & Timeline",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbU0yeUtjenBKTXJIdEJOXzlVM3poTm1GRkJyWTREdFJWOVFnaXdzWTFSaHVrQjA3MHZoSUJ4aEQ1Q3FIWDRpM1ROT1lqdGg0R25ESGtvbVM1b3ZqMFMtQzJ5dXY2Sm9ZV0RiSDZZaVNBWEp4aHhETjlJNUhLbXhYWjNJbm8?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbU0yeUtjenBKTXJIdEJOXzlVM3poTm1GRkJyWTREdFJWOVFnaXdzWTFSaHVrQjA3MHZoSUJ4aEQ1Q3FIWDRpM1ROT1lqdGg0R25ESGtvbVM1b3ZqMFMtQzJ5dXY2Sm9ZV0RiSDZZaVNBWEp4aHhETjlJNUhLbXhYWjNJbm8?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-exchange4media",
+      "via": "Google News: exchange4media",
+      "credibility": "aggregator",
+      "published_at": "2026-12-09T09:33:19Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "Global",
+      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "acquisition"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "74eb9d0dbf03f465",
+      "title": "Slice raises $100 mn from Goodwater Capital, Neo Group to build AI-native bank",
+      "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/",
+      "canonical_url": "https://medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank",
+      "source": "MediaNama",
+      "source_id": "medianama",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-09T09:06:58Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on an Indian small finance bank operating under the Reserve Bank of India's jurisdiction and scaling its user base within the Indian market.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "Small finance bank Slice has secured $100 million (around Rs 924.5 crore ) in a funding round led by Silicon Valley-based venture capital firm Goodwater Capital and Neo Group Private Equity Fund, at a post-money valuation of $570 million, thehindubusinessline reported . The bank said it will use…",
+      "companies": [
+        "Slice",
+        "Goodwater Capital",
+        "Neo Group Private Equity Fund",
+        "Kado Global",
+        "Blume Ventures",
+        "Moore Strategic Ventures",
+        "North East Small Finance Bank"
+      ],
+      "topics": [
+        "Fintech",
+        "AI-native banking",
+        "Funding",
+        "User Acquisition",
+        "India Market"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-09T11:51:11Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "MediaNama reports that small finance bank Slice has raised $100 million in a funding round led by Goodwater Capital and Neo Group Private Equity Fund, valuing the company at $570 million post-money. The funds will be allocated towards strengthening its tech stack, cybersecurity measures, and scaling its AI-led banking operations. MediaNama also notes that Slice's deposit base has grown to Rs 7,352 crore as of November 2026, and the entity reported a net profit of Rs 64 crore for H1 FY27.",
+        "summary": "Small finance bank Slice has secured $100 million in funding from investors including Goodwater Capital and Neo Group to build an AI-native banking platform. The capital injection will strengthen its underlying tech stack, cybersecurity, and personalisation capabilities following its transition into a small finance bank. This evolution follows a strategic pivot forced by regulatory changes in India, moving away from prepaid wallet credit lines toward full banking services. For B2B marketers, this underlines the rapid maturation of AI-driven financial services and the increasing sophistication of user acquisition channels in the Indian fintech sector.",
+        "why_it_matters": "As Slice scales its AI-led banking operations and opens over five lakh savings accounts monthly, B2B marketers in the fintech and martech sectors gain insight into how hyper-personalisation at scale can drive massive user acquisition. The substantial capital infusion into core tech and AI infrastructure indicates that Indian digital banking platforms will increasingly demand advanced marketing automation, identity resolution, and real-time decisioning tools to service millions of active retail and business users cost-effectively.",
+        "applications": [
+          "Evaluating advanced AI-driven segmentation tools to mimic hyper-personalised digital banking user experiences in financial services campaigns.",
+          "Analysing Slice's rapid deposit and user acquisition strategies to benchmark customer onboarding and lifecycle messaging workflows.",
+          "Targeting fintech infrastructure providers and security vendors that align with Slice's stated tech stack and cybersecurity investment priorities.",
+          "Studying the regulatory pivot from prepaid credit lines to small finance banking to understand compliance-driven marketing transformations in India."
+        ],
+        "recommendations": [
+          "Explore AI-driven personalisation engines to test real-time contextual offers within mobile-first banking and financial service funnels; likely benefit is higher conversion rates and improved user engagement.",
+          "Audit current customer onboarding automation flows to handle high-volume user acquisition spikes efficiently; relevant tool types include customer data platforms (CDPs) and automated CRM workflows.",
+          "Monitor enterprise cybersecurity and compliance marketing positioning when selling into newly regulated digital banks in India; implementation consideration is rigorous data privacy alignment.",
+          "Test WhatsApp and SMS automation workflows tailored for high-frequency financial service engagement, mirroring the growth velocity of India's evolving small finance bank sector."
+        ],
+        "priority_reason": "While it represents a major funding and tech-scaling milestone for a prominent Indian fintech entity, it does not immediately alter day-to-day B2B marketing operations globally.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "0bdb21da24a810dd",
+      "title": "HubSpot to acquire AI marketing company Tofu",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGZMRVRRU2hkSXhKYUZvUzdxTUZoTDJoZWxUUVFKUmRBa2xFNWxHeGlGYkZHYldJRkc2NFNDUDg4S2pVVGRzeFhLMDNkem5Cbmo3ZlZRbkJOWVBkVUVEWmFCSUFaMzI2UXdmMXlmYUJzQnBlTUd5TkJiRUFad1MyRkxmZzNVMlAxNkY3N012X3BZOXJfRVhqNHBzbHcya2JmblNMYmFob3RRelRpb1VR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGZMRVRRU2hkSXhKYUZvUzdxTUZoTDJoZWxUUVFKUmRBa2xFNWxHeGlGYkZHYldJRkc2NFNDUDg4S2pVVGRzeFhLMDNkem5Cbmo3ZlZRbkJOWVBkVUVEWmFCSUFaMzI2UXdmMXlmYUJzQnBlTUd5TkJiRUFad1MyRkxmZzNVMlAxNkY3N012X3BZOXJfRVhqNHBzbHcya2JmblNMYmFob3RRelRpb1VR?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-09T08:40:20Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "381455f0fb282beb",
+      "title": "Meta fined by UK regulator over WhatsApp Business data inaccuracies",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXBiVUlwODlrVTl6MjBjbUp5bENOZTB1T09tREt2RTZrWEx5OEtKSi1kQjFoRUtSMFhKOXlNM05vSWFtZjZDWkNWV19BLWFIaDZJV3U2TDlpZ1VQSWdWNlZOSDZEUmNSVENPQ3hWaHJrU0FieVJvN01rSTNtQnVlRFd4b0VybUhUT0VnSHpTWQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXBiVUlwODlrVTl6MjBjbUp5bENOZTB1T09tREt2RTZrWEx5OEtKSi1kQjFoRUtSMFhKOXlNM05vSWFtZjZDWkNWV19BLWFIaDZJV3U2TDlpZ1VQSWdWNlZOSDZEUmNSVENPQ3hWaHJrU0FieVJvN01rSTNtQnVlRFd4b0VybUhUT0VnSHpTWQ?oc=5",
+      "source": "Traders Union",
+      "source_id": "gnews-whatsapp-global",
+      "via": "Google News: WhatsApp Business",
+      "credibility": "aggregator",
+      "published_at": "2026-12-09T08:20:16Z",
+      "collected_at": "2026-12-09T11:50:38Z",
+      "category": "whatsapp",
+      "category_label": "WhatsApp Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "High",
+      "priority_score": 13,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "whatsapp",
+        "whatsapp business"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "424ad52082af56ad",
       "title": "HubSpot Acquires AI Marketing Platform Tofu To Expand Its Agentic AI Capabilities",
@@ -698,22 +1154,54 @@
       "category": "ai",
       "category_label": "AI & Technology",
       "region": "India",
-      "region_reason": "Headline references India-specific context (delhi).",
+      "region_reason": "The development takes place in the Delhi High Court and concerns Indian copyright law, Indian news publishers, and local industry associations.",
       "priority": "Medium",
       "priority_score": 9,
       "excerpt": "On December 8, the Delhi High Court let intervenors join news agency Asian News International’s (ANI) copyright appeal against OpenAI, Mint reported . They include the Digital News Publishers Association (DNPA) and the Indian music industry . The bench of Justice Vivek Chaudhary and Justice Nisha…",
-      "companies": [],
+      "companies": [
+        "OpenAI",
+        "Asian News International",
+        "Digital News Publishers Association",
+        "Broadband India Forum",
+        "HT Media",
+        "The Hindu",
+        "India Today",
+        "Network18"
+      ],
       "topics": [
-        "openai",
-        "chatgpt"
+        "AI copyright",
+        "fair dealing",
+        "Delhi High Court",
+        "content licensing",
+        "publisher rights"
       ],
       "also_covered_by": [],
       "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 1,
+      "classification": "ai",
+      "ai_attempts": 2,
       "analysis": {
-        "status": "failed",
-        "error": "ValueError: AI response missing summary or why_it_matters"
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-09T11:51:26Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "MediaNama reports that the Delhi High Court allowed intervenors, including the Digital News Publishers Association and the Indian music industry, to join Asian News International’s (ANI) copyright appeal against OpenAI. ANI is appealing a July 24 order by Justice Amit Bansal that refused to stop OpenAI from training ChatGPT on the agency's news reports. The division bench, consisting of Justice Vivek Chaudhary and Justice Nisha Sahay Saxena, will hear the matter next on March 15, 2027.",
+        "summary": "MediaNama reports that the Delhi High Court has permitted various industry bodies to join ANI's copyright appeal against OpenAI regarding the training of AI models on news content. Intervenors supporting ANI include the Digital News Publishers Association and the Indian music industry, while groups like the Broadband India Forum previously supported OpenAI. This development broadens a specific legal dispute into a multi-party case with significant implications for how Indian copyright law applies to generative AI training. B2B marketing and publishing professionals should monitor how this litigation shapes the boundaries of fair dealing and content usage rights for AI models in India.",
+        "why_it_matters": "This legal battle has direct consequences for content creators, publishers, and B2B marketers operating in India who distribute digital content that AI platforms might ingest. As industry bodies like the Digital News Publishers Association participate, the final ruling could establish important precedents on fair dealing, intellectual property, and data licensing agreements between publishers and AI companies.",
+        "applications": [
+          "Reviewing data scraping policies and robots.txt files to manage how AI crawlers access proprietary B2B website content",
+          "Assessing third-party AI tools used for content creation to ensure compliance with emerging Indian copyright standards",
+          "Monitoring legal precedents around fair dealing to understand data usage rights for proprietary research and whitepapers",
+          "Evaluating potential future licensing opportunities or revenue models between Indian publishers and AI technology providers"
+        ],
+        "recommendations": [
+          "Explore website traffic analytics to identify and monitor AI crawler bot activity; tool types include web analytics and bot management software; likely benefit is better visibility into automated content scraping; implementation considerations involve balancing SEO accessibility with content protection.",
+          "Audit proprietary content assets used in marketing campaigns to clarify ownership and copyright status; tool types include digital asset management systems; likely benefit is risk mitigation against future IP disputes; implementation considerations require legal review of content licenses.",
+          "Test blocking or allowing specific AI user-agents on corporate domains based on organizational data strategy; tool types include server configuration and CDN security settings; likely benefit is granular control over AI training data ingestion; implementation considerations require coordination with IT and web development teams."
+        ],
+        "priority_reason": "While it concerns legal proceedings that will shape AI copyright norms in India, the final hearing is scheduled for March 2027, making it a medium-term development to track.",
+        "needs_validation": false,
+        "validation_note": ""
       }
     },
     {
@@ -4333,461 +4821,6 @@
         "priority_reason": "It introduces a new user-facing security friction point for unknown numbers, which affects B2B outbound WhatsApp campaigns.",
         "needs_validation": false,
         "validation_note": ""
-      }
-    },
-    {
-      "id": "9d8294588bf0e28a",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "canonical_url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI News",
-      "source_id": "openai-news",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-08T05:00:00Z",
-      "collected_at": "2026-12-08T20:42:38Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The announcement involves global entities OpenAI and investment firm Millennium without specifying an Indian market focus.",
-      "priority": "Low",
-      "priority_score": 12,
-      "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "companies": [
-        "Millennium",
-        "OpenAI"
-      ],
-      "topics": [
-        "AI",
-        "Enterprise AI",
-        "Partnerships"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-08T20:44:15Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "OpenAI News reports that Millennium has expanded its access to ChatGPT and Codex under a multiyear agreement. The report states that OpenAI engineers will continue working collaboratively with the investment firm's teams.",
-        "summary": "Millennium has deepened its technological relationship with OpenAI through a new multiyear agreement that broadens access to ChatGPT and Codex. Alongside software access, the arrangement includes ongoing collaboration with OpenAI engineers to support Millennium's internal teams. While the excerpt is brief, it signals a strategic enterprise-level deployment of advanced AI models within the financial sector. B2B organisations should note how large enterprises are embedding foundational AI models deeply into their operational workflows.",
-        "why_it_matters": "Enterprise-grade adoption of foundational AI models by major firms like Millennium validates the shift towards deep, embedded AI infrastructure rather than superficial tooling. For B2B marketers selling complex solutions or financial services technology, this highlights a growing market expectation for secure, enterprise-tier AI integration and dedicated technical support. Understanding how large institutions deploy models like ChatGPT and Codex helps marketing operations teams benchmark their own internal AI enablement and data security standards.",
-        "applications": [
-          "Evaluate how internal sales enablement teams can utilise advanced AI models for financial analysis or research workflows similar to investment firms.",
-          "Benchmark enterprise sales pitches against the growing market expectation for dedicated engineering support and multiyear vendor partnerships.",
-          "Review internal data privacy and security protocols when implementing generative AI models for marketing automation and CRM data processing."
-        ],
-        "recommendations": [
-          "Explore enterprise agreements for AI tools; Tool types: Enterprise LLM platforms; Benefit: Guaranteed model access and custom engineering support; Consideration: Ensure contract terms align with data privacy compliance.",
-          "Audit current internal AI use cases in marketing operations; Tool types: Generative AI assistants; Benefit: Identify efficiency gains in content drafting and data analysis; Consideration: Restrict usage to secure, approved environments.",
-          "Monitor enterprise vendor strategies for B2B positioning; Tool types: Competitive intelligence platforms; Benefit: Understand how tech vendors package AI expertise with software; Consideration: Focus on relevance to your specific buyer personas."
-        ],
-        "priority_reason": "The text is a brief corporate announcement detailing an enterprise software agreement without immediate actionable changes for general B2B marketing operations.",
-        "needs_validation": true,
-        "validation_note": "Verify the full scope of the multiyear agreement, specific deployment details for Codex and ChatGPT, and whether any marketing or customer-facing operations are impacted."
-      }
-    },
-    {
-      "id": "c3134880cf1a7ec5",
-      "title": "#2026InReview: Rising acquisition costs rewrite BFSI marketing playbook",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVDRjUkRMSVpDUHo1NzAxUmxINnEtYlhpT2xYQ09BYnVpRHNqMEhjZUZaZkt5a25KUDJSSXdVMnUzZHhQcDkydVR4SGtmbng1TUswU1Nsb2hYcUl1T2E1Y1M3X2IyOTIzaU9Xelh4cjE1ZVdWN3labWVrSWV2YXZqWFYyN2prSE9VYnZJdnJmUHhSaWJZU2xKY3JpQy1zdExBQ0xDdkp2ZzN3ZDAxdUV6WlRrVnFMQVhQc09KR09QUVl0RmxxR2c?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVDRjUkRMSVpDUHo1NzAxUmxINnEtYlhpT2xYQ09BYnVpRHNqMEhjZUZaZkt5a25KUDJSSXdVMnUzZHhQcDkydVR4SGtmbng1TUswU1Nsb2hYcUl1T2E1Y1M3X2IyOTIzaU9Xelh4cjE1ZVdWN3labWVrSWV2YXZqWFYyN2prSE9VYnZJdnJmUHhSaWJZU2xKY3JpQy1zdExBQ0xDdkp2ZzN3ZDAxdUV6WlRrVnFMQVhQc09KR09QUVl0RmxxR2c?oc=5",
-      "source": "Exchange4Media",
-      "source_id": "gnews-exchange4media",
-      "via": "Google News: exchange4media",
-      "credibility": "aggregator",
-      "published_at": "2026-12-08T04:08:19Z",
-      "collected_at": "2026-12-08T08:30:31Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "Global",
-      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
-      "priority": "Medium",
-      "priority_score": 8,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "acquisition"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "690e26cc7fe90c2c",
-      "title": "Anthropic mathematician says Claude cracked a 40-year-old puzzle that unlocks dozens of math's biggest results",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ad0hXTHd1cXRlZXFkSC0ybHZ2TlczczB0eTRqZm1yZWQ1SURzenAxeEo0NDNUWnc2aXh3RXgxMFB3cmlHQ0tacXBBNmtjUTlhVVBIQ081b09fUmdHbi1tV29WcjFYUUl1bXhDaUZ3VmNFY0F1V2JCTXBqcVM?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ad0hXTHd1cXRlZXFkSC0ybHZ2TlczczB0eTRqZm1yZWQ1SURzenAxeEo0NDNUWnc2aXh3RXgxMFB3cmlHQ0tacXBBNmtjUTlhVVBIQ081b09fUmdHbi1tV29WcjFYUUl1bXhDaUZ3VmNFY0F1V2JCTXBqcVM?oc=5",
-      "source": "Crypto Briefing",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-08T03:42:14Z",
-      "collected_at": "2026-12-08T08:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "0a0bbaf364b7fb44",
-      "title": "Anthropic’s Claude tackles major math conjectures, sparking interest",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUXVIYWVZZk5xdXVlS19BbUFaNFFsczJFekdFM2Z0bUlzVk51UVhZYUV6czQ3V0ZJYllXOHprNkljOWFHWWdta3FxemdlR0RGcWczVklmbUp6QXdwZzl4NEppWEFkRnktNFVWMnRVbGdJQm1Pakk1V0VIci1SLWdpLVZZSzhYbFg3ZDdlNm9HNV9LcTc1UnZrNEh3?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUXVIYWVZZk5xdXVlS19BbUFaNFFsczJFekdFM2Z0bUlzVk51UVhZYUV6czQ3V0ZJYllXOHprNkljOWFHWWdta3FxemdlR0RGcWczVklmbUp6QXdwZzl4NEppWEFkRnktNFVWMnRVbGdJQm1Pakk1V0VIci1SLWdpLVZZSzhYbFg3ZDdlNm9HNV9LcTc1UnZrNEh3?oc=5",
-      "source": "Crypto Briefing",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-08T03:32:27Z",
-      "collected_at": "2026-12-08T08:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "3f286583e934b292",
-      "title": "Anthropic RCT: Claude Code Raises Project Starts 14%, Not Papers",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1NoenNRSHJmbVdBRUFYdW5uNlpQdVdsWUdXODg2YzVBVnFCc2VFZjh3Vl9qQWNMOGRjdTdFVkoxMlk2VngwRnpBMDdSbjFfLXpJclhuUmZZWlZXRDNJem4zOUd2ZnF4c0J2SDNQd0RSRXljeHlLN0tMODJ0b1U4XzJSSlY3ak5wUGZXaHA4MGFUdw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1NoenNRSHJmbVdBRUFYdW5uNlpQdVdsWUdXODg2YzVBVnFCc2VFZjh3Vl9qQWNMOGRjdTdFVkoxMlk2VngwRnpBMDdSbjFfLXpJclhuUmZZWlZXRDNJem4zOUd2ZnF4c0J2SDNQd0RSRXljeHlLN0tMODJ0b1U4XzJSSlY3ak5wUGZXaHA4MGFUdw?oc=5",
-      "source": "AI Weekly",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-08T03:27:00Z",
-      "collected_at": "2026-12-08T11:07:20Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "66b3cfb216a0a1cf",
-      "title": "Anthropic Mathematician Claims AI \"Proved at a Stroke\" the ABC Conjecture and Others; Proof Itself Not Yet Released",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CX09EZ3l3WW40UFpqaUNwTVZhUE05OVRZRHIyNjlPZTloTldVZWtrNFFwV3RrRjRNaDJkLTJTckllcF9ZcG91ZERabTZYM0pTQWZDRXhtclZaV09rd3kxTkZySUs1ODlDQ3RoVmd6emt1ZmJjNkE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CX09EZ3l3WW40UFpqaUNwTVZhUE05OVRZRHIyNjlPZTloTldVZWtrNFFwV3RrRjRNaDJkLTJTckllcF9ZcG91ZERabTZYM0pTQWZDRXhtclZaV09rd3kxTkZySUs1ODlDQ3RoVmd6emt1ZmJjNkE?oc=5",
-      "source": "BigGo Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-08T03:25:00Z",
-      "collected_at": "2026-12-08T11:07:20Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "494c824222be7242",
-      "title": "Anthropic Engineer Says AI Is a Better Editor Than Writer: A Five-Step Method to Strip the 'AI Flavor' From Your Drafts",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XT0VEWi0taFFxVUVZbm82ZFF3djJJTkg5clFxaDZGOTlldkhURnFyWkJSYmhDek9WLXVZU2tNdHdCLV8xTUtoY1paaDdwSE9yWk4zRzlrNk5tTUNMM2cxN3VaT21SNmJ6Y29PQjlyaEhvb3hvQUE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XT0VEWi0taFFxVUVZbm82ZFF3djJJTkg5clFxaDZGOTlldkhURnFyWkJSYmhDek9WLXVZU2tNdHdCLV8xTUtoY1paaDdwSE9yWk4zRzlrNk5tTUNMM2cxN3VaT21SNmJ6Y29PQjlyaEhvb3hvQUE?oc=5",
-      "source": "BigGo Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-08T02:35:00Z",
-      "collected_at": "2026-12-08T11:07:20Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "992263e158ea8fbf",
-      "title": "Anthropic Mathematician Drops Another Bombshell: Claude Used to Crack Dozens of Hard Problems Including the abc Conjecture, Full Proofs Not Yet Released",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fdGVnanRrd1hHYmV4cGxGR19nbGNRMGcxamN2b1dQXzljWjVVc2NPdjc4dXFWX1NUNkxPSjFqb18xenZDek85WUN6OFROaWlidEY1WlE3VUQ1NXdRaUlaWTk1UEk5QWJxOThMRmN4Mmwwc25BcEE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fdGVnanRrd1hHYmV4cGxGR19nbGNRMGcxamN2b1dQXzljWjVVc2NPdjc4dXFWX1NUNkxPSjFqb18xenZDek85WUN6OFROaWlidEY1WlE3VUQ1NXdRaUlaWTk1UEk5QWJxOThMRmN4Mmwwc25BcEE?oc=5",
-      "source": "BigGo Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-08T02:25:00Z",
-      "collected_at": "2026-12-08T11:07:20Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "7059eec70df8a64a",
-      "title": "OYO parent PRISM sets Rs 3,350-crore IPO for Dec 11; AU Small Finance Bank bags $100M for climate bets",
-      "url": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
-      "canonical_url": "https://yourstory.com/2026/12/oyo-parent-prism-rs-3350-crore-ipo-dec-11au-small-finance-bank-100m-climate-bets",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-08T02:00:00Z",
-      "collected_at": "2026-12-08T08:30:31Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "The developments focus heavily on Indian market transactions, including OYO parent PRISM's IPO, AU Small Finance Bank's funding, Telangana's policy summit, and domestic VC fund launches.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "Dear Reader, From state-backed industrial parks to VC funding, India’s public policy and private capital are converging to fuel India’s deeptech ambitions. To attract global investment toward its goal of becoming a $3-trillion economy by 2047, Telangana unveiled 13 sector-specific policies and…",
-      "companies": [
-        "PRISM",
-        "OYO",
-        "AU Small Finance Bank",
-        "Asian Infrastructure Investment Bank",
-        "HealthKois",
-        "YourNest Venture Capital",
-        "Atomberg Technologies Ltd",
-        "The New York Times"
-      ],
-      "topics": [
-        "IPO",
-        "Venture Capital",
-        "Climate Finance",
-        "Fundraising",
-        "B2B Market Intelligence"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-08T08:31:51Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that PRISM, the parent company of OYO, has set its Rs 3,350-crore initial public offering for December 11 with a price band of Rs 12 to 13 per share. The publication notes that the IPO size was nearly halved from Rs 6,650 crore due to strong cash generation and an improving balance sheet, with shares reserved across institutional, non-institutional, and retail categories. Additionally, YourStory reports that AU Small Finance Bank has secured $100 million from the Asian Infrastructure Investment Bank for climate mitigation financing in India, while other developments include HealthKois raising $80 million and YourNest Venture Capital launching a Rs 1,500-crore fourth fund.",
-        "summary": "YourStory outlines major market activity, highlighting that PRISM (OYO's parent company) is launching a Rs 3,350-crore IPO on December 11 following a reduction from its original size due to positive cash generation. The text also covers significant funding rounds in India, such as AU Small Finance Bank securing $100 million for climate bets, HealthKois raising $80 million, and YourNest Venture Capital introducing a Rs 1,500-crore fund targeting physical AI and advanced computing. Beyond financial rounds, the newsletter touches on regional policies like Telangana's industrial parks rollout and international acquisitions such as The New York Times acquiring Letterboxd for $330 million.",
-        "why_it_matters": "For B2B marketers operating in India, tracking large-scale capital deployments, public listings like PRISM and Atomberg, and venture fund launches provides vital intelligence on sector buoyancy and buyer liquidity. B2B firms selling marketing technology, CRM solutions, or automation platforms to high-growth tech startups and expanding financial institutions can align their sales cycles with newly funded entities. Understanding macro funding shifts helps marketing operations leaders target enterprise budgets effectively across cleantech, deeptech, and hospitality segments.",
-        "applications": [
-          "Identify newly funded startups from the report, such as HealthKois-backed companies or YourNest portfolio segments, to add to B2B outbound account lists.",
-          "Monitor enterprise clients in sectors experiencing a surge in public capital or policy support, like Telangana's green data centre initiatives, for tailored account-based marketing campaigns.",
-          "Align email nurture streams for financial sector clients by referencing sustainability and climate-mitigation initiatives mirroring AU Small Finance Bank's focus.",
-          "Adjust lead scoring models to prioritize prospects receiving fresh institutional investments or preparing for public listings."
-        ],
-        "recommendations": [
-          "Explore CRM data enrichment tools to automatically flag companies undergoing major funding rounds or IPO filings for timely sales outreach.",
-          "Test industry-specific messaging focused on operational efficiency and compliance for B2B prospects scaling up post-funding.",
-          "Implement trigger-based email automation that deploys specific product pitches when a target account announces capital raises or strategic expansions.",
-          "Conduct market segmentation analysis to separate high-liquidity accounts from cash-constrained prospects, optimizing marketing spend allocation."
-        ],
-        "priority_reason": "The report highlights major Indian IPO schedules and venture capital movements that impact B2B market conditions and target account liquidity.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "02ab49fcc13bfb4e",
-      "title": "Mela Ventures raises Rs 440 Cr as first close of Fund II",
-      "url": "https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii",
-      "canonical_url": "https://yourstory.com/2026/12/mela-ventures-raises-rs-440-crore-as-first-close-of-fund-ii",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-08T00:35:00Z",
-      "collected_at": "2026-12-08T08:30:31Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "India",
-      "region_reason": "The development focuses on an Indian venture capital firm raising funds and investing in Indian startups.",
-      "priority": "Medium",
-      "priority_score": 8,
-      "excerpt": "Early-stage venture capital firm Mela Ventures has raised Rs 440 crore as the first close of its Rs 1,000 crore second fund, MV Core Tech Fund II. According to a statement from the VC firm, the signed commitments so far amounts to Rs 523 crore, subject to milestones as it will continue to invest in…",
-      "companies": [
-        "Mela Ventures",
-        "Flo Mobility",
-        "Solinas",
-        "altM",
-        "Mindtree"
-      ],
-      "topics": [
-        "Venture Capital",
-        "B2B Startups",
-        "Deeptech",
-        "Enterprise Tech",
-        "Funding"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-08T08:32:01Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that early-stage venture capital firm Mela Ventures has raised Rs 440 crore as the first close of its Rs 1,000 crore second fund, named MV Core Tech Fund II, with signed commitments totalling Rs 523 crore. The firm plans to invest in pre-Series A and Series A deeptech and enterprise tech startups in India, backing 16 to 20 companies with initial investments of $2 to $4 million. The capital is primarily sourced domestically, with over 90% coming from Indian institutions and family offices, and deployments have already begun in startups such as Flo Mobility, Solinas, and altM.",
-        "summary": "Mela Ventures has secured Rs 440 crore for the first close of its second fund, MV Core Tech Fund II, targeting a total corpus of Rs 1,000 crore to fund B2B deeptech and enterprise tech startups. The Bengaluru-based firm plans to write initial cheques of $2 to $4 million for 16 to 20 companies at technology readiness level 6 and beyond, focusing on commercial-ready technologies. Over 90% of the capital originates from domestic investors, signaling strong local institutional backing for B2B innovation. Initial deployments from this new fund have already been made into infrastructure robotics and sustainable materials companies.",
-        "why_it_matters": "The scaling of Mela Ventures' second fund increases the availability of early-stage venture capital for Indian B2B enterprise tech and deeptech startups. B2B marketers working within funded portfolio companies will likely see accelerated go-to-market budgets, sharper product-led growth initiatives, and an increased emphasis on customer acquisition. Furthermore, the growth of domestic deeptech and enterprise tech vendors expands the local ecosystem of advanced martech and operational tooling available to B2B organisations.",
-        "applications": [
-          "Identify newly funded enterprise tech and deeptech startups from Mela Ventures' portfolio as potential vendors for advanced B2B marketing automation or analytics tools.",
-          "Monitor emerging Indian deeptech solutions that could integrate into existing CRM, data observation, or sales-marketing stacks.",
-          "Benchmark go-to-market strategies of early-stage B2B startups backed by domestic capital to refine enterprise positioning in the Indian market."
-        ],
-        "recommendations": [
-          "Explore partnerships or pilot programmes with Mela Ventures' portfolio companies (such as journey observability or enterprise tech firms) to test novel marketing and data tools, likely resulting in early adopter advantages.",
-          "Monitor the deployment announcements of Fund II to track emerging enterprise tech vendors entering the commercialisation phase.",
-          "Engage with the Bengaluru deeptech ecosystem and startup networking events to identify collaborative go-to-market opportunities with newly funded B2B founders."
-        ],
-        "priority_reason": "It signals capital expansion for Indian enterprise tech and deeptech startups, which influences the availability of local B2B tools and vendor ecosystems.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "e683b4789e330d11",
-      "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5",
-      "source": "The Defiant",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-08T00:28:48Z",
-      "collected_at": "2026-12-08T00:30:36Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "c7be9da8b414c32d",
-      "title": "Claude likes to silently change your contracts",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0tlRnhuU1lNZm1iX3M3Vy1lT3ROd2EwVll5d2g5SllvSEU3OGpVYzQtTHNCWV9nR0NSQjdaYU9fSmJBdVpRY3IyalZuTDlkMkdSNjZxb0trV19yQm9rSHhZclhIc1dzUTBqMGJRbkYzNTJPU1lDbDRZalFNMjRjM09YbFpqTDhtOFVKLTFOcGVUVlBMaWJDbG9QZXJYTmtCY1kzTmJR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0tlRnhuU1lNZm1iX3M3Vy1lT3ROd2EwVll5d2g5SllvSEU3OGpVYzQtTHNCWV9nR0NSQjdaYU9fSmJBdVpRY3IyalZuTDlkMkdSNjZxb0trV19yQm9rSHhZclhIc1dzUTBqMGJRbkYzNTJPU1lDbDRZalFNMjRjM09YbFpqTDhtOFVKLTFOcGVUVlBMaWJDbG9QZXJYTmtCY1kzTmJR?oc=5",
-      "source": "The Register",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-07T23:52:05Z",
-      "collected_at": "2026-12-08T00:30:36Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
       }
     }
   ]
