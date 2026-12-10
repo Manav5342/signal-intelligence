@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-10T00:30:27Z",
+  "checked_at": "2026-12-10T08:30:44Z",
   "total": 32,
-  "ok": 29,
-  "failed": 3,
+  "ok": 30,
+  "failed": 2,
   "sources": [
     {
       "id": "openai-news",
@@ -60,8 +60,8 @@
       "url": "https://news.google.com/rss/search?q=Anthropic+Claude&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
       "status_code": 200,
-      "entries": 100,
-      "usable_items": 100,
+      "entries": 98,
+      "usable_items": 98,
       "error": null
     },
     {
@@ -188,21 +188,21 @@
       "id": "wati-blog",
       "name": "Google News: Wati",
       "url": "https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
-      "ok": false,
-      "status_code": 429,
-      "entries": 0,
-      "usable_items": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en"
+      "ok": true,
+      "status_code": 200,
+      "entries": 60,
+      "usable_items": 60,
+      "error": null
     },
     {
       "id": "gnews-whatsapp-global",
       "name": "Google News: WhatsApp Business",
       "url": "https://news.google.com/rss/search?q=%22WhatsApp+Business%22+OR+%22WhatsApp+Business+Platform%22+OR+%22Click-to-WhatsApp%22&hl=en-US&gl=US&ceid=US:en",
-      "ok": false,
-      "status_code": 429,
-      "entries": 0,
-      "usable_items": 0,
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22WhatsApp+Business%22+OR+%22WhatsApp+Business+Platform%22+OR+%22Click-to-WhatsApp%22&hl=en-US&gl=US&ceid=US:en"
+      "ok": true,
+      "status_code": 200,
+      "entries": 100,
+      "usable_items": 100,
+      "error": null
     },
     {
       "id": "gnews-whatsapp-india",
@@ -258,11 +258,11 @@
       "id": "martech-org",
       "name": "MarTech",
       "url": "https://martech.org/feed/",
-      "ok": true,
-      "status_code": 200,
-      "entries": 10,
-      "usable_items": 10,
-      "error": null
+      "ok": false,
+      "status_code": 429,
+      "entries": 0,
+      "usable_items": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://martech.org/feed/"
     },
     {
       "id": "inc42",
