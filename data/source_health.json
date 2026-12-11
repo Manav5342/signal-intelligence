@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-10T14:43:12Z",
+  "checked_at": "2026-12-11T00:30:32Z",
   "total": 32,
-  "ok": 31,
-  "failed": 1,
+  "ok": 30,
+  "failed": 2,
   "sources": [
     {
       "id": "openai-news",
@@ -10,8 +10,8 @@
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
       "status_code": 200,
-      "entries": 1454,
-      "usable_items": 1454,
+      "entries": 1457,
+      "usable_items": 1457,
       "error": null
     },
     {
@@ -60,8 +60,8 @@
       "url": "https://news.google.com/rss/search?q=Anthropic+Claude&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
       "status_code": 200,
-      "entries": 98,
-      "usable_items": 98,
+      "entries": 99,
+      "usable_items": 99,
       "error": null
     },
     {
@@ -168,11 +168,11 @@
       "id": "gnews-email",
       "name": "Google News: Email deliverability",
       "url": "https://news.google.com/rss/search?q=%22email+deliverability%22+OR+DMARC+OR+%22bulk+sender%22+OR+%22cold+email%22&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "status_code": 200,
-      "entries": 100,
-      "usable_items": 100,
-      "error": null
+      "ok": false,
+      "status_code": 429,
+      "entries": 0,
+      "usable_items": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22email+deliverability%22+OR+DMARC+OR+%22bulk+sender%22+OR+%22cold+email%22&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "id": "meta-newsroom",
@@ -190,8 +190,8 @@
       "url": "https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
       "ok": true,
       "status_code": 200,
-      "entries": 60,
-      "usable_items": 60,
+      "entries": 58,
+      "usable_items": 58,
       "error": null
     },
     {
