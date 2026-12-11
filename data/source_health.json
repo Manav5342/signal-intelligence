@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-11T01:48:34Z",
+  "checked_at": "2026-12-11T08:30:36Z",
   "total": 32,
-  "ok": 30,
-  "failed": 2,
+  "ok": 31,
+  "failed": 1,
   "sources": [
     {
       "id": "openai-news",
@@ -60,8 +60,8 @@
       "url": "https://news.google.com/rss/search?q=Anthropic+Claude&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
       "status_code": 200,
-      "entries": 98,
-      "usable_items": 98,
+      "entries": 99,
+      "usable_items": 99,
       "error": null
     },
     {
@@ -138,11 +138,11 @@
       "id": "validity-blog",
       "name": "Validity",
       "url": "https://www.validity.com/feed/",
-      "ok": false,
-      "status_code": null,
-      "entries": 0,
-      "usable_items": 0,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.validity.com', port=443): Read timed out. (read timeout=20)"
+      "ok": true,
+      "status_code": 200,
+      "entries": 10,
+      "usable_items": 10,
+      "error": null
     },
     {
       "id": "email-on-acid",
