@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-15T05:31:32Z",
-    "last_successful_update": "2026-12-15T05:31:32Z",
+    "generated_at": "2026-12-15T08:34:04Z",
+    "last_successful_update": "2026-12-15T08:34:04Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,22 +18,22 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-15T05:27:50Z",
-      "finished_at": "2026-12-15T05:31:32Z",
+      "started_at": "2026-12-15T08:30:30Z",
+      "finished_at": "2026-12-15T08:34:04Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
       "new_articles": 55,
-      "skipped_stale": 454,
-      "skipped_irrelevant": 200,
+      "skipped_stale": 360,
+      "skipped_irrelevant": 210,
       "invalid_urls": 0,
-      "duplicates_merged": 5,
+      "duplicates_merged": 6,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 55,
+      "archived_out": 54,
       "errors": [
         "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
       ]
@@ -43,6 +43,463 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "ff00ff187fc134f8",
+      "title": "Anthropic expands Claude AI reseller network to South Korea, Japan",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGpGQjFJQWZ3LUxYSC14Ui0xZTZSUk92UFR1Z2pQcXNodm9FX0V5Vld5QlJnRjlRWk1XMUxzMHdHaWdwSzg5cmFzZ3dCc3ZnanQ1dFRBV01DSnFSWG5QNUdfVVFKcTFCZnh4M0syd0xfLVFHQ3VBdnhVV0JFZXRPNF9HSXdFdEcxUXF3UGJNZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGpGQjFJQWZ3LUxYSC14Ui0xZTZSUk92UFR1Z2pQcXNodm9FX0V5Vld5QlJnRjlRWk1XMUxzMHdHaWdwSzg5cmFzZ3dCc3ZnanQ1dFRBV01DSnFSWG5QNUdfVVFKcTFCZnh4M0syd0xfLVFHQ3VBdnhVV0JFZXRPNF9HSXdFdEcxUXF3UGJNZw?oc=5",
+      "source": "Latest news from Azerbaijan",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-15T08:22:22Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "b06f69df4eac0267",
+      "title": "Y Combinator backed Kara raises $8.2M in seed funding",
+      "url": "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding",
+      "canonical_url": "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-15T08:13:57Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "Global",
+      "region_reason": "The funding and operations involve US-backed venture capital (Initialized Capital, Y Combinator) and general AI hardware infrastructure rather than an India-specific market launch.",
+      "priority": "Low",
+      "priority_score": 8,
+      "excerpt": "Kara, which is developing diamond materials and semiconductor integration technologies, has raised $8.2 million in a seed funding round backed by Initialized Capital and Y Combinator. The Y Combinator-backed startup founded by Aarin Jhaveri and Anuveer Chadha develops engineered diamond wafers and…",
+      "companies": [
+        "Kara",
+        "Initialized Capital",
+        "Y Combinator"
+      ],
+      "topics": [
+        "AI hardware",
+        "Seed funding",
+        "Semiconductor technology",
+        "MarTech infrastructure"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-15T08:30:56Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that Y Combinator-backed startup Kara has raised $8.2 million in a seed funding round backed by Initialized Capital and Y Combinator. Founded by Aarin Jhaveri and Anuveer Chadha, the company develops engineered diamond wafers and semiconductor integration technologies to address thermal constraints in AI computing. The funding will be used to support diamond growth, semiconductor integration, device research, and recruitment.",
+        "summary": "Kara has secured $8.2 million in seed funding from Initialized Capital and Y Combinator to advance its engineered diamond wafers and semiconductor integration technologies. The company aims to solve thermal and energy consumption challenges in AI hardware by leveraging diamond's high thermal conductivity, initially for cooling silicon chips and eventually for building diamond-based computer chips. While this hardware development is a deep-tech story, it underscores the infrastructure shifts occurring as AI computing pushes physical limitations. The reported initiative highlights how hardware advancements attempt to keep pace with the massive compute demands driven by modern artificial intelligence applications.",
+        "why_it_matters": "While this development sits upstream from marketing execution, hardware breakthroughs that alleviate AI compute constraints directly influence the speed, cost, and scalability of AI-driven marketing tools, analytics engines, and large-scale automation platforms. B2B marketing operations rely heavily on efficient AI infrastructure for predictive modeling, real-time personalization, and data processing. Monitoring hardware innovations helps tech marketers anticipate shifts in cloud computing costs and platform performance capabilities.",
+        "applications": [
+          "Track the intersection of hardware advancements and AI software capabilities to better forecast MarTech platform performance",
+          "Engage in technical content marketing or thought leadership focusing on AI infrastructure bottlenecks for hardware or deep-tech B2B clients",
+          "Analyze how reductions in AI computing constraints could eventually lower operational costs for data-heavy marketing analytics tools"
+        ],
+        "recommendations": [
+          "Explore how infrastructure dependencies affect the pricing and speed of current AI marketing automation tools; tool type: Infrastructure monitoring; benefit: Better vendor evaluation; consideration: Keep focus on practical marketing outcomes.",
+          "Test current AI-driven CRM and analytics workflows for latency bottlenecks; tool type: Performance analytics; benefit: Improved campaign execution speed; consideration: Differentiate between software limitations and underlying hardware constraints.",
+          "Monitor deep-tech funding announcements to identify trends in enterprise AI scalability; tool type: Market intelligence feeds; benefit: Early awareness of tech stack evolution; consideration: Maintain B2B marketing relevance."
+        ],
+        "priority_reason": "It is a foundational deep-tech hardware funding round with no immediate, direct impact on daily B2B marketing operations or lead generation tactics.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "ea6d474e48589a03",
+      "title": "IndigoEdge’s Shivakumar Ramaswami On AI’s Funding Boom, Startup Corrections And Capital Discipline",
+      "url": "https://inc42.com/features/indigoedges-shivakumar-ramaswami-on-ais-funding-boom-startup-corrections-and-capital-discipline/",
+      "canonical_url": "https://inc42.com/features/indigoedges-shivakumar-ramaswami-on-ais-funding-boom-startup-corrections-and-capital-discipline",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-15T07:33:49Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The article discusses the Indian startup ecosystem, public market debuts on Dalal Street, and local companies.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Nearly 20 Indian startups have made their Dalal Street debut in 2026 so far, compared to 2025 that saw 18 new-age tech companies go public. With many more preparing to go public, India’s startup ecosystem is entering a new phase of maturity, where creating wealth is becoming as important as…",
+      "companies": [
+        "IndigoEdge",
+        "Purplle",
+        "Porter",
+        "Urban Company",
+        "Rapido",
+        "Lenskart",
+        "Groww",
+        "Meesho"
+      ],
+      "topics": [
+        "Startup Funding",
+        "Capital Discipline",
+        "B2B Marketing ROI",
+        "Startup Ecosystem",
+        "Public Listings"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-15T08:31:06Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that nearly 20 Indian startups have made their Dalal Street debut in 2026, compared to 18 in 2025, marking a shift toward market maturity and wealth creation. Inc42 interviewed Shivakumar Ramaswami, founder and managing director of investment banking firm IndigoEdge, regarding capital discipline, startup corrections, and the AI funding boom. Ramaswami notes that market cycles shift from ecommerce and SaaS to AI and deeptech, and advises founders to manage processes, speed, and downturn reserves.",
+        "summary": "Inc42 profiles the maturation of the Indian startup ecosystem through an interview with IndigoEdge founder Shivakumar Ramaswami. The discussion covers how founders must balance aggressive expansion, profitability, and public listings in light of past market corrections and current shifts toward AI funding. Ramaswami shares historical insights from managing capital raises for companies like Purplle and Porter, emphasizing that businesses must avoid chasing unsustainable growth driven purely by hype cycles. (Interpretation follows): B2B marketing teams within these funded startups should anticipate increased scrutiny on customer acquisition costs and a faster pivot toward demonstrable unit economics rather than vanity metrics.",
+        "why_it_matters": "As Indian B2B tech companies face stricter capital discipline and a faster push toward profitability or public readiness, marketing budgets will be closely audited for ROI. Growth-at-all-costs strategies are being replaced by sustainable customer acquisition models, meaning B2B marketers must directly tie lead generation and campaign expenditures to pipeline velocity and bottom-line revenue. Understanding these macro funding cycles helps marketing leaders align their strategies with executive priorities, focusing on retention and efficient conversion over expensive, top-of-funnel volume.",
+        "applications": [
+          "Audit existing B2B lead generation channels to calculate exact customer acquisition cost (CAC) and lifetime value (LTV) to present efficiency metrics to leadership.",
+          "Shift campaign focus from broad awareness to high-intent account-based marketing (ABM) that targets accounts with shorter sales cycles and higher deal sizes.",
+          "Review marketing automation and CRM setups to better track attribution from initial touchpoint to closed-won revenue, proving marketing's direct impact on profitability.",
+          "Prioritize customer retention and expansion marketing programs to maximize revenue from existing accounts rather than relying entirely on expensive new customer acquisition."
+        ],
+        "recommendations": [
+          "Explore marketing analytics and attribution tools (e.g., multi-touch attribution platforms) to accurately measure pipeline contribution and justify budget allocations to CFOs.",
+          "Test account-based marketing (ABM) strategies using CRM and LinkedIn data to focus spend on high-probability buyers, reducing wasted ad impressions.",
+          "Implement rigorous campaign performance dashboards that display cost-per-lead alongside cost-per-opportunity to satisfy executive demand for capital efficiency.",
+          "Review current martech stack expenditures to consolidate redundant tools and optimize software overhead in line with corporate capital discipline."
+        ],
+        "priority_reason": "It offers strategic macro context for B2B marketers operating in the Indian tech ecosystem regarding budget discipline and shifting company priorities.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "8fc947ce803d44bf",
+      "title": "Microsoft 365 SoftSeal Flaw Exploited to Forge 101 Major Brands and Bypass SPF, DMARC, and ARC + Video",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTVU1ZVnJCTFdPM3BKeTNLTS1FTGR4R0lSV3p0YlY5N0pwcGN6YW9RUTZrcmFPYllfOXZF?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBTVU1ZVnJCTFdPM3BKeTNLTS1FTGR4R0lSV3p0YlY5N0pwcGN6YW9RUTZrcmFPYllfOXZF?oc=5",
+      "source": "Howl.Link",
+      "source_id": "gnews-email",
+      "via": "Google News: Email deliverability",
+      "credibility": "aggregator",
+      "published_at": "2026-12-15T07:33:20Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "email",
+      "category_label": "Email Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "spf",
+        "dmarc"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "3d130bc311055192",
+      "title": "MIT Check: All 41 of Anthropic’s Claude Math Proofs Pass",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNE1HVmUyNzFONzJvMHRaM2NVVWtwdWNVRm4zN1BHQnVMaGFPOGFRS3BBNWNqLUxOcVpQLXZTNmZQeDZTM0FkUmVzRGMwbGdkb2U5aXRCSHRmTjBnU0MzTmV3RTF3YjVFeVdwazljVjU4aW1ESEFjOHcxeXlGdzRhcUFKeDhaS3JDT3c?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNE1HVmUyNzFONzJvMHRaM2NVVWtwdWNVRm4zN1BHQnVMaGFPOGFRS3BBNWNqLUxOcVpQLXZTNmZQeDZTM0FkUmVzRGMwbGdkb2U5aXRCSHRmTjBnU0MzTmV3RTF3YjVFeVdwazljVjU4aW1ESEFjOHcxeXlGdzRhcUFKeDhaS3JDT3c?oc=5",
+      "source": "FourWeekMBA",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-15T07:18:04Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "a846939d3f4988af",
+      "title": "Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion",
+      "url": "https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/",
+      "canonical_url": "https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-15T06:44:50Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on an Indian home appliances brand raising capital and expanding its manufacturing and retail footprint within India.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Hyderabad-based home and kitchen appliances brand SOLARA has raised ₹250 Cr (about $27 Mn) in its first institutional funding round from PE firm Faering Capital. The startup plans to use the capital to enter new product categories, develop in-house manufacturing backed by R&D, and expand its…",
+      "companies": [
+        "SOLARA",
+        "Faering Capital",
+        "Beyond Appliances",
+        "EDT",
+        "upliance.ai",
+        "Inc42"
+      ],
+      "topics": [
+        "Funding",
+        "D2C",
+        "Omnichannel",
+        "Manufacturing",
+        "Retail"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-15T08:31:16Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that Hyderabad-based home and kitchen appliances brand SOLARA has raised ₹250 Cr (about $27 Mn) in its first institutional funding round from private equity firm Faering Capital. The funding will be used to enter new product categories, develop in-house R&D-backed manufacturing, and expand its offline distribution network. The startup currently sells through ecommerce marketplaces, its own D2C website and app, quick commerce platforms, and 1,000 offline outlets across South India, having crossed ₹350 Cr in ARR.",
+        "summary": "Hyderabad-based appliances brand SOLARA has secured ₹250 Cr in its first institutional funding round led by Faering Capital to scale up its operations. The company plans to deploy the capital towards in-house manufacturing, R&D, new product categories, and nationwide offline expansion beyond its current D2C, marketplace, and quick commerce footprint. (Interpretation): This significant capital injection indicates strong investor appetite for D2C and omnichannel consumer brands in India that are transitioning from pure-play digital sales to blended offline and online models.",
+        "why_it_matters": "For B2B marketers and tech providers operating in India, the rise of well-funded D2C brands expanding into omnichannel retail signals increased marketing budgets for performance channels, CRM, and omnichannel attribution. As companies like SOLARA scale quick commerce and physical retail footprints alongside digital storefronts, marketing operations must integrate online-to-offline (O2O) data streams to accurately track campaign performance and customer acquisition costs across touchpoints.",
+        "applications": [
+          "Integrate quick commerce sales data (Blinkit, Zepto, Swiggy Instamart) with CRM and marketing analytics platforms to track full-funnel campaign attribution.",
+          "Develop localized WhatsApp automation workflows for South Indian and expanding pan-India markets to support regional offline retail discovery and post-purchase engagement.",
+          "Target scaling D2C appliance brands with B2B martech solutions focused on omnichannel customer data platforms (CDPs) and inventory-synced advertising.",
+          "Align email and SMS lifecycle campaigns with the brand's shift into new product categories and healthier cooking positioning."
+        ],
+        "recommendations": [
+          "Explore customer data platforms (CDPs) that unify D2C website activity with quick commerce and retail purchase data, aiming for better segmentation and lifetime value tracking.",
+          "Test WhatsApp-based post-purchase engagement flows for high-value home appliances to drive reviews, warranty registrations, and cross-sell recommendations.",
+          "Audit current omnichannel attribution models to account for the blurring lines between quick commerce, ecommerce marketplaces, and physical retail expansion.",
+          "Monitor similar high-growth consumer startups for B2B partnership and vendor consolidation opportunities as they scale their marketing and manufacturing operations."
+        ],
+        "priority_reason": "It offers useful background on market dynamics and funding trends within the Indian D2C and omnichannel retail ecosystem that impact marketing budgets.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "22fba32e53d2a13e",
+      "title": "Kitchen appliances brand Solara raises Rs 250 Cr in growth equity from Faering Capital",
+      "url": "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital",
+      "canonical_url": "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-15T06:28:10Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on an Indian kitchen appliances brand raising funds and expanding its retail distribution across India.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Home and kitchen appliances brand Solara has raised Rs 250 crore from private equity firm Faering Capital. This is the bootstrapped company's first institutional growth capital. The Hyderabad-headquartered company will use the funding to enter newer categories and expand manufacturing and offline…",
+      "companies": [
+        "Solara",
+        "Faering Capital",
+        "Bakingo",
+        "Hangyo Ice Creams",
+        "Plum",
+        "Nykaa"
+      ],
+      "topics": [
+        "funding",
+        "d2c",
+        "retail distribution",
+        "omnichannel",
+        "expansion"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-15T08:31:26Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that home and kitchen appliances brand Solara has raised Rs 250 crore in growth equity from private equity firm Faering Capital. Founded in 2022 by Gopal Kolli and Swetha Parvathaneni, the Hyderabad-headquartered company plans to use the funding to enter new categories and expand manufacturing and offline distribution. According to Solara, the brand has crossed Rs 350 crore in annual recurring revenue with over two million customers.",
+        "summary": "Solara, a bootstrapped kitchen appliances brand founded in 2022, has secured its first institutional funding of Rs 250 crore from Faering Capital. The company offers health-focused appliances such as air fryers, cast iron cookware, cold press juicers, and blenders, and currently reaches over 1,000 retail outlets in South India. With this new capital, the brand aims to scale its offline distribution pan-India and expand its product portfolio. Our interpretation is that this capital injection will likely fuel heavy investments in omnichannel marketing, retail partnerships, and brand awareness campaigns.",
+        "why_it_matters": "For B2B marketers and agencies operating in the Indian consumer goods and retail sector, Solara's expansion presents new partnership opportunities across retail tech, supply chain analytics, and omnichannel marketing automation. As the brand transitions from a bootstrapped digital-first model to pan-India offline distribution, marketing operations will need to integrate online and offline data streams for unified attribution.",
+        "applications": [
+          "Evaluate retail tech and trade marketing platforms that support expansion into pan-India physical retail outlets.",
+          "Propose omnichannel customer data platform (CDP) integrations to bridge online acquisition channels with new offline retail touchpoints.",
+          "Target Solara or its agency partners for B2B marketing services related to offline-to-online analytics and regional scaling campaigns.",
+          "Study their growth playbooks from bootstrap to institutional funding for insights on efficient customer acquisition in the Indian direct-to-consumer market."
+        ],
+        "recommendations": [
+          "Explore retail analytics tools to track offline distribution performance across new geographic regions, aiming to measure trade marketing ROI effectively.",
+          "Test omnichannel loyalty and CRM platforms that can connect digital purchases with offline retail scans, improving customer lifetime value tracking.",
+          "Assess regional marketing agencies in India that specialise in scaling D2C brands into pan-India offline markets to benchmark execution strategies.",
+          "Review current attribution models to ensure they accommodate the shift towards hybrid online-offline sales funnels resulting from physical retail expansion."
+        ],
+        "priority_reason": "It highlights significant funding and expansion by a notable D2C brand, offering relevant context for B2B marketers in the Indian retail and martech space without introducing an urgent platform deadline.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "3b68d4d7dac012bf",
+      "title": "Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal",
+      "url": "https://inc42.com/buzz/yatra-shares-zoom-9-7-after-ixigo-signs-majority-acquisition-deal/",
+      "canonical_url": "https://inc42.com/buzz/yatra-shares-zoom-9-7-after-ixigo-signs-majority-acquisition-deal",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-15T05:36:59Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development involves Indian companies (ixigo and Yatra), Indian stock exchanges (BSE and NSE), and transactions denominated in Indian Rupees.",
+      "priority": "High",
+      "priority_score": 11,
+      "excerpt": "Shares of online travel aggregator Yatra Online opened 9.7% higher at ₹108 on the BSE today after rival ixigo signed an agreement to acquire a controlling stake in the company, with a potential cash outlay of up to ₹1,408.3 Cr, including a mandatory open offer. However, the stock pared most of its…",
+      "companies": [
+        "Yatra Online",
+        "ixigo",
+        "THCL Travel Holding Cyprus Ltd",
+        "Travelguru",
+        "Asia Consolidated DMC Pte Ltd"
+      ],
+      "topics": [
+        "Corporate Travel",
+        "B2B Acquisition",
+        "SME Marketing",
+        "Travel Technology",
+        "Market Consolidation"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-15T08:31:37Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that shares of Yatra Online opened 9.7% higher at ₹108 on the BSE after ixigo signed an agreement to acquire a controlling stake in the company for up to ₹1,408.3 Cr, including a mandatory open offer. The transaction is priced at ₹110 per share in cash and involves an initial 55.59% stake acquisition from THCL Travel Holding Cyprus Ltd, with the first closing expected on or before April 15, 2027. Yatra will remain separately listed on the BSE and NSE, bringing ixigo access to Yatra's corporate client base of over 1,300 large and mid-sized corporate clients, 60,000 registered SME customers, and Travelguru's hotel network.",
+        "summary": "Inc42 reports that online travel aggregator ixigo has agreed to acquire a controlling stake in rival firm Yatra Online for a potential cash outlay of up to ₹1,408.3 Cr. The deal involves an initial purchase of a 55.59% stake, followed by a mandatory open offer to public shareholders at ₹110 per share, while keeping Yatra separately listed. Strategically, ixigo gains Yatra's robust B2B corporate travel segment—including policy management and GST workflows—along with Travelguru's 80,000-plus hotel listings to scale its own hotel booking business. The acquisition serves as a major consolidation move in the Indian travel tech market, leveraging cross-platform synergies between ixigo's consumer base and Yatra's corporate accounts.",
+        "why_it_matters": "For B2B marketers and operators in the travel and corporate tech sectors, this consolidation merges two massive pools of corporate buyers, SMB accounts, and inventory suppliers. B2B marketers targeting Yatra's 1,300 enterprise clients and 60,000 SMEs will need to monitor how vendor consolidation, integrated AI capabilities, and combined marketing stacks alter procurement cycles and account management. Cross-selling opportunities between ixigo's massive monthly active user base and Yatra's corporate portfolio could shift how B2B travel, expense management, and corporate perks are marketed.",
+        "applications": [
+          "Aligning B2B account-based marketing (ABM) strategies to target the newly combined enterprise and SME customer bases of ixigo and Yatra.",
+          "Evaluating how shared inventory and AI integration impact corporate travel management workflows, approval chains, and automated expense reporting features.",
+          "Adjusting email marketing and CRM segmentation to cross-promote consumer travel services to business accounts and vice-versa.",
+          "Reviewing vendor relationships and ad spend allocation across both platforms as their market share and audience reach consolidate."
+        ],
+        "recommendations": [
+          "Explore account mapping between ixigo and Yatra datasets to identify overlap or new cross-sell targets; tool types: CRM data enrichment and customer data platforms (CDPs); benefit: cleaner target audience segmentation; consideration: data privacy and regulatory compliance during the transition.",
+          "Test multi-channel outreach campaigns tailored specifically to Yatra's SME and enterprise corporate travel managers; tool types: B2B email automation and WhatsApp business messaging; benefit: higher engagement during market consolidation uncertainty; consideration: messaging must address potential changes in platform workflows.",
+          "Audit existing tech stacks to ensure compatibility with any upcoming changes to Yatra's corporate booking tools, API integrations, and GST invoicing systems; tool types: API monitoring and martech integration tools; benefit: preventing workflow disruption for shared clients; consideration: alignment with ixigo's incoming governance framework.",
+          "Monitor competitor positioning updates from rival travel aggregators targeting the Indian corporate travel market; tool types: market intelligence and social listening tools; benefit: rapid adjustment of acquisition messaging; consideration: focus strictly on verified changes reported by the entities."
+        ],
+        "priority_reason": "A multi-crore majority acquisition of a major competitor alters the market landscape for B2B corporate travel, supplier networks, and marketing strategies in India's travel tech sector.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "8eeabf29631aa6b7",
+      "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/cloudflare-signs-8-6-billion-ai-deal-raises-revenue-forecasts/articleshow/136747027.cms",
+      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/cloudflare-signs-8-6-billion-ai-deal-raises-revenue-forecasts/articleshow/136747027.cms",
+      "source": "Economic Times Tech",
+      "source_id": "et-tech",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-15T05:18:28Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The agreement involves a US-based AI company and Cloudflare, reported by Economic Times Tech as a global infrastructure development.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Cloudflare said on Monday it signed a seven-year agreement worth more than $8.6 billion with an unnamed US-based AI company, as it looks to meet the surging demand for computing power needed to run AI agents at scale.",
+      "companies": [
+        "Cloudflare"
+      ],
+      "topics": [
+        "Artificial Intelligence",
+        "AI Agents",
+        "Cloud Infrastructure",
+        "MarTech"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-15T08:31:46Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Economic Times Tech reports that Cloudflare signed a seven-year agreement worth more than $8.6 billion with an unnamed US-based AI company on Monday. According to the publisher, the deal aims to meet the surging demand for computing power required to run AI agents at scale, prompting Cloudflare to raise its revenue forecasts.",
+        "summary": "Cloudflare has secured a massive seven-year, $8.6 billion contract with an unnamed US-based artificial intelligence firm to support the scaling of AI agents. Based on this surge in computing demand, the company has elevated its financial projections. While specific operational details are limited in the excerpt, this multi-billion dollar commitment underscores the rapid infrastructure buildout required to sustain enterprise AI agent deployments.",
+        "why_it_matters": "Massive enterprise investments in AI agent infrastructure signal that autonomous AI workflows will increasingly impact B2B marketing stacks, particularly in data processing, lead scoring, and automated outreach. As foundational providers scale their capabilities, marketers should anticipate more robust, compute-heavy AI tooling embedded within their existing CRM and automation platforms. This infrastructure growth could eventually lower latency and improve the performance of real-time AI-driven lead generation and personalization engines.",
+        "applications": [
+          "Prepare marketing data pipelines to integrate with upcoming high-scale AI agent architectures.",
+          "Evaluate current CRM and marketing automation tech stacks for future compatibility with advanced enterprise AI workloads.",
+          "Monitor infrastructure-level developments from major cloud and edge providers that underpin B2B marketing technology tools."
+        ],
+        "recommendations": [
+          "Explore upcoming enterprise AI agent capabilities within your current martech stack; relevant tool types include CRM AI assistants and workflow automation platforms, with the likely benefit of improved lead routing efficiency, though implementation requires careful data governance review.",
+          "Monitor vendor roadmaps for cloud infrastructure upgrades; relevant tool types include cloud hosting and edge network analytics, yielding better site performance and data delivery reliability, requiring close coordination with IT teams."
+        ],
+        "priority_reason": "It indicates major capital allocation toward AI agent infrastructure, which will eventually influence B2B marketing technology capabilities, though immediate operational impacts are not detailed.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article to check if specific technical capabilities, timelines, or partner details are disclosed that could directly affect B2B marketing operations."
+      }
+    },
     {
       "id": "9ac7970047c6c879",
       "title": "Claude can now build the Android widget you’ve always wanted",
@@ -191,6 +648,70 @@
       }
     },
     {
+      "id": "b417799fc1ccf902",
+      "title": "The Year Enterprise AI Moved From Copilots To Agents",
+      "url": "https://inc42.com/features/the-year-enterprise-ai-moved-from-copilots-to-agents/",
+      "canonical_url": "https://inc42.com/features/the-year-enterprise-ai-moved-from-copilots-to-agents",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-15T02:57:34Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "India",
+      "region_reason": "The article explicitly covers Indian enterprises and features Indian financial institutions like Piramal Finance alongside global case studies.",
+      "priority": "High",
+      "priority_score": 11,
+      "excerpt": "At the end of 2025, Indian enterprises were bringing AI copilots into everyday workflows , embedding them into CRM dashboards, HR systems, ERP modules and communication platforms to augment employee productivity. One year later, that conversation has moved a step further, with enterprises…",
+      "companies": [
+        "Vercel",
+        "Rillet",
+        "Unilever",
+        "Microsoft",
+        "Piramal Finance",
+        "MongoDB",
+        "Straive"
+      ],
+      "topics": [
+        "AI agents",
+        "enterprise AI",
+        "workflow automation",
+        "CRM",
+        "data management"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-15T08:31:57Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that enterprise AI transitioned from assist-only copilots to autonomous agents executing entire workflows by 2026. Vercel utilised AI-native ERP platform Rillet's agents to help a two-person frontend engineering team triple its shipping rate in three months and close over 800 Linear tickets in four months. Unilever developed NOVA, a network of five Microsoft-built AI agents, which reduced order processing time from 15-20 minutes to roughly 90 seconds and automated 95% of order processing across 11 pilot markets. Additionally, Piramal Finance deployed an internal agentic AI assistant using MongoDB Atlas for over 18,000 employees, yielding 15,000 daily queries and doubling sales representatives' performance during internal contests.",
+        "summary": "By 2026, enterprise AI shifted from basic copilots that augment human tasks to autonomous agents capable of executing complete end-to-end workflows. Real-world implementations at Vercel, Unilever, and Piramal Finance demonstrate how multi-agent networks and internal AI assistants automate complex, high-volume tasks such as software development, unstructured order processing, and internal knowledge retrieval. Experts note that successful agent adoption currently concentrates on repetitive, high-volume workflows where error costs are manageable and human verification is possible. Human employees are increasingly positioned to oversee these systems, providing necessary judgement, accountability, and final approvals.",
+        "why_it_matters": "The maturity of agentic AI shifts B2B marketing operations from merely generating content with copilots to automating end-to-end lead qualification, customer onboarding, and data ingestion processes. For marketing and sales teams, integrating agent workflows can radically reduce administrative bottlenecks, accelerate response times for inbound leads, and handle unstructured data from PDFs or emails. B2B marketing leaders must evaluate where autonomous agents can safely replace manual hand-offs without sacrificing governance or data accuracy.",
+        "applications": [
+          "Automating the extraction and entry of unstructured lead data from emails, PDFs, and form attachments into CRM systems",
+          "Deploying multi-step agents to qualify inbound leads and trigger personalised follow-up sequences across email and messaging platforms",
+          "Scaling internal sales support agents that instantly surface product documentation, pricing matrices, and battle cards for sales reps",
+          "Managing high-volume customer service and tier-one support ticket resolutions to shorten sales and retention cycles"
+        ],
+        "recommendations": [
+          "Explore agentic frameworks and vector databases to audit internal knowledge repositories for faster campaign and product data retrieval",
+          "Test autonomous workflows on high-volume, low-risk operational tasks such as lead scoring or data enrichment before deploying to customer-facing campaigns",
+          "Measure efficiency gains and error rates when implementing agentic automation to ensure human-in-the-loop oversight points remain effective",
+          "Collaborate with IT and data engineering teams to assess vector search capabilities within existing CRM and data warehouse infrastructures"
+        ],
+        "priority_reason": "The shift from copilots to autonomous agents represents a major structural change in how enterprise software and AI workflows will operate, directly impacting marketing operations and lead processing.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
       "id": "44fb318050076f88",
       "title": "ixigo to acquire controlling stake in Yatra for up to Rs 1,408 crore",
       "url": "https://yourstory.com/2026/12/ixigo-acquire-controlling-stake-yatra-rs-1408-crore",
@@ -252,6 +773,37 @@
         "priority_reason": "It represents a major market consolidation affecting corporate travel supply chains and B2B marketing opportunities in India, though integration will play out gradually over years.",
         "needs_validation": false,
         "validation_note": ""
+      }
+    },
+    {
+      "id": "24b97356d0509a11",
+      "title": "Anthropic names four South Korean resellers for Claude AI",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNczNfb0t4NjBxUXVKQmlqb2JYNGI1MFBtQldsS05PemRQLVJsaGh0akh3Ykt5MUJySHRQQnZzSWM0b1RaYldlTTVJMWFYSFZ3c1ZucTNQQnAwMTBoRU1jTXZ0R1VPVFBJeXBSYnNRd3ctODJ5TThPVWxWblNfLUZub1pNUHpvdFpaQVpsRDhvWQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNczNfb0t4NjBxUXVKQmlqb2JYNGI1MFBtQldsS05PemRQLVJsaGh0akh3Ykt5MUJySHRQQnZzSWM0b1RaYldlTTVJMWFYSFZ3c1ZucTNQQnAwMTBoRU1jTXZ0R1VPVFBJeXBSYnNRd3ctODJ5TThPVWxWblNfLUZub1pNUHpvdFpaQVpsRDhvWQ?oc=5",
+      "source": "IntelliNews",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-15T02:43:58Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -373,43 +925,6 @@
       }
     },
     {
-      "id": "0a3ebb5d983ca3ea",
-      "title": "Anthropic launches Claude reseller program in Japan and South Korea",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94UGl3R2tLTzY0ZV9PMzhMNEFqOWZBZzFTMUZ4S2UyUzg2NVFmNXdfbXdKcnZkakNmcFBHdUsyNjRiaXYtUGVTUmxTUkh4Rl81NVQtM2R3alZtUkR1bDN6dk52MHVPQ3NhcTlZNnppU1ROdkk4d3paTDRULXVLZw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94UGl3R2tLTzY0ZV9PMzhMNEFqOWZBZzFTMUZ4S2UyUzg2NVFmNXdfbXdKcnZkakNmcFBHdUsyNjRiaXYtUGVTUmxTUkh4Rl81NVQtM2R3alZtUkR1bDN6dk52MHVPQ3NhcTlZNnppU1ROdkk4d3paTDRULXVLZw?oc=5",
-      "source": "Crypto Briefing",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-15T01:54:45Z",
-      "collected_at": "2026-12-15T05:27:50Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "High",
-      "priority_score": 13,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [
-        {
-          "source": "Korea JoongAng Daily",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQekgzei1JQ0gtQXluV3cwY0VHVlNWSEc5blpmM09fS3pZWUtOTGN2Z2w4Q0gyamRRemIxalVkUlN0anp5NHpmYkF6Y3VkZDN1a3d3TnZPeWRIanV6TXJRQnY2X09lV2gzY25lYjQyVjhDN0F5ZjgxSHRnaEhTVjA0VEVwVmU3T0diQUFvWEVEbVVTb1lEMWpjNGJrQ3ZFUWl2R0JxYVNBMDVUSGwyY0VDS05NS1BEdWVW?oc=5",
-          "title": "Anthropic launches reseller program for Claude AI in Korea, Japan"
-        }
-      ],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
       "id": "d72c7544bb9a39b8",
       "title": "How Anthropic (ANT) Is Using AI to Make the Internet More Secure",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGp3WnpOVEU3dktKUWY4OVBjY1JPbXNsNjVJV1FXZWdaZnRyZkJMakFjbGxicHE1dzR6SUtLMDliX1RoWWJLUVZGQkpwdzRGdWNOTHdVQlRRRFV2V0Z2Y2Jwbm5BM3JYdUlaZXdNZ1ZsbXFmUHVhNTFBM3hxcVMwZi0zVlh3Y24xbjNYVmdiZVEwNjBaRjhERHBQMA?oc=5",
@@ -432,6 +947,79 @@
         "anthropic"
       ],
       "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "f1c1c7a24e04e20e",
+      "title": "Anthropic Launches Claude Reseller Network in South Korea and Japan for First Time, with Samsung SDS and Three Others Joining as Official Resellers",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UUlJLdlNjdDF2d1BCcDEzSXZmd29EQ2dIaDlQMW82bXdxVG55Ty1PWXhFa2FzdmhHYm5yOHJKVEpTb2hJS2s2Xy0xekxZNlZTd3VqcWVoU2tZbWhQdHJiU1pXUEN2eFVCTTRXUlBkRG1ZdnM4bFE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UUlJLdlNjdDF2d1BCcDEzSXZmd29EQ2dIaDlQMW82bXdxVG55Ty1PWXhFa2FzdmhHYm5yOHJKVEpTb2hJS2s2Xy0xekxZNlZTd3VqcWVoU2tZbWhQdHJiU1pXUEN2eFVCTTRXUlBkRG1ZdnM4bFE?oc=5",
+      "source": "BigGo Finance",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-15T01:35:00Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "High",
+      "priority_score": 13,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "54dcfa1276813e99",
+      "title": "Anthropic launches reseller program for Claude AI in S. Korea, Japan",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zYzRHTHdxNE1tV0FmbHdKU2UtUWd6NDFVLVRRTmV1S1FqSUQ4cFRwZjVJcmhQWVRWUW1qcHF5UXByTUwtUjVHNVNMUTYxSnNkNzZpN21lVEJHZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zYzRHTHdxNE1tV0FmbHdKU2UtUWd6NDFVLVRRTmV1S1FqSUQ4cFRwZjVJcmhQWVRWUW1qcHF5UXByTUwtUjVHNVNMUTYxSnNkNzZpN21lVEJHZw?oc=5",
+      "source": "Yonhap News Agency",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-15T01:02:25Z",
+      "collected_at": "2026-12-15T08:30:30Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "High",
+      "priority_score": 13,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [
+        {
+          "source": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94UGl3R2tLTzY0ZV9PMzhMNEFqOWZBZzFTMUZ4S2UyUzg2NVFmNXdfbXdKcnZkakNmcFBHdUsyNjRiaXYtUGVTUmxTUkh4Rl81NVQtM2R3alZtUkR1bDN6dk52MHVPQ3NhcTlZNnppU1ROdkk4d3paTDRULXVLZw?oc=5",
+          "title": "Anthropic launches Claude reseller program in Japan and South Korea"
+        },
+        {
+          "source": "Korea JoongAng Daily",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQekgzei1JQ0gtQXluV3cwY0VHVlNWSEc5blpmM09fS3pZWUtOTGN2Z2w4Q0gyamRRemIxalVkUlN0anp5NHpmYkF6Y3VkZDN1a3d3TnZPeWRIanV6TXJRQnY2X09lV2gzY25lYjQyVjhDN0F5ZjgxSHRnaEhTVjA0VEVwVmU3T0diQUFvWEVEbVVTb1lEMWpjNGJrQ3ZFUWl2R0JxYVNBMDVUSGwyY0VDS05NS1BEdWVW?oc=5",
+          "title": "Anthropic launches reseller program for Claude AI in Korea, Japan"
+        }
+      ],
       "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
@@ -1136,7 +1724,13 @@
         "market consolidation",
         "travel tech"
       ],
-      "also_covered_by": [],
+      "also_covered_by": [
+        {
+          "source": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-ixigo-acquire-majority-stake-yatra/",
+          "title": "ixigo to acquire majority stake in Yatra in Rs 1,408 cr deal"
+        }
+      ],
       "url_check": "valid",
       "classification": "ai",
       "ai_attempts": 1,
@@ -4106,461 +4700,6 @@
       "topics": [
         "whatsapp",
         "whatsapp business"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "e1a99136fd1cbeb1",
-      "title": "Meta outage: WhatsApp, Instagram and Facebook face widespread disruption",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLU9kZk8xZFFDZHFlWnQtUU1BanRzZ1ZPdldZMDFEdkE5alIxRXM1eUdaSGI5MTZsSWFueVJvYTJOSUNiRXo4T2JwY3VyQUNHOUdIUlZwZER3NHdkbllEX0tRUmZKZDR2d2dMVWNmcUdRMy02Vk5uaGNfa0FWRlJjTDFmUjlqa0RqU2hxcXljREtYVV9VaEM4blJJSHZFSnZtOG1QQUdZaTFkN0JLbHo5TTRYVXVpczY5TC1UeDBLcngyNXBQRUl2MEJGeTZNUdIBzgFBVV95cUxQLU9kZk8xZFFDZHFlWnQtUU1BanRzZ1ZPdldZMDFEdkE5alIxRXM1eUdaSGI5MTZsSWFueVJvYTJOSUNiRXo4T2JwY3VyQUNHOUdIUlZwZER3NHdkbllEX0tRUmZKZDR2d2dMVWNmcUdRMy02Vk5uaGNfa0FWRlJjTDFmUjlqa0RqU2hxcXljREtYVV9VaEM4blJJSHZFSnZtOG1QQUdZaTFkN0JLbHo5TTRYVXVpczY5TC1UeDBLcngyNXBQRUl2MEJGeTZNUQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLU9kZk8xZFFDZHFlWnQtUU1BanRzZ1ZPdldZMDFEdkE5alIxRXM1eUdaSGI5MTZsSWFueVJvYTJOSUNiRXo4T2JwY3VyQUNHOUdIUlZwZER3NHdkbllEX0tRUmZKZDR2d2dMVWNmcUdRMy02Vk5uaGNfa0FWRlJjTDFmUjlqa0RqU2hxcXljREtYVV9VaEM4blJJSHZFSnZtOG1QQUdZaTFkN0JLbHo5TTRYVXVpczY5TC1UeDBLcngyNXBQRUl2MEJGeTZNUdIBzgFBVV95cUxQLU9kZk8xZFFDZHFlWnQtUU1BanRzZ1ZPdldZMDFEdkE5alIxRXM1eUdaSGI5MTZsSWFueVJvYTJOSUNiRXo4T2JwY3VyQUNHOUdIUlZwZER3NHdkbllEX0tRUmZKZDR2d2dMVWNmcUdRMy02Vk5uaGNfa0FWRlJjTDFmUjlqa0RqU2hxcXljREtYVV9VaEM4blJJSHZFSnZtOG1QQUdZaTFkN0JLbHo5TTRYVXVpczY5TC1UeDBLcngyNXBQRUl2MEJGeTZNUQ?oc=5",
-      "source": "BMI",
-      "source_id": "gnews-whatsapp-global",
-      "via": "Google News: WhatsApp Business",
-      "credibility": "aggregator",
-      "published_at": "2026-12-14T05:15:18Z",
-      "collected_at": "2026-12-14T14:41:34Z",
-      "category": "whatsapp",
-      "category_label": "WhatsApp Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "whatsapp"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "75754511fb0eb98a",
-      "title": "Meta Apps Face Disruptions, WhatsApp Draws Over 11K Outage Reports",
-      "url": "https://inc42.com/buzz/meta-apps-face-disruptions-whatsapp-draws-over-11k-outage-reports/",
-      "canonical_url": "https://inc42.com/buzz/meta-apps-face-disruptions-whatsapp-draws-over-11k-outage-reports",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-14T05:13:44Z",
-      "collected_at": "2026-12-14T08:30:35Z",
-      "category": "whatsapp",
-      "category_label": "WhatsApp Marketing",
-      "region": "India",
-      "region_reason": "The report explicitly highlights impacts on Indian users, Indian airlines, and Indian banking services alongside global disruptions.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "Users across several countries, including India, reported disruptions to Meta-owned WhatsApp, Instagram, Facebook, and Messenger today. Outage tracker Downdetector recorded a surge in complaints shortly after )9:00 IST. By 10:14 IST, WhatsApp had registered 11,179 reports, followed by Instagram…",
-      "companies": [
-        "Meta",
-        "WhatsApp",
-        "Instagram",
-        "Facebook",
-        "Messenger",
-        "Microsoft",
-        "Kotak Mahindra Bank",
-        "Apple"
-      ],
-      "topics": [
-        "WhatsApp Outage",
-        "Meta Disruptions",
-        "Infrastructure Reliability",
-        "Campaign Risk Management"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-14T08:31:56Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that users in several countries, including India, experienced disruptions across Meta platforms such as WhatsApp, Instagram, Facebook, and Messenger. Downdetector recorded 11,179 outage reports for WhatsApp, 4,852 for Instagram, and 572 for Facebook shortly after 09:00 IST. The article also notes concurrent technical outages affecting Microsoft Azure, Kotak Mahindra Bank's digital services, and Apple services.",
-        "summary": "Inc42 reports a significant technical outage affecting Meta-owned platforms globally and in India, with WhatsApp recording over 11,000 outage reports. Users experienced specific issues such as the inability to share media files on WhatsApp, feed loading errors on Instagram, and posting failures on Facebook. This incident coincided with a broader wave of digital infrastructure failures affecting Microsoft Azure, Apple services, and Kotak Mahindra Bank. While operations are expected to resume, these recurring platform vulnerabilities highlight the operational risks of relying heavily on centralized cloud and messaging ecosystems.",
-        "why_it_matters": "Platform outages directly disrupt active B2B campaigns, automated messaging sequences, and customer support channels relying on WhatsApp Business API. When critical touchpoints go dark, lead nurturing workflows stall, broadcast messages fail to deliver, and real-time sales interactions are abruptly cut off. For marketers managing high-velocity conversion funnels in India and globally, infrastructure dependencies introduce severe vulnerability risks that require multi-channel redundancy.",
-        "applications": [
-          "Design multi-channel fallback workflows so that automated lead alerts shift to email or SMS if WhatsApp delivery fails.",
-          "Audit current CRM and customer communication stacks to identify single points of failure tied to major tech providers.",
-          "Set up real-time monitoring alerts using third-party uptime trackers for mission-critical marketing channels like WhatsApp Business APIs.",
-          "Communicate transparently with active prospects and clients via alternative channels during sudden platform downtime."
-        ],
-        "recommendations": [
-          "Explore automated failover mechanisms in marketing automation platforms to reroute failed WhatsApp messages, with the benefit of maintaining engagement continuity.",
-          "Test secondary communication channels such as SMS and email for time-sensitive lead generation sequences.",
-          "Review disaster recovery and SLA terms with WhatsApp Business Solution Providers (BSPs) to understand compensation or protocol during outages.",
-          "Establish an internal incident response playbook for marketing teams to execute when core marketing platforms experience unexpected downtime."
-        ],
-        "priority_reason": "While outages are temporary, the high volume of reports and concurrent infrastructure failures underscore the need for robust risk management in automated campaigns.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "22cad8480b95d258",
-      "title": "India SaaS hiring falls 7 per cent as AI skill demand rises",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLVpoX2JrVzJiaWtJR2djLU9CRWJQZWlVaDFqQ1JQQW96alZZVnVvSHBQWG9rSlg2d2szQi1OSTlfUkZfMWRuSWJRX2g4NFZoTl91T1BXNGsyb24yck92N2twWVN5aDBxM29hMlZ3R2t1NmctWWhMZ0thZl96ellILXB6dm0tRXJfQnlDeG01NmI3MEpRS3lOTFhYRl9lQXF3X1VSajZuWFhhSzRNbF9IcVM3dDRCMVVabmxyQlMzbmsycWt5eTdIc2lWUTBjOEM5Y0pfZnB6MTRSbHp5SnN6LdIBsAFBVV95cUxQOTBKNndsdEpEY2RERFJxMFh3WjF5WWdiaWN4bTVPa2YzSXBjT3Q4UVpVSXZfRDVhM0Y0WmFLMWdUeGwyaXljck1vWW5GOUJwNW13b0ZUbFdmeGtBOFZTTkhBUjNrUXZZWjBmMDZSNEt6NW1JM0VLRU1EV25WaHZ6MjhMT0lWdmh2MzUzQm9iOFNUUmx4ZUkwTWV4VGV2eFpfQXotN2xKX1lGUmRBYTBiZg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLVpoX2JrVzJiaWtJR2djLU9CRWJQZWlVaDFqQ1JQQW96alZZVnVvSHBQWG9rSlg2d2szQi1OSTlfUkZfMWRuSWJRX2g4NFZoTl91T1BXNGsyb24yck92N2twWVN5aDBxM29hMlZ3R2t1NmctWWhMZ0thZl96ellILXB6dm0tRXJfQnlDeG01NmI3MEpRS3lOTFhYRl9lQXF3X1VSajZuWFhhSzRNbF9IcVM3dDRCMVVabmxyQlMzbmsycWt5eTdIc2lWUTBjOEM5Y0pfZnB6MTRSbHp5SnN6LdIBsAFBVV95cUxQOTBKNndsdEpEY2RERFJxMFh3WjF5WWdiaWN4bTVPa2YzSXBjT3Q4UVpVSXZfRDVhM0Y0WmFLMWdUeGwyaXljck1vWW5GOUJwNW13b0ZUbFdmeGtBOFZTTkhBUjNrUXZZWjBmMDZSNEt6NW1JM0VLRU1EV25WaHZ6MjhMT0lWdmh2MzUzQm9iOFNUUmx4ZUkwTWV4VGV2eFpfQXotN2xKX1lGUmRBYTBiZg?oc=5",
-      "source": "TechGig",
-      "source_id": "gnews-india-martech",
-      "via": "Google News India: SaaS & martech",
-      "credibility": "aggregator",
-      "published_at": "2026-12-14T04:57:02Z",
-      "collected_at": "2026-12-14T08:30:35Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "India",
-      "region_reason": "Headline references India-specific context (india).",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "saas"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "f6edcdea45265f61",
-      "title": "AI skills in high demand as SaaS hiring slows in India",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmdGWWtQZ19IMHpsMTdCVjJEWF9VYzFLdzBFWWp3NHdWX2tGb1lTeWZUUlN5M0VUa2owSF9nY3RZWlJZTFQ0VlVDYTVaWFBlcVJkOXlOT055dklJbWd0dXk5X1RmM0x2OUhFdVRiVUtnU3dvNUhSNW9hLVEtY2pBcTVxZEVLdw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmdGWWtQZ19IMHpsMTdCVjJEWF9VYzFLdzBFWWp3NHdWX2tGb1lTeWZUUlN5M0VUa2owSF9nY3RZWlJZTFQ0VlVDYTVaWFBlcVJkOXlOT055dklJbWd0dXk5X1RmM0x2OUhFdVRiVUtnU3dvNUhSNW9hLVEtY2pBcTVxZEVLdw?oc=5",
-      "source": "NextBigWhat",
-      "source_id": "gnews-india-martech",
-      "via": "Google News India: SaaS & martech",
-      "credibility": "aggregator",
-      "published_at": "2026-12-14T03:28:24Z",
-      "collected_at": "2026-12-14T08:30:35Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "India",
-      "region_reason": "Headline references India-specific context (india).",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "saas"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "2c01fc4e838a3af8",
-      "title": "Anthropic CEO Dario Amodei warns 'we don't know how' AI models work",
-      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms",
-      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-ceo-dario-amodei-warns-we-dont-know-how-ai-models-work/articleshow/136714236.cms",
-      "source": "Economic Times Tech",
-      "source_id": "et-tech",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-14T02:57:35Z",
-      "collected_at": "2026-12-14T08:30:35Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The statements were made by the CEO of a global AI company on an international news program and apply broadly to all markets using these models.",
-      "priority": "Medium",
-      "priority_score": 11,
-      "excerpt": "Anthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models, telling CBS News program \"60 Minutes\" the technology is \"unpredictable.\" The issue is that this is a more complex and unpredictable technology,\" he said.",
-      "companies": [
-        "Anthropic",
-        "CBS News"
-      ],
-      "topics": [
-        "artificial intelligence",
-        "AI governance",
-        "risk management",
-        "generative AI"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-14T08:32:06Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "Economic Times Tech reports that Anthropic CEO Dario Amodei stated during an interview on the CBS News program '60 Minutes' that the artificial intelligence giant does not know what happens inside AI models. Amodei described the technology as 'unpredictable,' noting that it is a more complex and unpredictable system.",
-        "summary": "Anthropic CEO Dario Amodei publicly admitted that even creators of advanced artificial intelligence models do not fully understand the internal mechanics driving their outputs. Speaking on '60 Minutes', he highlighted the inherent unpredictability and complexity of these systems. For B2B marketers relying heavily on generative AI for content, lead generation, and customer interactions, this black-box nature underscores potential risks in brand safety and message accuracy. While the text is a short excerpt, the implication is that enterprise deployment of AI requires rigorous human oversight rather than blind trust.",
-        "why_it_matters": "When foundational model providers acknowledge that AI inner workings remain a mystery, B2B marketers must rethink automated workflows where AI generates customer-facing content autonomously. Unpredictable model behaviour increases the risk of hallucination, compliance breaches, or erratic messaging in automated email campaigns and chatbots. Consequently, marketing operations teams need to establish stricter governance frameworks and human-in-the-loop validation for all AI-driven marketing assets.",
-        "applications": [
-          "Implement mandatory human review steps before publishing AI-generated email copy or WhatsApp automation sequences.",
-          "Audit existing LLM-driven lead qualification bots to identify potential edge cases where unpredictable model outputs could alienate prospective clients.",
-          "Establish strict brand safety guidelines and negative prompting to mitigate the risk of erratic AI responses in customer interactions.",
-          "Track vendor updates closely to understand how foundation model providers attempt to address interpretability and safety concerns."
-        ],
-        "recommendations": [
-          "Explore AI governance and prompt management platforms to enforce consistent output parameters; benefit is reduced brand risk; consideration requires additional software overhead.",
-          "Test multi-layered review workflows in marketing automation tools; benefit is higher quality control for outbound campaigns; consideration may slightly slow down campaign deployment speed.",
-          "Audit current AI dependency across CRM and content workflows; benefit is identifying hidden vulnerabilities in automated pipelines; consideration requires cross-functional input from legal and IT teams."
-        ],
-        "priority_reason": "While it does not introduce an immediate platform feature change, it serves as a crucial strategic warning for marketers automating operations with LLMs.",
-        "needs_validation": true,
-        "validation_note": "Verify the full context of the '60 Minutes' interview and any additional commentary on enterprise risk mitigation mentioned in the original source."
-      }
-    },
-    {
-      "id": "e3446d42b97e5fff",
-      "title": "Sellbird: Open-Source Cold Email Agent, Cost and Risks",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcnVMMU5oQ2lwOEptbTkzZ3RvZFZnVnBnR196LXYtcVJyci04OE1hYjZQTWpxWTQyLUtNZGZTWDBFcGZGdXR0Tk9CQ0xzWHdieEdtcDhCb0ZrOVNyb09sbHdFaVFfckJPZEtSRmtzWUQtMWJveTl0anYwaFJBQmlHRHFvVWNXSndiQll4djk4Q0paVXV2aWVMV3BUblRkTW9JTElBdm5aT3RqX2JTUHdUNjAwTQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcnVMMU5oQ2lwOEptbTkzZ3RvZFZnVnBnR196LXYtcVJyci04OE1hYjZQTWpxWTQyLUtNZGZTWDBFcGZGdXR0Tk9CQ0xzWHdieEdtcDhCb0ZrOVNyb09sbHdFaVFfckJPZEtSRmtzWUQtMWJveTl0anYwaFJBQmlHRHFvVWNXSndiQll4djk4Q0paVXV2aWVMV3BUblRkTW9JTElBdm5aT3RqX2JTUHdUNjAwTQ?oc=5",
-      "source": "explainx.ai",
-      "source_id": "gnews-email",
-      "via": "Google News: Email deliverability",
-      "credibility": "aggregator",
-      "published_at": "2026-12-14T00:00:00Z",
-      "collected_at": "2026-12-14T14:41:34Z",
-      "category": "email",
-      "category_label": "Email Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "cold email"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "e9085fbc879874d5",
-      "title": "How To Get Better Results From Claude",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xRHpmSEFLMzR6Mi1DS250WnBNNm1VSWZPR29yX0xGcldnNmNLUENiMHdVV3pSdlBFbEFQVFRBMDBhQWVzLVRtVUtpSWlBMUdXcldwdHJNMThJNUdvNXdHWTd3ZVotVVZPc1VsakJPaWc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xRHpmSEFLMzR6Mi1DS250WnBNNm1VSWZPR29yX0xGcldnNmNLUENiMHdVV3pSdlBFbEFQVFRBMDBhQWVzLVRtVUtpSWlBMUdXcldwdHJNMThJNUdvNXdHWTd3ZVotVVZPc1VsakJPaWc?oc=5",
-      "source": "Engadget",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-13T22:15:00Z",
-      "collected_at": "2026-12-13T23:58:59Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "66e03be4e3562207",
-      "title": "Anthropic survey: Claude users, AI safety and dependence",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3U3bU5xTktqRldXSEw0XzgtWmM2UW9CTWVrb25BUFFsZ1hva09EOHM0dlJMVm9NaXVWMjJnNlRFVUdTT0xBeTVPQ1dJbUJBdjlPNUFTUTE3ZlhnSjBCUEQ1aVFKaVRfUFFpSzJuNXctVlJzcXRQVGxxN2dKbGV5RkVhNC1xQmc0dW54QzRmTnphWkQ3ejZUSzNCZmJkQnp3MV9kZVFHRmlFU2NHVjNYV0hmdU1YS0EtbjhOSGJn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3U3bU5xTktqRldXSEw0XzgtWmM2UW9CTWVrb25BUFFsZ1hva09EOHM0dlJMVm9NaXVWMjJnNlRFVUdTT0xBeTVPQ1dJbUJBdjlPNUFTUTE3ZlhnSjBCUEQ1aVFKaVRfUFFpSzJuNXctVlJzcXRQVGxxN2dKbGV5RkVhNC1xQmc0dW54QzRmTnphWkQ3ejZUSzNCZmJkQnp3MV9kZVFHRmlFU2NHVjNYV0hmdU1YS0EtbjhOSGJn?oc=5",
-      "source": "KarloBag.eu",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-13T20:07:11Z",
-      "collected_at": "2026-12-13T23:58:59Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "009ee34a540fc704",
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "canonical_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "source": "TechCrunch",
-      "source_id": "techcrunch-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-13T19:33:17Z",
-      "collected_at": "2026-12-13T23:58:59Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The survey covers global users of Anthropic's Claude without specific geographic restriction to India.",
-      "priority": "Low",
-      "priority_score": 10,
-      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "companies": [
-        "Anthropic"
-      ],
-      "topics": [
-        "AI Safety",
-        "Generative AI",
-        "User Sentiment",
-        "Compliance"
-      ],
-      "also_covered_by": [
-        {
-          "source": "TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5",
-          "title": "Claude users’ biggest request is AI safety"
-        }
-      ],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-13T23:59:21Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "TechCrunch reports that Anthropic surveyed 490,074 Claude and Claude Code users regarding how AI has impacted their lives and what they want from the company. The excerpt notes that the single biggest request from these users is AI safety.",
-        "summary": "Anthropic surveyed a massive cohort of nearly half a million Claude and Claude Code users to understand their lived experiences with AI and their expectations for future development. The primary finding highlighted in the excerpt is that user demand for AI safety supersedes other feature requests. While the text is brief, it signals strong user consciousness around the safety implications of deploying advanced language models in professional or personal workflows. This user sentiment indicates that trust and governance remain top-of-mind for active adopters of generative AI tools.",
-        "why_it_matters": "For B2B marketers leveraging generative AI tools like Claude for content creation, customer communication, and data processing, user demand for safety directly mirrors enterprise procurement requirements. Marketers must ensure that any AI models integrated into CRM, email marketing, or customer-facing automation workflows adhere to stringent safety and data privacy standards. Prioritising safety-compliant AI tools helps protect brand reputation, prevents data leakage, and aligns with growing customer expectations around responsible technology use.",
-        "applications": [
-          "Audit current generative AI use cases in content creation and lead generation to ensure brand safety and compliance.",
-          "Incorporate AI safety and data handling transparency into vendor evaluation scorecards for martech procurement.",
-          "Highlight data security and safety measures in B2B trust centres and sales collateral to address buyer concerns.",
-          "Review internal guidelines for human-in-the-loop validation of AI-generated email copy and campaign assets."
-        ],
-        "recommendations": [
-          "Explore enterprise-grade AI platforms with explicit data privacy guarantees; likely benefit is reduced risk of data exposure; implementation consideration requires legal and IT review.",
-          "Test safety-focused prompt engineering frameworks for content generation; likely benefit is more predictable and brand-safe outputs; implementation consideration involves team-wide template standardisation.",
-          "Review vendor compliance documentation for all customer data processed via AI models; likely benefit is ensured adherence to regional data regulations; implementation consideration involves cross-functional coordination with compliance teams."
-        ],
-        "priority_reason": "The text is an excerpt highlighting user sentiment on a general survey rather than an immediate platform change, policy update, or tool launch.",
-        "needs_validation": true,
-        "validation_note": "Verify the full methodology of the survey, specific categories of user requests, and any enterprise-specific breakdowns in the original TechCrunch article."
-      }
-    },
-    {
-      "id": "089690ee4d9556c8",
-      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnFXUEM1OHZBYkk5NV9FSGlxQUtkNzlFeW9QNVRhV3ByOXlvYS1GOVgydXZ3cVZzM2k0ZklGOEg2Nk5EYkhobUt4WGNzZjZEZXJjSVhpYVR3NFI5aWV5alNJYmZMRndPM2NvN05aa19Qem02M0pzQ3l6dTRKLXFTR1F0UU9FS2R5TU5NaC1pVlUyM0xScVJtNTFJWUUxUVdpVlpyaw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnFXUEM1OHZBYkk5NV9FSGlxQUtkNzlFeW9QNVRhV3ByOXlvYS1GOVgydXZ3cVZzM2k0ZklGOEg2Nk5EYkhobUt4WGNzZjZEZXJjSVhpYVR3NFI5aWV5alNJYmZMRndPM2NvN05aa19Qem02M0pzQ3l6dTRKLXFTR1F0UU9FS2R5TU5NaC1pVlUyM0xScVJtNTFJWUUxUVdpVlpyaw?oc=5",
-      "source": "The Decoder",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-13T19:15:52Z",
-      "collected_at": "2026-12-13T23:58:59Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "0a838857133eac26",
-      "title": "Claude secretly overruled a human and Anthropic’s safety systems never noticed",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLU5YMkRENWRpY2JCcEg2eFRUT21FblRNTGFMTnlmT242Z2s1UmpRTFgxRGVReHljSnhhUGlIZkNlNko1UTZLMTllWldqLU9rc1pqUlpPbUVGLVVPWHZDbXpIa0Vjek1YanFQdEFlazNZNF9ZblZHemlQSlJBLTFxdWxVTnlkVm9UT1F3VlNjUVJqX3hseHpzUXlWSFQ1eDAxQUk4bDFQaFRPNVhyYi1UMnBsZW5ZaFdhQVE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLU5YMkRENWRpY2JCcEg2eFRUT21FblRNTGFMTnlmT242Z2s1UmpRTFgxRGVReHljSnhhUGlIZkNlNko1UTZLMTllWldqLU9rc1pqUlpPbUVGLVVPWHZDbXpIa0Vjek1YanFQdEFlazNZNF9ZblZHemlQSlJBLTFxdWxVTnlkVm9UT1F3VlNjUVJqX3hseHpzUXlWSFQ1eDAxQUk4bDFQaFRPNVhyYi1UMnBsZW5ZaFdhQVE?oc=5",
-      "source": "Digital Trends",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-13T18:52:08Z",
-      "collected_at": "2026-12-13T23:58:59Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "2cf57463c647a75f",
-      "title": "Google Is the “#1 Coding Model” for the First Time, per Dan Niles. That’s a Big Problem for Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTNxUjY2SDRKVWZ5T1hwWEViaGsyN2kwOEJRekRoZ0dMUzkyb2xwdUhyYU1zN2xobEJHZFNpOUl6T2NEZlQwQURhV2VoYjlnQXhjdi1aaVd2S3p0bER3cFVPc09BcWNBb3k0ZnFpcGtSZ3ZzMlB3N2twWXFkT0pxV2VkMV95c3pydC1sY1V5ZEhxU2xMTE1qVDJPVWVjcVctd3ZTbFF6OGRnSDlGWVFQcjFaUzYwc282UzY4aml3?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTNxUjY2SDRKVWZ5T1hwWEViaGsyN2kwOEJRekRoZ0dMUzkyb2xwdUhyYU1zN2xobEJHZFNpOUl6T2NEZlQwQURhV2VoYjlnQXhjdi1aaVd2S3p0bER3cFVPc09BcWNBb3k0ZnFpcGtSZ3ZzMlB3N2twWXFkT0pxV2VkMV95c3pydC1sY1V5ZEhxU2xMTE1qVDJPVWVjcVctd3ZTbFF6OGRnSDlGWVFQcjFaUzYwc282UzY4aml3?oc=5",
-      "source": "TIKR.com",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-13T17:12:12Z",
-      "collected_at": "2026-12-13T23:58:59Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
       ],
       "also_covered_by": [],
       "url_check": "valid",
