@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-17T00:30:38Z",
+  "checked_at": "2026-12-17T06:21:09Z",
   "total": 32,
-  "ok": 31,
-  "failed": 1,
+  "ok": 30,
+  "failed": 2,
   "sources": [
     {
       "id": "openai-news",
@@ -198,11 +198,11 @@
       "id": "gnews-whatsapp-global",
       "name": "Google News: WhatsApp Business",
       "url": "https://news.google.com/rss/search?q=%22WhatsApp+Business%22+OR+%22WhatsApp+Business+Platform%22+OR+%22Click-to-WhatsApp%22&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "status_code": 200,
-      "entries": 100,
-      "usable_items": 100,
-      "error": null
+      "ok": false,
+      "status_code": 429,
+      "entries": 0,
+      "usable_items": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22WhatsApp+Business%22+OR+%22WhatsApp+Business+Platform%22+OR+%22Click-to-WhatsApp%22&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "id": "gnews-whatsapp-india",

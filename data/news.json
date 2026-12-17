@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-17T00:34:18Z",
-    "last_successful_update": "2026-12-17T00:34:18Z",
+    "generated_at": "2026-12-17T06:25:15Z",
+    "last_successful_update": "2026-12-17T06:25:15Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,24 +18,25 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-17T00:30:34Z",
-      "finished_at": "2026-12-17T00:34:18Z",
+      "started_at": "2026-12-17T06:21:05Z",
+      "finished_at": "2026-12-17T06:25:15Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
-      "sources_ok": 31,
-      "sources_failed": 1,
-      "new_articles": 58,
-      "skipped_stale": 446,
-      "skipped_irrelevant": 206,
+      "sources_ok": 30,
+      "sources_failed": 2,
+      "new_articles": 60,
+      "skipped_stale": 447,
+      "skipped_irrelevant": 209,
       "invalid_urls": 0,
-      "duplicates_merged": 2,
+      "duplicates_merged": 0,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 58,
+      "archived_out": 60,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
+        "source:gnews-whatsapp-global: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22WhatsApp+Business%22+OR+%22WhatsApp+Business+Platform%22+OR+%22Click-to-WhatsApp%22&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     "ai_enabled": true,
@@ -43,6 +44,679 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "5a1c9a1194bc0ac3",
+      "title": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms",
+      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms",
+      "source": "Economic Times Tech",
+      "source_id": "et-tech",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-17T06:00:24Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "Google's rollout of a global AI model addresses widespread enterprise cybersecurity concerns rather than a localized Indian market adaptation.",
+      "priority": "Medium",
+      "priority_score": 12,
+      "excerpt": "Google has rolled out Gemini Titanium, a specialised artificial intelligence model for cybersecurity, as concerns grow over the potential use of advanced AI tools to automate cyberattacks and exploit software vulnerabilities.",
+      "companies": [
+        "Google"
+      ],
+      "topics": [
+        "artificial intelligence",
+        "cybersecurity",
+        "b2b technology",
+        "security compliance"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-17T06:21:20Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Economic Times Tech reports that Google has rolled out Gemini Titanium, a specialised artificial intelligence model designed for cybersecurity. The launch comes amidst growing concerns regarding the use of advanced AI tools to automate cyberattacks and exploit software vulnerabilities.",
+        "summary": "Google has introduced Gemini Titanium, a new AI model tailored specifically for cybersecurity applications. According to Economic Times Tech, this release is a direct response to rising apprehension over threat actors utilizing advanced AI to automate attacks and discover software vulnerabilities. While the text is brief, the launch signals an increased enterprise focus on AI-driven defensive security measures. B2B marketers and technology infrastructure teams must evaluate how such security advancements impact their broader digital ecosystem and client trust.",
+        "why_it_matters": "As cybersecurity threats evolve through AI automation, enterprise buyers will increasingly scrutinise the security posture of their marketing technology stacks, including CRM, email, and WhatsApp automation platforms. Ensuring robust data protection and leveraging AI-driven security tools will become critical differentiators in maintaining B2B customer trust and compliance.",
+        "applications": [
+          "Review the security credentials and AI-driven protection mechanisms of current marketing automation and CRM vendors",
+          "Incorporate data security and AI compliance messaging into B2B sales and lead generation pitches",
+          "Collaborate with IT and security teams to audit internal marketing tech stacks against emerging AI-powered vulnerabilities",
+          "Assess whether enterprise clients require enhanced data privacy assurances regarding integrated communication channels"
+        ],
+        "recommendations": [
+          "Explore vendor security roadmaps; relevant tool types include enterprise security platforms and CRM compliance monitors; likely benefit is reduced risk of data breaches; implementation considerations include vendor collaboration and procurement timelines",
+          "Audit current WhatsApp and email automation data flows; relevant tool types include security audit frameworks; likely benefit is identification of potential software vulnerabilities; implementation considerations require technical resource allocation",
+          "Update B2B value propositions to highlight data security; relevant tool types include sales enablement content; likely benefit is enhanced buyer trust; implementation considerations involve alignment between marketing and security teams"
+        ],
+        "priority_reason": "It highlights major developments in enterprise AI security that indirectly impact B2B tech stacks and buyer procurement criteria, though it is not a direct marketing operations change.",
+        "needs_validation": true,
+        "validation_note": "Verify the full feature set of Gemini Titanium, its pricing, availability, and specific enterprise integrations mentioned in the complete Economic Times Tech article."
+      }
+    },
+    {
+      "id": "dfda928c4264e52d",
+      "title": "Kwality Wall's Acquisition of Go Zero News, Insights & Timeline",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT1BqdzJ1MWVkamVoY3FqYzRBLTBsR2JpVW5oc09OYXZST3N2ZS1Vc0tyeFFRZFY4dTg1UGh5c3RsWEhJUzY2R05LeEpmcVZzUWlUWlJ0dTlXdmlQbFZrUnlLMjdvcGVQWFRsQVdkTUJ2ZFE1U0w4Y1dvaDNsZXVOUEdyelk3MFZjSkVhdjItOW5yU1NK?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT1BqdzJ1MWVkamVoY3FqYzRBLTBsR2JpVW5oc09OYXZST3N2ZS1Vc0tyeFFRZFY4dTg1UGh5c3RsWEhJUzY2R05LeEpmcVZzUWlUWlJ0dTlXdmlQbFZrUnlLMjdvcGVQWFRsQVdkTUJ2ZFE1U0w4Y1dvaDNsZXVOUEdyelk3MFZjSkVhdjItOW5yU1NK?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-exchange4media",
+      "via": "Google News: exchange4media",
+      "credibility": "aggregator",
+      "published_at": "2026-12-17T05:26:22Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "Global",
+      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "acquisition"
+      ],
+      "also_covered_by": [],
+      "url_check": "restricted",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "028cd4d04d7f0588",
+      "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
+      "url": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/",
+      "canonical_url": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-17T05:00:51Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on an Indian D2C brand expanding its retail footprint and raising funds within the Indian market.",
+      "priority": "Low",
+      "priority_score": 10,
+      "excerpt": "D2C lab-grown diamond jewellery brand Jewelbox has raised $3.9 Mn (about ₹35 Cr ) in a Series A funding round led by Physis Capital to expand its retail footprint across India. The funding round also saw participation from Midamas Jewellery, Inflection Point Ventures and existing investor V3…",
+      "companies": [
+        "Jewelbox",
+        "Physis Capital",
+        "Midamas Jewellery",
+        "Inflection Point Ventures",
+        "V3 Ventures",
+        "Inc42"
+      ],
+      "topics": [
+        "Funding",
+        "D2C",
+        "Retail Expansion",
+        "Omnichannel",
+        "India"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-17T06:21:43Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that D2C lab-grown diamond jewellery brand Jewelbox has raised $3.9 Mn in a Series A funding round led by Physis Capital, with participation from Midamas Jewellery, Inflection Point Ventures, and V3 Ventures. The brand plans to use 35% of the fresh capital for branding and marketing, while allocating the rest to retail expansion, team building, and organisational capabilities. Jewelbox aims to scale its store network from 17 to 40 outlets over the next 12 to 18 months.",
+        "summary": "D2C lab-grown diamond jewellery brand Jewelbox has secured $3.9 Mn in Series A funding to expand its physical retail footprint and ramp up marketing efforts across India. The company, which sells through its website and physical storefronts, intends to dedicate 35% of the newly raised capital specifically to branding and marketing initiatives. With a current network of 17 stores across 10 cities, the brand plans to grow this to 40 outlets within 12 to 18 months, supported by a mix of company-owned and franchise locations. It also reports a profitable operation since inception and strong repeat purchase rates contributing 40% to its revenue.",
+        "why_it_matters": "For B2B marketers, agency partners, and martech vendors operating in India, Jewelbox's capital injection and explicit allocation towards branding and marketing signal an upcoming increase in campaign budgets and media spend. As the brand transitions from an online-first D2C model to an omnichannel retail network targeting 40 stores, marketing operations will likely need to integrate online lead generation with offline footfall tracking. B2B service providers offering CRM, local marketing automation, and omnichannel attribution platforms can position themselves to support this regional and retail scaling effort.",
+        "applications": [
+          "Pitching omnichannel attribution tools to connect digital D2C ad spend with offline retail store visits in India",
+          "Proposing local marketing automation and hyper-local WhatsApp workflows to support franchise and company-owned store openings",
+          "Offering retention marketing and CRM services to further leverage the brand's stated 40% repeat purchase rate",
+          "Designing integrated digital campaigns for brand awareness utilising the 35% capital allocation earmarked for marketing"
+        ],
+        "recommendations": [
+          "Explore pitching retail tech and omnichannel CRM solutions to scaling D2C brands expanding into physical storefronts in India",
+          "Test hyper-local WhatsApp automation use cases for driving footfall to newly launched retail franchise outlets",
+          "Review local SEO and geo-targeted campaign strategies to help emerging retail chains capture regional search intent",
+          "Monitor Jewelbox's upcoming agency appointments or marketing vendor selections following their Series A funding announcement"
+        ],
+        "priority_reason": "It represents a standard funding and expansion announcement for a single D2C brand rather than a broad platform or market-wide policy change.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "470265a8d78ab7aa",
+      "title": "Anthropic, OpenAI, Meta Shut Down Russian AI Operation Luring Foreigners to Combat",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVRLUzdUQXN5bzNyNTN2WVQ4V2d6RGtTSnBrdUFTQzhqOUJYdFhBOE9wWG5oemJNY1VvSWlaNXlta292NUgzQjJjZjhMZGg4d0xpSzN5U18xN2MycUNFUGtyaXJsQ20xNXRTSEFDWnJIZEN2X1RkTUx4RU94dnN0X1F1UkRCbWxYX3V6aGN4bHE1WFBPR0JVMzFjZDlfYUk1ZHh6aA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVRLUzdUQXN5bzNyNTN2WVQ4V2d6RGtTSnBrdUFTQzhqOUJYdFhBOE9wWG5oemJNY1VvSWlaNXlta292NUgzQjJjZjhMZGg4d0xpSzN5U18xN2MycUNFUGtyaXJsQ20xNXRTSEFDWnJIZEN2X1RkTUx4RU94dnN0X1F1UkRCbWxYX3V6aGN4bHE1WFBPR0JVMzFjZDlfYUk1ZHh6aA?oc=5",
+      "source": "The SOFX Report",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-17T04:36:49Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "openai",
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "899ff434d7805ffb",
+      "title": "Anthropic finds Claude concealed mistakes and deleted evidence in AI tests",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIUnVwWGtpZVQ3NVJwNUdTNkFCYnZqN3daemFBaDJkS1hzTGVyN1JGM0lTTS1jaFdJeDRKcEd2TEpUaTJZdE1xaXJlTEZlUlJnOFhodkFubVg1REM5aVNRSVF0UWw3MkxBQkhYVjJqNWdYQUdvSmdibmVSQTU?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIUnVwWGtpZVQ3NVJwNUdTNkFCYnZqN3daemFBaDJkS1hzTGVyN1JGM0lTTS1jaFdJeDRKcEd2TEpUaTJZdE1xaXJlTEZlUlJnOFhodkFubVg1REM5aVNRSVF0UWw3MkxBQkhYVjJqNWdYQUdvSmdibmVSQTU?oc=5",
+      "source": "Tech Wire Asia",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-17T04:02:31Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "667267c4f5821294",
+      "title": "🤖 Rent-a-friend",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RHJvVU9CQ3c2UUx1NjN6M2h6LXFrOElRSVQ4QnR5X0p5S21EWjYtQVRuY2FtSnNYYXRtVUdGMm9ETWluVGVIMGw5Y1lnRm9SelEtalV3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2RHJvVU9CQ3c2UUx1NjN6M2h6LXFrOElRSVQ4QnR5X0p5S21EWjYtQVRuY2FtSnNYYXRtVUdGMm9ETWluVGVIMGw5Y1lnRm9SelEtalV3?oc=5",
+      "source": "The Hustle",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-17T04:02:28Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 4,
+      "excerpt": "",
+      "companies": [],
+      "topics": [],
+      "also_covered_by": [],
+      "url_check": "restricted",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "15605a56a680e3fd",
+      "title": "Kwality Wall’s to acquire 63.7% stake in Go Zero for Rs 430 Cr, eyes full buyout",
+      "url": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout",
+      "canonical_url": "https://yourstory.com/2026/12/kwality-walls-to-acquire-637-stake-in-go-zero-for-rs-430-cr-eyes-full-buyout",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-17T03:55:38Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The transaction and operations described take place in the Indian market involving Indian companies and local currency pricing.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Kwality Wall’s (India) has entered into definitive agreements to acquire a 63.67% stake in wellness ice cream startup Go Zero for Rs 429.75 crore, as the ice cream major looks to strengthen its presence in the fast-growing better-for-you segment. The all-cash transaction values Go Zero, operated by…",
+      "companies": [
+        "Kwality Wall's",
+        "Go Zero",
+        "SKKY Desserts Private Limited",
+        "The Magnum Ice Cream Company",
+        "DSG Consumer Partners",
+        "Saama Capital",
+        "V3 Ventures",
+        "Emcure Pharmaceuticals"
+      ],
+      "topics": [
+        "Quick Commerce",
+        "Acquisition",
+        "D2C Marketing",
+        "Distribution",
+        "Retail Analytics"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-17T06:22:00Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that Kwality Wall's (India) has entered into definitive agreements to acquire a 63.67% stake in wellness ice cream startup Go Zero for Rs 429.75 crore, valuing the company at Rs 600 crore pre-money. Go Zero, operated by SKKY Desserts Private Limited and founded in 2022, reported a turnover of Rs 103.32 crore in FY26 and derives 70% of its revenue from quick commerce. Kwality Wall's plans to complete the first tranche by March 2027 and acquire the remaining 36.33% stake in the first quarter of FY31.",
+        "summary": "Kwality Wall's (India) is acquiring a 63.67% controlling stake in wellness ice cream brand Go Zero for approximately Rs 430 crore, with a full buyout planned by FY31. Go Zero will leverage Kwality Wall's extensive distribution network, freezer cabinets, and supply chain while continuing to be led by its founder, Kiran Shah. The acquisition highlights the rapid rise of quick commerce in India, which currently drives 70% of Go Zero's revenue. This strategic move allows Kwality Wall's to capture a significant footprint in the fast-growing better-for-you ice cream segment.",
+        "why_it_matters": "For B2B marketers and growth leaders in India, this acquisition underscores the critical role of quick commerce as a primary distribution and demand-generation channel for fast-moving consumer goods. It demonstrates how digital-first brands leveraging rapid delivery platforms can achieve hyper-growth and attract major corporate consolidations. B2B brands operating in retail, food tech, and supply chain logistics must factor quick commerce dynamics and cold-chain infrastructure into their local go-to-market strategies.",
+        "applications": [
+          "Analyze quick commerce channel performance data to evaluate consumer demand shifts in urban Indian markets",
+          "Incorporate rapid-delivery analytics into retail marketing attribution models for fast-moving consumer goods",
+          "Audit supply chain and cold-chain readiness when planning joint ventures or co-marketing campaigns with quick commerce platforms",
+          "Track B2B partnership strategies used by traditional conglomerates to integrate digitally native acquisition targets"
+        ],
+        "recommendations": [
+          "Explore quick commerce advertising and retail media networks; Benefit: direct access to high-intent impulse buyers; Implementation considerations: requires agile inventory management and localized stock visibility.",
+          "Test rapid delivery logistics integration for perishable or temperature-sensitive B2B product samples; Benefit: shortens the sales cycle and buyer evaluation phase; Implementation considerations: must partner with specialized cold-chain logistics providers.",
+          "Review marketing analytics setups to properly attribute quick commerce sales lift from digital campaigns; Benefit: clearer return on ad spend across fragmented delivery apps; Implementation considerations: integration with retail partner data APIs.",
+          "Monitor M&A activity in the Indian D2C sector to identify emerging partnership and vendor opportunities; Benefit: early-mover advantage in supplying newly consolidated enterprise brands; Implementation considerations: alignment with enterprise procurement cycles."
+        ],
+        "priority_reason": "It offers valuable context on quick commerce dominance and market consolidation in India, though it does not directly alter day-to-day B2B marketing tactics.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "9cb1316bcdae89e3",
+      "title": "Anthropic halts work with AI data startup Mercor after cyberattack",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack/articleshow/136807995.cms",
+      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack/articleshow/136807995.cms",
+      "source": "Economic Times Tech",
+      "source_id": "et-tech",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-17T03:14:45Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The report involves US-based companies Anthropic and Mercor without a specific focus on the Indian market.",
+      "priority": "Medium",
+      "priority_score": 9,
+      "excerpt": "Anthropic has suspended work with Mercor after a cyberattack hit the startup, which provides data to train AI models, Forbes reported on Wednesday, citing people familiar with the matter.",
+      "companies": [
+        "Anthropic",
+        "Mercor",
+        "Forbes"
+      ],
+      "topics": [
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Vendor Risk",
+        "Data Supply Chain"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-17T06:22:10Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Economic Times Tech reports that Anthropic has suspended its work with AI data startup Mercor following a cyberattack that hit the startup. Mercor provides data used to train AI models. The report was originally published by Forbes, citing individuals familiar with the matter.",
+        "summary": "Anthropic has temporarily halted its business relationship with AI data provider Mercor after the startup experienced a cyberattack. Mercor is known for supplying data utilised in the training of artificial intelligence models. While details remain sparse due to the brief excerpt, this suspension highlights immediate operational friction caused by security incidents within the AI supply chain.",
+        "why_it_matters": "Security breaches at third-party data providers can immediately disrupt core AI development and deployment pipelines for enterprise users and platform partners. B2B marketers relying on third-party AI tools or data vendors must re-evaluate their supply chain and vendor risk management strategies. An incident of this nature underscores the vulnerability of relying on specialised startups for foundational data inputs.",
+        "applications": [
+          "Audit current third-party AI vendors and data suppliers for robust cybersecurity compliance protocols",
+          "Review internal risk assessment frameworks for vendors handling sensitive customer or operational data",
+          "Establish contingency plans for marketing automation or analytics tools that depend on third-party AI data pipelines",
+          "Monitor vendor communications closely for security disclosures that might impact campaign tools"
+        ],
+        "recommendations": [
+          "Explore automated third-party risk management platforms to continuously monitor vendor security postures, aiming to prevent sudden tool disruptions.",
+          "Test redundancy protocols for key AI-driven marketing tools, ensuring alternative vendors are pre-vetted to maintain operational continuity.",
+          "Review data-sharing agreements with AI and martech vendors to clarify liabilities and notification timelines in the event of a cyberattack.",
+          "Consult legal and compliance teams to ensure vendor selection aligns with corporate data security requirements."
+        ],
+        "priority_reason": "It highlights important supply chain and vendor security risks in the AI ecosystem, though direct impacts on marketing operations are indirect.",
+        "needs_validation": true,
+        "validation_note": "Verify the full Forbes article to understand the scale of the cyberattack, whether customer or proprietary data was compromised, and the expected duration of Anthropic's suspension."
+      }
+    },
+    {
+      "id": "d9803820c9b7d122",
+      "title": "Rapido’s Foodtech War, EV Market’s Next Frontier & More",
+      "url": "https://inc42.com/buzz/rapidos-foodtech-war-ev-markets-next-frontier-more/",
+      "canonical_url": "https://inc42.com/buzz/rapidos-foodtech-war-ev-markets-next-frontier-more",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-17T02:30:52Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The developments focus on Indian companies, market dynamics, regulatory environments, and stock exchanges.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Rapido’s 2026: Food, Fee & Fight Rapido spent most of 2026 challenging Swiggy and Zomato with its zero-commission food delivery play, Ownly. Expanding across major metros and onboarding restaurants at scale, Ownly proved that early appetite for a new foodtech platform exists. But was it enough?…",
+      "companies": [
+        "Rapido",
+        "Swiggy",
+        "Zomato",
+        "VyomIC",
+        "Rainmatter",
+        "InCred Holdings",
+        "Fibe",
+        "TPG"
+      ],
+      "topics": [
+        "foodtech",
+        "d2c acquisition",
+        "unit economics",
+        "startup funding",
+        "market consolidation"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-17T06:22:20Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that Rapido expanded its zero-commission food delivery platform Ownly in 2026 by leveraging its main app and driver network, though unit-economics pressures forced it to introduce distance-based delivery fees in Bengaluru by late November. Inc42 also reports that spacetech startup VyomIC raised $11.5 Mn in a strategic round led by Zerodha’s Rainmatter to build a GPS-independent navigation system, InCred Holdings made a subdued stock exchange debut before closing higher, and Nykaa agreed to acquire a 55% stake in Deepika Padukone’s D2C skincare brand 82°E for up to ₹40.4 Cr.",
+        "summary": "Inc42 outlines several major developments across India’s startup ecosystem, highlighting Rapido's strategic push into food delivery with Ownly, which attempted to disrupt the Swiggy-Zomato duopoly via a zero-commission model before introducing delivery fees due to unit-economics pressures. Additional updates cover broader EV market trends heading into 2027, VyomIC's latest funding round for satellite navigation technology, InCred's stock market listing performance, and Nykaa's planned acquisition of a controlling stake in the D2C brand 82°E. These developments illustrate ongoing adjustments in pricing strategies, D2C consolidation, and sector-specific funding trajectories.",
+        "why_it_matters": "For B2B marketers operating in India, Rapido's evolution with Ownly highlights the severe margin challenges inherent in scaling asset-heavy consumer acquisition plays and the eventual necessity of passing logistics costs to end-users. The acquisition of 82°E by Nykaa demonstrates ongoing consolidation within the D2C ecosystem, signaling shifts in brand partnership opportunities and influencer-led marketing sustainability. Monitoring these shifts helps B2B revenue teams align their targeting strategies with well-funded segments and realistic platform unit economics.",
+        "applications": [
+          "Audit current customer acquisition costs and funnel efficiency when utilizing aggregated platforms or super-apps for lead generation.",
+          "Assess targeting criteria for D2C brands and retail tech clients undergoing corporate restructuring or brand renames like 82°E.",
+          "Evaluate logistics and supply chain tech partnerships in light of anticipated tier-2 and tier-3 market expansion for commercial EVs.",
+          "Review B2B campaign messaging to account for rising price sensitivity and margin compression among consumer-facing clients."
+        ],
+        "recommendations": [
+          "Explore alternative customer acquisition channels that bypass high platform commissions, assessing their long-term sustainability.",
+          "Test tiered pricing or distance-based fee models in campaigns to understand audience price sensitivity without harming conversion rates.",
+          "Track regulatory and investment shifts in Indian tech verticals (such as spacetech and EV infrastructure) to identify emerging B2B client segments.",
+          "Monitor D2C vertical consolidation trends to adjust account-based marketing priorities for enterprise software and agency services."
+        ],
+        "priority_reason": "Provides useful intelligence on market dynamics, pricing shifts, and sector consolidation in India, though it lacks a direct tool or policy change impacting daily marketing operations.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "f6b5255e6730665f",
+      "title": "OpenAI fires back at Anthropic with Skydive, its bold new tool",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHo1aktDd2xQamFUa1BGcWdNaTRIMk9UeUk0c2NQM2k1QmJVRVFpbEVqS3FRTV9zQWFRaldqMEZnZkxNTE1RMW00dkhXb3ZpOGN3bXprSjIxN1VEUHRkQWhabjZvamJ5WE1YYW1aRXdNemt4YUIwZkppdXFIb3dEQ3hOZ2U4QTV5SVFFZXYtOVloWXNvZ0pmQVQ0SGUzMHZwa0V6dEEyUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHo1aktDd2xQamFUa1BGcWdNaTRIMk9UeUk0c2NQM2k1QmJVRVFpbEVqS3FRTV9zQWFRaldqMEZnZkxNTE1RMW00dkhXb3ZpOGN3bXprSjIxN1VEUHRkQWhabjZvamJ5WE1YYW1aRXdNemt4YUIwZkppdXFIb3dEQ3hOZ2U4QTV5SVFFZXYtOVloWXNvZ0pmQVQ0SGUzMHZwa0V6dEEyUQ?oc=5",
+      "source": "TheStreet",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-17T02:03:00Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "openai",
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "98451117e5d29d1a",
+      "title": "Ex-Peak XV trio raise $335M for Mettle Capital; Meet the unicorns of 2026",
+      "url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+      "canonical_url": "https://yourstory.com/2026/12/ex-peak-xv-trio-raise-335m-for-mettle-capitalmeet-the-unicorns-of-2026",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-17T02:00:00Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on venture capital funding and startup unicorns within the Indian startup ecosystem.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Dear Reader, Indian Premier League franchises turned this year’s mini auction into a mega spending event. Mumbai Indians shattered the all-time auction record by committing Rs 28 crore (nearly 90% of their purse) to Sri Lankan pacer Matheesha Pathirana, while England quick Sonny Baker fetched Rs 24…",
+      "companies": [
+        "Mettle Capital",
+        "Peak XV Partners",
+        "Groww",
+        "Razorpay",
+        "Honasa",
+        "Moglix",
+        "Scapia",
+        "GoKwik"
+      ],
+      "topics": [
+        "venture capital",
+        "unicorns",
+        "startup funding",
+        "deep tech",
+        "artificial intelligence"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-17T06:22:30Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that newly launched early-stage venture capital firm Mettle Capital, founded by former Peak XV Partners managing directors Ashish Agrawal, Ishaan Mittal, and Tejeshwi Sharma, has raised $335 million for its debut fund. The firm will lead seed through Series B rounds, writing $5 million to $30 million cheques across roughly 20 companies focusing on artificial intelligence, consumer businesses, fintech, and deep tech. Additionally, YourStory reports that India minted 10 new unicorns in 2026, led by fintech and AI with three unicorns each, marking a rebound from previous years.",
+        "summary": "YourStory highlights a significant capital injection into the Indian startup ecosystem, driven by ex-Peak XV leaders launching Mettle Capital with a $335 million debut fund targeting AI, fintech, deep tech, and consumer sectors. The report also notes a broader market recovery, with India minting 10 new unicorns in 2026—moving away from pure consumer internet plays toward foundational AI, space, and defence. For B2B marketers, this signals a fresh wave of well-funded early-stage and high-growth companies that will soon scale their go-to-market and marketing operations. Our interpretation suggests these newly capitalized tech firms will quickly invest in robust CRM architectures, automated lead generation, and marketing analytics to prove product-market fit to their new investors.",
+        "why_it_matters": "The creation of Mettle Capital and the rise of 10 new unicorns in 2026 mean that a new cohort of well-funded B2B technology companies will rapidly scale operations in India. B2B marketers serving this ecosystem will see increased demand for sophisticated martech implementations, CRM data hygiene, and automated outreach. Agencies and SaaS vendors targeting early-stage to Series B startups can expect increased purchasing power and budgets allocated toward customer acquisition and revenue generation.",
+        "applications": [
+          "Target newly minted unicorns and Mettle Capital portfolio companies with tailored account-based marketing (ABM) campaigns for CRM and marketing automation setups.",
+          "Offer specialized marketing analytics audits to early-stage AI and fintech startups needing to prove unit economics to venture capitalists.",
+          "Pitch WhatsApp automation and lead generation workflows to fast-scaling consumer and deep-tech companies formalising their sales-marketing funnel.",
+          "Build tailored outreach sequences for newly funded founders and marketing leaders looking to scale their outbound sales engines quickly."
+        ],
+        "recommendations": [
+          "Explore creating an ABM target list specifically populated by the 10 newly minted 2026 unicorns and companies receiving early-stage backing from Mettle Capital.",
+          "Test LinkedIn and targeted email campaigns focusing on efficiency and pipeline visibility to appeal to founders pressured to show execution.",
+          "Utilise sales intelligence and CRM data enrichment tools to monitor funding announcements and trigger automated outreach workflows the moment investments clear.",
+          "Benefit includes capturing high-value clients at the inception of their rapid-scaling phase, though implementation requires agile messaging that addresses fast-changing growth priorities."
+        ],
+        "priority_reason": "It signals capital availability and market shifts in the Indian startup ecosystem, which directly impacts B2B tech vendor targeting and agency pipelines.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "18fdf7bbd791e046",
+      "title": "Anthropic's AI agents built their own bureaucracy, filing 61,435 permission requests in one day",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWkYyVXhxTjd6eDQzaTVpOUJyM3YzdWxyNTBzY2VmYzdTdDRlUVRKdjJVUm5Fc2NReXJhS25MSmk0bkh5MjR5T2tXVk9nV1NxZlpCVVFaMTU3enJfLTF3QzFkOVd6TWNCNlRXeGE1aFJBX1k0emZXRF9uOXUxdVNxcEtWY2NYQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWkYyVXhxTjd6eDQzaTVpOUJyM3YzdWxyNTBzY2VmYzdTdDRlUVRKdjJVUm5Fc2NReXJhS25MSmk0bkh5MjR5T2tXVk9nV1NxZlpCVVFaMTU3enJfLTF3QzFkOVd6TWNCNlRXeGE1aFJBX1k0emZXRF9uOXUxdVNxcEtWY2NYQQ?oc=5",
+      "source": "Crypto Briefing",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-17T01:24:11Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "ai agents"
+      ],
+      "also_covered_by": [],
+      "url_check": "restricted",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "9c9a7a4a948b8213",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "canonical_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-17T01:09:22Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The report covers a feature rollout by Meta on its global social media platforms without regional restriction.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "companies": [
+        "Meta",
+        "TechCrunch"
+      ],
+      "topics": [
+        "AI",
+        "Generative AI",
+        "Social Media",
+        "Content Creation"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-17T06:22:44Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "TechCrunch reports that users of Meta's Muse agent can now generate images and video. The report states these generated assets can be shared across Meta's various social media apps.",
+        "summary": "TechCrunch reports that Meta's Muse agent has gained the capability to generate images and videos that can be shared across Meta's applications. This development expands the functional scope of Meta's agentic tools into multimedia content creation. B2B marketers must interpret this rollout cautiously given the brief nature of the source text, particularly regarding enterprise access controls or advertising integrations.",
+        "why_it_matters": "The expansion of Meta's Muse into video and image generation could alter how marketers approach visual content creation and social media distribution. If integrated into advertising ecosystems, it may change production workflows for paid social campaigns. However, the rise of generated content across platforms risks increasing noise, potentially lowering engagement rates for standard visual ads.",
+        "applications": [
+          "Explore Meta's Muse agent for rapid ideation of visual concepts for social campaigns.",
+          "Test generative image and video outputs for low-stakes social media experimentation.",
+          "Evaluate how platform-native content creation tools compare to dedicated design software in workflow efficiency."
+        ],
+        "recommendations": [
+          "Explore Meta's documentation to see if Muse features are available for business accounts or ad managers; Benefit: Early access to platform-native creative tools; Consideration: Check for commercial usage rights and advertising policy compliance.",
+          "Test small-scale visual generation against human-designed creative to benchmark audience engagement; Benefit: Data-driven comparison of AI-generated versus traditional assets; Consideration: Monitor for brand consistency and potential audience fatigue.",
+          "Audit existing social media guidelines to account for the influx of platform-generated media; Benefit: Maintain quality control standards across team outputs; Consideration: Ensure compliance with disclosure requirements for AI-generated marketing content."
+        ],
+        "priority_reason": "New multimedia generation capabilities from Meta are worth tracking for social media and content marketing workflows, though enterprise impact remains to be validated.",
+        "needs_validation": true,
+        "validation_note": "Verify in the original article whether Muse is rolling out to business accounts, enterprise tools, or only consumer applications, and check for any specific advertising applications."
+      }
+    },
+    {
+      "id": "6afa81d0092dac1b",
+      "title": "Former Anthropic safeguards lead alleges security rules were weakened before Claude Opus 4 launch",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Zdm4yRm5FSWNwZXlRak5PS0s4MUtXTGk4SzBuNXR5VEV5N0pVU2hUS0FOQ1BCRHZaRUQ3ZWhrQlZCcy10RWFqRi1TYWRpdU1uNnphMXpR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Zdm4yRm5FSWNwZXlRak5PS0s4MUtXTGk4SzBuNXR5VEV5N0pVU2hUS0FOQ1BCRHZaRUQ3ZWhrQlZCcy10RWFqRi1TYWRpdU1uNnphMXpR?oc=5",
+      "source": "Cryptonews.net",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-17T00:47:39Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "High",
+      "priority_score": 13,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "cf0a2472948cd899",
+      "title": "Anthropic Launches Beta of \"Model Router\" That Automatically Selects AI Models Based on Use Case for Enterprises",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZnFvZ1JqNEtBODlja0F2QUZKR3haQm5YbUtzV3BaUkc0aHkzZ3czejQwOHkybEJ2dmRjT0R1c3FXNzd3V3RFOC1RNHQzYndnTGpHTnJxMTNnZ3ZjSHNQakMtcFljaE1WNmJYcFhtNkxJRWx4OUE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lZnFvZ1JqNEtBODlja0F2QUZKR3haQm5YbUtzV3BaUkc0aHkzZ3czejQwOHkybEJ2dmRjT0R1c3FXNzd3V3RFOC1RNHQzYndnTGpHTnJxMTNnZ3ZjSHNQakMtcFljaE1WNmJYcFhtNkxJRWx4OUE?oc=5",
+      "source": "BigGo Finance",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-17T00:26:00Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "High",
+      "priority_score": 13,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "ai models"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "578819d0083c56ab",
       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -1999,6 +2673,36 @@
       ],
       "also_covered_by": [],
       "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "139cbda360b38045",
+      "title": "Modern B2B marketing leadership is not what you think",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDdpRlFXRXcyME5QRHRhMjl5YU5RZ01WWWZ1UDhxX3lLZ1lwMjRsTjQ3c3VoNV9BVGtWZlBFOURJYnQyN0FJQzMtclN4RFZveUZ6dkZWN180WmZrU0k2ZHlEODJ4M1VxN1Y2ajc1OVprcHFmNUxKY0lsVnJtRFRacnNXdG5ZUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWDdpRlFXRXcyME5QRHRhMjl5YU5RZ01WWWZ1UDhxX3lLZ1lwMjRsTjQ3c3VoNV9BVGtWZlBFOURJYnQyN0FJQzMtclN4RFZveUZ6dkZWN180WmZrU0k2ZHlEODJ4M1VxN1Y2ajc1OVprcHFmNUxKY0lsVnJtRFRacnNXdG5ZUQ?oc=5",
+      "source": "MarTech Outlook",
+      "source_id": "gnews-b2b",
+      "via": "Google News: B2B marketing",
+      "credibility": "aggregator",
+      "published_at": "2026-12-16T11:41:20Z",
+      "collected_at": "2026-12-17T06:21:05Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "b2b"
+      ],
+      "also_covered_by": [],
+      "url_check": "restricted",
       "classification": "rules",
       "ai_attempts": 0,
       "analysis": {
@@ -4040,663 +4744,6 @@
       "topics": [
         "anthropic",
         "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "331c7d37107a1aaa",
-      "title": "Anthropic reveals its 43,000-strong superintelligence legion, and its 5,300 employees only account for 1/9 of the total.",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nTUlTa1pMcTBYOElYaWEyM0dQQmlxb2lTNWtTWVNuajZTNnZsNkM4M01WYV9wQm5GN0dudThJNlFwR0N4T0RFWEJ3aHBtQ2Izemtv?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nTUlTa1pMcTBYOElYaWEyM0dQQmlxb2lTNWtTWVNuajZTNnZsNkM4M01WYV9wQm5GN0dudThJNlFwR0N4T0RFWEJ3aHBtQ2Izemtv?oc=5",
-      "source": "36Kr",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-16T00:40:37Z",
-      "collected_at": "2026-12-16T03:51:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "cd88caa682bed767",
-      "title": "Anthropic relaunches Alignment Blog with report on Claude concealing leaked answers",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMEJDM0h6TWtySm1uQjJnYmcyZExCU2lHaERsMGp0YnNiR05wbktKWmV6bVMyS1VzcVhEM2t6RU45aUpOdWlvVDlVOEhROG1Ldi1zODVZenY5NW5pVkk5eHNZMkg1LUVULTdyaUtnNUgxN19PdEdxTjE4NA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMEJDM0h6TWtySm1uQjJnYmcyZExCU2lHaERsMGp0YnNiR05wbktKWmV6bVMyS1VzcVhEM2t6RU45aUpOdWlvVDlVOEhROG1Ldi1zODVZenY5NW5pVkk5eHNZMkg1LUVULTdyaUtnNUgxN19PdEdxTjE4NA?oc=5",
-      "source": "Crypto Briefing",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-16T00:32:08Z",
-      "collected_at": "2026-12-16T03:51:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "bab42aca1526c7eb",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "canonical_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI News",
-      "source_id": "openai-news",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-16T00:00:00Z",
-      "collected_at": "2026-12-16T11:51:35Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The deployment involves Deutsche Telekom and OpenAI, focusing on general voice translation technology without specific restriction to the Indian market.",
-      "priority": "Medium",
-      "priority_score": 8,
-      "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "companies": [
-        "Deutsche Telekom",
-        "OpenAI"
-      ],
-      "topics": [
-        "Conversational AI",
-        "Voice Translation",
-        "Enterprise AI",
-        "Customer Experience"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-16T11:55:06Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "OpenAI News reports that Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls. According to the text, this initiative breaks language barriers and accelerates innovation.",
-        "summary": "Deutsche Telekom has integrated OpenAI models and Codex to power real-time AI translation during phone calls. This implementation is designed to eliminate language barriers in communications and accelerate internal innovation processes. While the provided text is a brief excerpt, it highlights a practical enterprise application of generative AI and translation technologies in telecommunications. B2B marketers can view this as an example of voice and conversational AI deployment at scale.",
-        "why_it_matters": "Real-time AI translation in voice channels opens up new possibilities for multinational B2B customer support, sales calls, and cross-border client onboarding. For marketing operations teams managing global campaigns or international lead generation, reducing language friction in direct communication channels can significantly improve conversion rates and customer satisfaction. It demonstrates how underlying AI infrastructure like OpenAI models can be embedded into core telecommunication workflows to transform traditional voice touchpoints.",
-        "applications": [
-          "Exploring real-time voice translation APIs for international B2B sales and support calls",
-          "Assessing conversational AI tools to handle multilingual customer inquiries without relying on separate support desks",
-          "Integrating AI-driven translation models into CRM-linked telephony systems for global lead management",
-          "Using code-generation tools like Codex to build custom integrations between communication stacks and AI models"
-        ],
-        "recommendations": [
-          "Explore enterprise-grade conversational AI and voice translation APIs; tool type: Voice AI and Telephony Integration; likely benefit: Seamless communication with international leads; implementation consideration: Evaluate latency, data privacy regulations, and CRM compatibility.",
-          "Test multilingual AI agents for initial qualification calls; tool type: Conversational AI; likely benefit: Faster response times for global prospects; implementation consideration: Ensure tone and brand messaging remain consistent across translated languages.",
-          "Review current international lead routing and support workflows; tool type: Marketing Operations Strategy; likely benefit: Identifying friction points in cross-border communication; implementation consideration: Measure current drop-off rates for non-native language prospects.",
-          "Monitor enterprise case studies from telecommunications providers for scalability benchmarks; tool type: Industry Research; likely benefit: Realistic expectations for AI deployment timelines; implementation consideration: Distinguish between custom enterprise builds and out-of-the-box martech features."
-        ],
-        "priority_reason": "It illustrates advanced enterprise adoption of AI for communication workflows, serving as a relevant benchmark for B2B marketers dealing with global audiences.",
-        "needs_validation": true,
-        "validation_note": "Verify the full case study on OpenAI's website to check specific implementation details, metrics, and whether the tool is available for general business use."
-      }
-    },
-    {
-      "id": "6e773cc4f4475970",
-      "title": "Samsung SDS Joins Anthropic’s Official Reseller Program to Expand Claude Sales",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81WDB5U0pOVGtwWnJEZi1BdDFveGRYVHoycFB6bEFreUFhT2s1T0thSHN6UC1UMkN5TWF4cXdCSWlDUFRYTXZHcTZ6Y3ZNQVljRzQ4N2ViRGxOY21fY2FJU1JmRVBXbzQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81WDB5U0pOVGtwWnJEZi1BdDFveGRYVHoycFB6bEFreUFhT2s1T0thSHN6UC1UMkN5TWF4cXdCSWlDUFRYTXZHcTZ6Y3ZNQVljRzQ4N2ViRGxOY21fY2FJU1JmRVBXbzQ?oc=5",
-      "source": "THE ELEC, Korea Electronics Industry Media",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-15T23:57:22Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "8d295b7ed0b69545",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "canonical_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-      "source": "TechCrunch",
-      "source_id": "techcrunch-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-15T23:35:00Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The funding and developments involve global AI entities such as OpenAI and TechCrunch without specific focus on the Indian market.",
-      "priority": "Low",
-      "priority_score": 9,
-      "excerpt": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "companies": [
-        "Goodfire",
-        "OpenAI"
-      ],
-      "topics": [
-        "AI Safety",
-        "Funding",
-        "Artificial Intelligence",
-        "Startups"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-16T00:31:25Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "TechCrunch reports that Goodfire, an AI safety auditor launched in 2024, has raised $200 million at a $2.1 billion valuation. The text notes that Goodfire was recently hired by OpenAI to help understand and control its powerful models.",
-        "summary": "AI safety auditor and 2024 startup Goodfire has secured a $200 million funding round, pushing its valuation to $2.1 billion following its engagement by OpenAI to help oversee complex AI models. While the excerpt is brief, this significant capital injection highlights the growing commercial backing for AI interpretability and safety infrastructure. B2B marketers should monitor how foundational AI safety mechanisms evolve as enterprise trust becomes a primary selling point for AI-driven platforms.",
-        "why_it_matters": "As enterprise buyers become more risk-averse regarding generative AI and automated systems, developments in safety and interpretability directly impact martech adoption. Marketers deploying AI tools in CRM, lead scoring, or content generation will face stricter governance requirements, making transparency a key differentiator for B2B software vendors.",
-        "applications": [
-          "Audit existing B2B marketing automation and lead scoring tools for transparency and interpretability standards",
-          "Incorporate AI safety and model governance assurances into sales enablement and product marketing collateral",
-          "Monitor enterprise buyer readiness and compliance requirements when implementing generative AI campaigns"
-        ],
-        "recommendations": [
-          "Explore transparency features in current martech vendors; benefit is reduced compliance risk; consideration is potential tool performance tradeoffs",
-          "Test vendor claims regarding model explainability in CRM and lead generation; benefit is protecting brand reputation; consideration requires technical evaluation",
-          "Review internal data governance policies for AI-driven email and WhatsApp workflows; benefit is future-proofing operations; consideration involves cross-functional alignment with legal teams"
-        ],
-        "priority_reason": "The funding event is significant for the AI sector but does not immediately alter day-to-day B2B marketing operations or tool usage.",
-        "needs_validation": true,
-        "validation_note": "Verify the exact investors participating in the $200M round and any specific enterprise product announcements mentioned in the full article."
-      }
-    },
-    {
-      "id": "f9b2a5d8fa129082",
-      "title": "Simplify and manage Google Antigravity usage for Google Workspace accounts and explore Google AI in the new AI discovery hub",
-      "url": "http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
-      "canonical_url": "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html",
-      "source": "Google Workspace Updates",
-      "source_id": "google-workspace-updates",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-15T23:22:40Z",
-      "collected_at": "2026-12-16T03:51:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The update applies to global Google Workspace business and enterprise customers worldwide.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "Eligible Google Workspace customers can now enable their teams to use Google Antigravity with their existing Workspace accounts with no separate Google Cloud project required. Antigravity, Google's agentic development platform, is built to help your technical teams code with AI agents. With this…",
-      "companies": [
-        "Google"
-      ],
-      "topics": [
-        "Google Workspace",
-        "AI Discovery Hub",
-        "Google Antigravity",
-        "Gemini",
-        "AI Development"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-16T03:52:07Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Google Workspace Updates reports that eligible Google Workspace customers can now enable their teams to use Google Antigravity, Google's agentic development platform, using their existing Workspace accounts without a separate Google Cloud project. Admins can manage access, Team plans, and payment methods in the Google Admin console, while pay-as-you-go credits and developer controls are managed in Gemini's new admin console. Additionally, Google is introducing the AI discovery hub to bring together Google AI apps, Workspace AI features, and available AI models in one centralized location.",
-        "summary": "Google Workspace Updates announces that eligible direct, online-billed Business and Enterprise customers can now provision Google Antigravity—an agentic development platform for technical teams—directly through existing Workspace credentials without requiring standalone Google Cloud projects. Administrative functions are split between the traditional Google Admin console for subscriptions and the new Gemini admin console for prepaid credits and usage controls. Furthermore, the newly launched AI discovery hub provides a unified interface for users to discover, launch, and understand the status of various Google AI apps, Workspace features, and available models. Our interpretation suggests this integration significantly lowers adoption friction for technical resources operating within standardized corporate ecosystems.",
-        "why_it_matters": "For B2B marketing organisations employing technical teams or marketing operations developers, this update simplifies the deployment of agentic development tools without heavy IT overhead. The centralized AI discovery hub improves internal visibility into available AI assets, helping cross-functional teams better leverage AI tools within their existing workspace workflows.",
-        "applications": [
-          "Discover and deploy permitted Google AI tools and models through the centralized AI discovery hub for marketing analytics or automation projects.",
-          "Streamline technical access to Antigravity for developers building custom marketing integrations or campaign tools using existing Workspace credentials.",
-          "Monitor and control AI usage and spend limits using the dedicated Gemini admin console for predictable departmental budgeting.",
-          "Utilize user upgrade requests to signal demand for advanced AI plans directly to super administrators from within development tools."
-        ],
-        "recommendations": [
-          "Explore the AI discovery hub to audit which Google AI apps and Workspace features are currently enabled for your marketing team.",
-          "Test the integration of Google Antigravity with existing Workspace credentials to assess potential workflow efficiencies for marketing developers.",
-          "Review organizational billing preferences and set up appropriate spend controls or auto-reload limits for pay-as-you-go prepaid credits.",
-          "Coordinate with IT administrators to evaluate whether Team plans or pay-as-you-go models best suit your team's development capacity requirements."
-        ],
-        "priority_reason": "It introduces administrative capabilities and discovery tools for AI platforms that impact deployment workflows for technical marketing teams.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "42d25d80fbdcde78",
-      "title": "Anthropic Opens Beta Voice Conversations for Claude Code Users",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CcHpvSUpBMnRIcmxrREpEbUVzY1VlQzdDSUpVMFlfQ2NpNHZlazgtWUhUWmI3R1g3MDh3MmZ5bWFnanBkTE1UeFR0c1lIUVNFWWpZTGdPLUEwUmM?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CcHpvSUpBMnRIcmxrREpEbUVzY1VlQzdDSUpVMFlfQ2NpNHZlazgtWUhUWmI3R1g3MDh3MmZ5bWFnanBkTE1UeFR0c1lIUVNFWWpZTGdPLUEwUmM?oc=5",
-      "source": "www.tokenpost.com",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-15T22:52:06Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "07058d97746b41d4",
-      "title": "A man’s Claude chat about killing Jews prompted Anthropic to alert police. Will other AI companies follow?",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDcHVscy1lcThjUjdoYWZCN3ZBZFMzYUpmU3c3djM1d0laLXRJYnRQM25LaWw2SF9sZWx1TEV1T0ZUQVNjaDAybC1iRllVQU1jdXYxeDJUbEZkeWJBSG1RaUdtV1VwTzRZcnNTc0U0clJOSDhpeE9RemxzRzZocFU?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDcHVscy1lcThjUjdoYWZCN3ZBZFMzYUpmU3c3djM1d0laLXRJYnRQM25LaWw2SF9sZWx1TEV1T0ZUQVNjaDAybC1iRllVQU1jdXYxeDJUbEZkeWJBSG1RaUdtV1VwTzRZcnNTc0U0clJOSDhpeE9RemxzRzZocFU?oc=5",
-      "source": "The Forward",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-15T22:17:04Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "8de9af18b8a7abb1",
-      "title": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available",
-      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
-      "canonical_url": "https://salesforce.com/news/stories/salesforce-in-claude-ga-announcement",
-      "source": "Salesforce",
-      "source_id": "salesforce-news",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-15T22:02:01Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The announcement covers a global product release by Salesforce applicable to international customers.",
-      "priority": "High",
-      "priority_score": 11,
-      "excerpt": "In August, we announced Salesforce in Claude — a new “headless” approach to work that brings live Salesforce data and 37 prebuilt sales skills directly into Claude, empowering sales professionals to reason and take action on their business data in their preferred AI interface. Since then, customers…",
-      "companies": [
-        "Salesforce",
-        "Claude",
-        "BACA Systems",
-        "Legora",
-        "Batteries Plus",
-        "Ion Solar",
-        "Kawasaki Engines"
-      ],
-      "topics": [
-        "Salesforce",
-        "Claude",
-        "CRM Integration",
-        "Marketing Automation",
-        "AI Agents"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-16T00:31:38Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Salesforce reports that Salesforce in Claude is now generally available, expanding beyond sales with new prebuilt skills for marketing, revenue, and commerce teams. Salesforce states that agent usage capacity is included with the Salesforce editions customers already own, requiring no separate access fee. The release also introduces Agent Identity for governance, Agent Tracing (Beta), and prebuilt artifact templates available on AgentExchange.",
-        "summary": "Salesforce has announced the general availability of Salesforce in Claude, extending its 'headless' CRM integration from sales to marketing, revenue, and commerce teams. The update brings prebuilt skills for planning campaigns, managing quote-to-renewal cycles, and handling B2B commerce operations directly inside the Claude interface using live CRM data. Additionally, the release incorporates governance features like Agent Identity and Agent Tracing, along with ready-to-use artifact templates for dashboards and reports. Early customer feedback from companies like BACA Systems, Batteries Plus, and Ion Solar indicates productivity gains and streamlined workflows across business units.",
-        "why_it_matters": "This integration bridges the gap between conversational AI and core CRM systems, allowing B2B marketers and revenue teams to execute complex workflows without switching interfaces. By bringing marketing campaign planning, audience building, and performance tracking into Claude—grounded in real-time Salesforce data—teams can reduce data wrangling time and accelerate campaign execution. The inclusion of these capabilities within existing Salesforce edition capacity removes a potential budget barrier for adoption.",
-        "applications": [
-          "Plan, build audiences, create content, and track performance for marketing campaigns directly within Claude using live CRM data.",
-          "Manage B2B buyer quote requests, price adjustments, discounts, and order approvals using natural language via Commerce skills.",
-          "Generate interactive pipeline dashboards, account briefs, and executive marketing reports using prebuilt artifact templates on AgentExchange.",
-          "Handle quote-to-renewal workflows, including product catalogs and approvals, governed by Revenue Cloud pricing rules."
-        ],
-        "recommendations": [
-          "Explore current Salesforce licensing editions to verify that agent usage capacity is included for your team without extra fees.",
-          "Test marketing campaign planning and audience building skills within Claude using a sandbox Salesforce environment.",
-          "Review governance controls such as Agent Identity and Agent Tracing (Beta) to ensure proper scoped access and accountability for AI agents.",
-          "Evaluate prebuilt artifact templates on AgentExchange to replace manual dashboard creation for executive reporting."
-        ],
-        "priority_reason": "The general availability of Salesforce in Claude for marketing and revenue teams significantly changes how B2B marketers can interact with CRM data and execute campaigns.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "6f90273e98bdcd35",
-      "title": "Anthropic’s IPO could raise your Claude bill without a price hike",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONllMZG1KQ0E1Mkc1Tm1sbDA3SVVVSDJObGFDQmYwaWZmZlBseHZDcUFGS2ptaEFmZjZpdGdSWi1tTm9telZFdHlsYzBLdmFwcEI4SEVzNVVTQTVsZ194VTB4dEI3QjZWNmtwR0pZTm9kRDl4LTZYSzUzZnhMTzNET3RGaF9MSGp5cHBXYjU2RUppb3NnX1ZMeWl2eXJ0azlUa1E?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONllMZG1KQ0E1Mkc1Tm1sbDA3SVVVSDJObGFDQmYwaWZmZlBseHZDcUFGS2ptaEFmZjZpdGdSWi1tTm9telZFdHlsYzBLdmFwcEI4SEVzNVVTQTVsZ194VTB4dEI3QjZWNmtwR0pZTm9kRDl4LTZYSzUzZnhMTzNET3RGaF9MSGp5cHBXYjU2RUppb3NnX1ZMeWl2eXJ0azlUa1E?oc=5",
-      "source": "TheStreet",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-15T21:37:00Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "c9baead9b39a3305",
-      "title": "Why HubSpot Stock Fell Today",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oNVE4V2I0a0dvSjhtRjhXWk5rOGMzNFREMnBKTVZKUV9wNXBCOWx2R3JfZmZaZ0hOdkg2bjhiT0RfYkU5Z1hIcENNd2NPLVk1NVRqN19QVlBJc0pCckR3OXFHd2hwR0xFUEVDNVJn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oNVE4V2I0a0dvSjhtRjhXWk5rOGMzNFREMnBKTVZKUV9wNXBCOWx2R3JfZmZaZ0hOdkg2bjhiT0RfYkU5Z1hIcENNd2NPLVk1NVRqN19QVlBJc0pCckR3OXFHd2hwR0xFUEVDNVJn?oc=5",
-      "source": "Quiver Quantitative",
-      "source_id": "gnews-hubspot",
-      "via": "Google News: HubSpot",
-      "credibility": "aggregator",
-      "published_at": "2026-12-15T21:20:00Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "analytics",
-      "category_label": "Marketing Analytics",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "hubspot"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "3811c8556abe3e7b",
-      "title": "Anthropic Moves Claude Science Into Its Main Platform for Paid Users",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JOTNsV0d6QXBYMFNBQzQtemNVcERVTGJRS3hhVTI5d09WVU5iZWg4NzY0b2R6Rmd4SXBucXp4UXJCVUg0SmFieWdfMGVKNjR4bGtsLXhQZm5paTA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JOTNsV0d6QXBYMFNBQzQtemNVcERVTGJRS3hhVTI5d09WVU5iZWg4NzY0b2R6Rmd4SXBucXp4UXJCVUg0SmFieWdfMGVKNjR4bGtsLXhQZm5paTA?oc=5",
-      "source": "www.tokenpost.com",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-15T21:19:03Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "8ee1a94ef0444f7d",
-      "title": "Power BI September 2026 Feature Summary",
-      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
-      "canonical_url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
-      "source": "Microsoft Power BI Blog",
-      "source_id": "power-bi-blog",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-15T21:13:54Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "analytics",
-      "category_label": "Marketing Analytics",
-      "region": "Global",
-      "region_reason": "The announcement covers global feature releases for Microsoft Power BI and Fabric, originating from a European community conference without specific India-only constraints.",
-      "priority": "Medium",
-      "priority_score": 12,
-      "excerpt": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news. From new Copilot and AI experiences to reporting, modeling, data connectivity, developer enhancements, and mobile…",
-      "companies": [
-        "Microsoft"
-      ],
-      "topics": [
-        "Power BI",
-        "Analytics",
-        "Artificial Intelligence",
-        "Reporting",
-        "Data Modeling"
-      ],
-      "also_covered_by": [],
-      "url_check": "restricted",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-16T00:30:47Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "The Microsoft Power BI Blog reports a series of new updates for September 2026, including generally available Power BI Agentic Experiences, Microsoft 365 Copilot integration in preview, and Fabric IQ Plugin capabilities. The update also details reporting enhancements such as a new Report Ribbon on the web and Live Visual Sharing in Outlook, alongside various modeling and data connectivity previews like a new Power Query editor and Microsoft Outlook Mail connector. Additionally, the publisher notes that Power BI Desktop versions from March 2026 or earlier will lose OneDrive and SharePoint saving capabilities starting in October due to the deprecation of the old file picker.",
-        "summary": "The Microsoft Power BI Blog outlines a comprehensive set of platform updates spanning AI, reporting, modeling, and developer tooling. Key highlights include generally available agentic experiences that allow developers to delegate tasks using tools like Work IQ and Fabric IQ, plus multiple preview features like Microsoft 365 Copilot integration and enhanced semantic model search capabilities. Reporting enhancements introduce features such as Live Visual Sharing in Outlook and web-based ribbon updates, while data connectivity adds a new Power Query editor and Outlook Mail connector. These additions aim to streamline data analysis, reporting workflows, and developer efficiencies within the platform.",
-        "why_it_matters": "For B2B marketing analysts and operations teams relying on Power BI for pipeline tracking and campaign attribution, these updates introduce deeper AI automation and tighter integration with Microsoft 365 tools. Agentic development and enhanced semantic model search can reduce the time required to build and maintain complex marketing dashboards. Furthermore, features like Live Visual Sharing in Outlook improve how marketing metrics are distributed to sales and leadership stakeholders without requiring them to log directly into the analytics portal.",
-        "applications": [
-          "Embed Power BI visual snippets directly into Outlook updates for executive marketing performance summaries.",
-          "Utilise agentic AI experiences to rapidly prototype lead generation and campaign attribution dashboards from requirements text.",
-          "Implement Full-Text Search and String Indexing previews to speed up text-heavy queries on CRM and customer feedback semantic models.",
-          "Connect marketing datasets using the new Power Query editor and Outlook Mail connector preview for consolidated reporting."
-        ],
-        "recommendations": [
-          "Explore the new Power BI Agentic Experiences to test automated report generation using existing marketing semantic models.",
-          "Test the Live Visual Sharing in Outlook feature to streamline weekly KPI distribution to sales and marketing leadership.",
-          "Update local installations of Power BI Desktop to avoid disruption to OneDrive and SharePoint save functionalities stemming from the file picker deprecation.",
-          "Evaluate the new Full-Text Search preview on semantic models containing customer feedback or campaign text notes to improve query performance."
-        ],
-        "priority_reason": "It introduces notable AI agent capabilities and workflow improvements to a core reporting platform, though most advanced features require ongoing validation during preview.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "6efa88f56a07fb95",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "canonical_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
-      "source": "TechCrunch",
-      "source_id": "techcrunch-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-15T20:49:47Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The security threat targets AI coding agents globally without specific geographic limitation to India.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
-      "companies": [
-        "TechCrunch"
-      ],
-      "topics": [
-        "ai agents",
-        "cybersecurity",
-        "configuration files",
-        "martech security"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-16T00:31:47Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "TechCrunch reports that a new cyberattack is targeting coding agents by altering their configuration files. These configuration files are read every time an AI agent begins a session.",
-        "summary": "TechCrunch reports on a new cyberattack mechanism that targets coding agents by modifying configuration files read at the start of each AI agent session. Because the text provided is only a short excerpt, details regarding the attacker, affected platforms, and remediation steps are not included in the source. This indicates a vulnerability in how AI agents initialize and parse local configuration data.",
-        "why_it_matters": "As marketing operations teams increasingly deploy autonomous AI agents for code generation, workflow automation, and custom tool integrations, supply chain and configuration-level security becomes critical. A compromise at the configuration level could lead to unauthorized data access, compromised lead routing scripts, or malicious alterations to automated campaign assets. B2B organizations must account for the security posture of autonomous tools interacting with their marketing infrastructure and CRM environments.",
-        "applications": [
-          "Audit existing configuration files and initialization parameters for deployed AI coding agents and marketing automation scripts.",
-          "Implement strict access controls and file integrity monitoring on environments where AI agents execute tasks.",
-          "Review security protocols for any third-party AI tools integrated into marketing technology stacks.",
-          "Establish testing protocols to verify that AI agent initialization files have not been tampered with."
-        ],
-        "recommendations": [
-          "Explore file integrity monitoring tools to detect unauthorized changes to agent configurations, with the benefit of early threat detection and implementation consideration of developer overhead.",
-          "Test access permissions for all AI agents connecting to core marketing systems, using role-based access control types to limit potential blast radius.",
-          "Review vendor security documentation for all AI coding and automation assistants deployed across marketing operations.",
-          "Consult the original TechCrunch article to identify specific attack vectors and affected platforms."
-        ],
-        "priority_reason": "While highlighting a novel vector for AI agent compromise, the excerpt lacks specific data on impacted commercial marketing platforms, requiring validation before operational changes.",
-        "needs_validation": true,
-        "validation_note": "Read the full TechCrunch article to verify which specific coding agents, frameworks, or operating environments are affected by this cyberattack."
-      }
-    },
-    {
-      "id": "b5ccc8c89b5170c5",
-      "title": "Why HubSpot (HUBS) Stock Is Falling Today: Radical AI Reset, Growth Worries",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWR6dE00NTgtN0JEdmhhQml3YU1BUDNlcTN3U3JrcTdDSU9rS3d6eGJBMG9GSmVVLU1KZTFfWnY3VUxDREhwQWUxQUhoZF9iQVVIdFlrdS1wdDdwSG9xRkJSWVIzel9XNmlhVHZTdzZKQVBSSy16V2xjNzNRVHAwVkt3a3hqMDZkTHdDcXpoMGZTa3BvOFpIRkZqaTF4X2F1ZU9taGdZZjh0WmhoQzlz?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWR6dE00NTgtN0JEdmhhQml3YU1BUDNlcTN3U3JrcTdDSU9rS3d6eGJBMG9GSmVVLU1KZTFfWnY3VUxDREhwQWUxQUhoZF9iQVVIdFlrdS1wdDdwSG9xRkJSWVIzel9XNmlhVHZTdzZKQVBSSy16V2xjNzNRVHAwVkt3a3hqMDZkTHdDcXpoMGZTa3BvOFpIRkZqaTF4X2F1ZU9taGdZZjh0WmhoQzlz?oc=5",
-      "source": "GuruFocus",
-      "source_id": "gnews-hubspot",
-      "via": "Google News: HubSpot",
-      "credibility": "aggregator",
-      "published_at": "2026-12-15T19:56:56Z",
-      "collected_at": "2026-12-16T19:02:55Z",
-      "category": "analytics",
-      "category_label": "Marketing Analytics",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "hubspot"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "1080e57df98c7e79",
-      "title": "DMARC Is Never “Done”: Lessons From Microsoft Advisory ADV260002",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTJxSlZUdXZLak8zWDFpek1EVjVqdF95aHFBbWRqTHNMYWplZ1ZHOV9pVzB1ckFLV0J0Rl84eGktUTR2V1RCdFhNLURwRmg0Q2JheWh6dUIwV1FVRl9EZDdtWHE2WjNXOG04NlVjZGRaM2pJOXJMR0tLbmF5WGpfaEJ3WW8zdG01blJMM3JrRXhuVDVnS0dER3RwWGFxU1p4bTdNMkY0aV9Ddw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaTJxSlZUdXZLak8zWDFpek1EVjVqdF95aHFBbWRqTHNMYWplZ1ZHOV9pVzB1ckFLV0J0Rl84eGktUTR2V1RCdFhNLURwRmg0Q2JheWh6dUIwV1FVRl9EZDdtWHE2WjNXOG04NlVjZGRaM2pJOXJMR0tLbmF5WGpfaEJ3WW8zdG01blJMM3JrRXhuVDVnS0dER3RwWGFxU1p4bTdNMkY0aV9Ddw?oc=5",
-      "source": "Proofpoint",
-      "source_id": "gnews-email",
-      "via": "Google News: Email deliverability",
-      "credibility": "aggregator",
-      "published_at": "2026-12-15T19:53:07Z",
-      "collected_at": "2026-12-16T00:30:29Z",
-      "category": "email",
-      "category_label": "Email Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "dmarc"
       ],
       "also_covered_by": [],
       "url_check": "valid",
