@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-20T08:34:09Z",
-    "last_successful_update": "2026-12-20T08:34:09Z",
+    "generated_at": "2026-12-20T14:46:37Z",
+    "last_successful_update": "2026-12-20T14:46:37Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,16 +18,16 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-20T08:30:50Z",
-      "finished_at": "2026-12-20T08:34:09Z",
+      "started_at": "2026-12-20T14:43:02Z",
+      "finished_at": "2026-12-20T14:46:37Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
       "new_articles": 60,
-      "skipped_stale": 418,
-      "skipped_irrelevant": 210,
+      "skipped_stale": 420,
+      "skipped_irrelevant": 207,
       "invalid_urls": 0,
       "duplicates_merged": 0,
       "ai_processed": 20,
@@ -43,6 +43,281 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "fb172d113fa7a532",
+      "title": "Anthropic Locks Down Claude As US AI Lead Over China Shrinks To 6-12 Months, Sparking A 'DeClaude' Backlash",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTY4bHp4dkp3QmtiZlJSaWZxN2xHVnNjc1pfS3NKczVmTm9OejhVWVlPaVVIal9yZHczQm9EVU95TW5XUkd2Rml5QThydXU1TU5sMVhRb3l4Um9CSWFNamE3cENuZzVJbk1DNkJBaF9HeFljbTB1cUxDUFJ5MmZBdHhoZEYxOWlSNXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTY4bHp4dkp3QmtiZlJSaWZxN2xHVnNjc1pfS3NKczVmTm9OejhVWVlPaVVIal9yZHczQm9EVU95TW5XUkd2Rml5QThydXU1TU5sMVhRb3l4Um9CSWFNamE3cENuZzVJbk1DNkJBaF9HeFljbTB1cUxDUFJ5MmZBdHhoZEYxOWlSNXc?oc=5",
+      "source": "International Business Times Australia",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-20T13:36:53Z",
+      "collected_at": "2026-12-20T14:43:02Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "6393c39d3fd1bbd9",
+      "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+      "canonical_url": "https://searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331",
+      "source": "Search Engine Journal",
+      "source_id": "search-engine-journal",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-20T13:04:43Z",
+      "collected_at": "2026-12-20T14:43:02Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The guidance from Google Cloud applies globally to web publishers and technical infrastructure without regional limitation.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots appeared first on Search Engine Journal .",
+      "companies": [
+        "Google",
+        "Google Cloud"
+      ],
+      "topics": [
+        "AI Crawlers",
+        "Markdown",
+        "llms.txt",
+        "Technical SEO"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-20T14:43:15Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Search Engine Journal reports that Google Cloud recommends websites publish Markdown pages and llms.txt files for AI crawlers. However, the publisher notes that Google Cloud stated there is currently no public evidence showing Markdown changes how frequently AI answers cite pages.",
+        "summary": "Google Cloud has issued guidance suggesting that websites adopt Markdown formats and llms.txt files to better accommodate AI bots and crawlers. While this points to an emerging technical standard for AI-readability, Google Cloud notes that it remains unproven whether this format directly improves citation rates in AI-generated answers. B2B marketers and technical SEOs must weigh the implementation effort against the lack of guaranteed visibility benefits at this stage.",
+        "why_it_matters": "As AI-driven search and answer engines increasingly mediate B2B buyer research, ensuring machine-readable site architecture is becoming critical for digital visibility. Adopting emerging standards like llms.txt and Markdown could eventually influence how enterprise knowledge bases and content hubs are crawled and synthesised by LLMs. However, the lack of proven citation impact means marketing operations teams should treat this as an experimental infrastructure update rather than an urgent ranking fix.",
+        "applications": [
+          "Audit current technical content delivery to assess feasibility of generating parallel Markdown outputs for key product and resource pages.",
+          "Draft and place an llms.txt file on the root domain to guide AI crawlers to essential corporate and product documentation.",
+          "Coordinate with web development teams to monitor emerging documentation standards for AI crawler optimisation.",
+          "Track referral traffic and attribution from AI answer engines to measure any correlation with machine-readable formats."
+        ],
+        "recommendations": [
+          "Explore creating a pilot directory using llms.txt to evaluate ease of implementation; relevant tool types include static site generators and CMS plugins, offering the benefit of structured machine readability with low development overhead, though teams must consider maintenance consistency.",
+          "Test publishing Markdown versions of high-value technical whitepapers or API documentation; relevant tool types include documentation platforms and CMS exporters, providing cleaner parsing for LLMs, though proper internal linking must be maintained.",
+          "Monitor official documentation updates from Google Cloud and other major search providers regarding preferred formats; relevant tool types include SEO auditing suites and web analytics, helping to assess citation trends over time.",
+          "Consult with web development resources to understand server-side requirements for serving alternative Markdown views without disrupting standard HTML delivery."
+        ],
+        "priority_reason": "It highlights an emerging technical recommendation for AI crawlers, but lacks proven ranking or citation impact.",
+        "needs_validation": true,
+        "validation_note": "Verify the full Google Cloud guidance document to check for specific formatting specifications for llms.txt and recommended Markdown structures."
+      }
+    },
+    {
+      "id": "d0fb2049e33cf222",
+      "title": "Want to Use AI to Build Better AI? Anthropic Clamps Down on LLM Research",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenlqQ09NS2p3Z29aU2I3WFFBMzRzNFgyRDR1cjA5T0xJYld4QzJwbGdNRXduZ1dfdDVvOHJWclZDaGc2Q211WHFmWnFZZDF0czdSWmlfR3U0aUxpbzRJZ01WVzNIVl9BSkZOX0FSUlJsUGc3cEc5d2NuYmZ3cVl6bDltaE9OR042UlZoM2dXVEk3R1BtT2FBVldINm9DbG8?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenlqQ09NS2p3Z29aU2I3WFFBMzRzNFgyRDR1cjA5T0xJYld4QzJwbGdNRXduZ1dfdDVvOHJWclZDaGc2Q211WHFmWnFZZDF0czdSWmlfR3U0aUxpbzRJZ01WVzNIVl9BSkZOX0FSUlJsUGc3cEc5d2NuYmZ3cVl6bDltaE9OR042UlZoM2dXVEk3R1BtT2FBVldINm9DbG8?oc=5",
+      "source": "PCMag",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-20T12:54:04Z",
+      "collected_at": "2026-12-20T14:43:02Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "llm"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "b6707117570dc522",
+      "title": "Nvidia CEO Jensen Huang is not on Anthropic side on 'Claude ban'; and gets support from Elon Musk, who sa",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNWWgtckgwaDh6VVNKQ1Z1UHlQaWVTaTU3VGo0T0ZCN1lkU09wMUNvUDdFZVRkTDQ2SldmVG5yc2M0Y2pWWDZxd2p3LUFha2RjS2xza21SRnBicEtjb1dYTmVyUTAyODNKYlZOWFVBRHU5TW9yV0Q1a1N0SlJfaVYxMzJZTHNqWVpuOUZ0N2NoZFpZMUs5M0U1a3QyRHd3QzE0bTVSUDZnTFVxYV9tYkVoamZTREdjX3NwUjBRWF9icWFrOUNhNWs4OURRbWhvWjdmdVBnTEZuaElMeUdPaERqM05KR2w1NkZSc2N4NUdmVkdDODA1R1c1TTFJTUE3ODFMMHZQLWdkU1dNM3hodUVtYXg2QjJQUWViYkJudlM2aXZXTjA5a0hjQnhvRjM4d9IBswJBVV95cUxOSjFKekk4ak9mYmhPM2JlSmliaHdKa25HU3JDaTFFZmZSMjNjTEVwZzM3cjgxUkItbGVWVXZST0dwRWpIS2JkaUxxWWRqR0FNc0hjSExOaW4wT3BvNlNOX3hTQjU0ZWJGdzZnMVdPTnBtQWlsYmludUdSdW4zc3dMaklyVmpDTktkZ09LeG1ZZmhyMEdsVW9sRlQzOTliMjVsRmNLLVdxQTBtNmYxRWJSX2lmaGc3MGliMDZxLWEyV3I4cGd2eXRsRGxLV1BDZW95d01iNUkydWtuSFlTejZpbUNGcmtvRnNvWDhGNDAtcUxMbjdzaE1NcDZIRW80QVVuY0R6akNuampZTDA5V1FDbW9JM3JWM0paeG93RGpjMkhXU05Ddk5HbW1TelMtNm1vb0NJ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNWWgtckgwaDh6VVNKQ1Z1UHlQaWVTaTU3VGo0T0ZCN1lkU09wMUNvUDdFZVRkTDQ2SldmVG5yc2M0Y2pWWDZxd2p3LUFha2RjS2xza21SRnBicEtjb1dYTmVyUTAyODNKYlZOWFVBRHU5TW9yV0Q1a1N0SlJfaVYxMzJZTHNqWVpuOUZ0N2NoZFpZMUs5M0U1a3QyRHd3QzE0bTVSUDZnTFVxYV9tYkVoamZTREdjX3NwUjBRWF9icWFrOUNhNWs4OURRbWhvWjdmdVBnTEZuaElMeUdPaERqM05KR2w1NkZSc2N4NUdmVkdDODA1R1c1TTFJTUE3ODFMMHZQLWdkU1dNM3hodUVtYXg2QjJQUWViYkJudlM2aXZXTjA5a0hjQnhvRjM4d9IBswJBVV95cUxOSjFKekk4ak9mYmhPM2JlSmliaHdKa25HU3JDaTFFZmZSMjNjTEVwZzM3cjgxUkItbGVWVXZST0dwRWpIS2JkaUxxWWRqR0FNc0hjSExOaW4wT3BvNlNOX3hTQjU0ZWJGdzZnMVdPTnBtQWlsYmludUdSdW4zc3dMaklyVmpDTktkZ09LeG1ZZmhyMEdsVW9sRlQzOTliMjVsRmNLLVdxQTBtNmYxRWJSX2lmaGc3MGliMDZxLWEyV3I4cGd2eXRsRGxLV1BDZW95d01iNUkydWtuSFlTejZpbUNGcmtvRnNvWDhGNDAtcUxMbjdzaE1NcDZIRW80QVVuY0R6akNuampZTDA5V1FDbW9JM3JWM0paeG93RGpjMkhXU05Ddk5HbW1TelMtNm1vb0NJ?oc=5",
+      "source": "The Times of India",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-20T11:33:00Z",
+      "collected_at": "2026-12-20T14:43:02Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "High",
+      "priority_score": 13,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "6661a72b17c520b0",
+      "title": "Anthropic Goes Multilingual: You Can Now Talk to Claude In Five Indian Languages, And Dictate In 10; Here's How",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQzNRX1JEZVhjdTdIZ2trYlFuTWFiX3p2eXNGT2k2d3NhM29XbzFmSS1DWUxWWFN6X1YyQmRXYkpDNUZsS0ludlpuNEI4aW44ZUNRUzBCRU5Mb245QlY1LVJ6QkFsU1hfYlZ2OEJwSjFiMXhfWHZwbUxUdk9odVRXSS1xYTMtM2gxTlJ1T0xmdUxIR3ZlRDhHbEdHbEtDaWpZN21ieVlMWUwzMDNWczUwZFFqUzNRaWtLRHYxR3llNU5jSmt5Mk84SkFqSDcySnFIc2xHcElCNUIyaElhbTZHMGxHWVk5R1EyLXc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQzNRX1JEZVhjdTdIZ2trYlFuTWFiX3p2eXNGT2k2d3NhM29XbzFmSS1DWUxWWFN6X1YyQmRXYkpDNUZsS0ludlpuNEI4aW44ZUNRUzBCRU5Mb245QlY1LVJ6QkFsU1hfYlZ2OEJwSjFiMXhfWHZwbUxUdk9odVRXSS1xYTMtM2gxTlJ1T0xmdUxIR3ZlRDhHbEdHbEtDaWpZN21ieVlMWUwzMDNWczUwZFFqUzNRaWtLRHYxR3llNU5jSmt5Mk84SkFqSDcySnFIc2xHcElCNUIyaElhbTZHMGxHWVk5R1EyLXc?oc=5",
+      "source": "NDTV Profit",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-20T11:26:09Z",
+      "collected_at": "2026-12-20T14:43:02Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "India",
+      "region_reason": "Headline references India-specific context (indian).",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "dc4d8b8b25249b8e",
+      "title": "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc29pZUlvc1hrWG05SzBValB6clJMcmZFY1lkX1pEcENaUVlyN3pyTjRqemg5emVxaUVEWGFuSnFNQ2JSd05rb1prTlA5bHVVMGZUbldiM19fSERxcGpvZGx3X09sUGxJMjBhRVRtN2NXQ0dXa2VMSklFZTJCaEpnSTdia2UtQ1Q3R3VsUlZkWWlDbEx1VU9LYUxIN0lDNlBwTWV3VDU4SjRZTnNtMjVR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc29pZUlvc1hrWG05SzBValB6clJMcmZFY1lkX1pEcENaUVlyN3pyTjRqemg5emVxaUVEWGFuSnFNQ2JSd05rb1prTlA5bHVVMGZUbldiM19fSERxcGpvZGx3X09sUGxJMjBhRVRtN2NXQ0dXa2VMSklFZTJCaEpnSTdia2UtQ1Q3R3VsUlZkWWlDbEx1VU9LYUxIN0lDNlBwTWV3VDU4SjRZTnNtMjVR?oc=5",
+      "source": "Gizmodo",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-20T10:00:48Z",
+      "collected_at": "2026-12-20T14:43:02Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "99397c9f36c5e6f8",
+      "title": "Lenskart, Zoho, OYO founders join India's National Startup Advisory Council",
+      "url": "https://yourstory.com/2026/12/national-startup-advisory-council-members-2026",
+      "canonical_url": "https://yourstory.com/2026/12/national-startup-advisory-council-members-2026",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-20T09:11:18Z",
+      "collected_at": "2026-12-20T14:43:02Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses entirely on India's National Startup Advisory Council and its domestic policy ecosystem.",
+      "priority": "Low",
+      "priority_score": 8,
+      "excerpt": "India's startup ecosystem is getting a new mix of voices at the policy table. From unicorn founders and venture capitalists to an astronaut and leading academics, the government has nominated a diverse group of industry figures to the National Startup Advisory Council (NSAC). In an office…",
+      "companies": [
+        "Lenskart",
+        "Zoho Corporation",
+        "OYO",
+        "Groww",
+        "Sarvam AI",
+        "Skyroot Aerospace",
+        "Zepto",
+        "Minimalist"
+      ],
+      "topics": [
+        "Startup Policy",
+        "Indian Tech Ecosystem",
+        "Government Advisory",
+        "B2B Market Dynamics"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-20T14:43:26Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that the Department for Promotion of Industry and Internal Trade (DPIIT) announced the nomination of non-official members to India's National Startup Advisory Council (NSAC) via an office memorandum dated 25 November 2026. The new council members include prominent figures such as Peyush Bansal of Lenskart, Ritesh Agarwal of OYO, Sridhar Vembu of Zoho, and Dr Vivek Raghavan of Sarvam AI, alongside various investors, academics, and industry leaders. According to the report, the council's mandate is to advise the government on building a strong startup ecosystem, nurturing innovation, and supporting sustainable economic growth, with the non-official members serving a two-year term.",
+        "summary": "The Indian government has refreshed the National Startup Advisory Council (NSAC) under the DPIIT by appointing a diverse group of non-official members for a two-year term. Leaders from major tech and business companies, including Zoho, Lenskart, and OYO, alongside prominent investors and academics, have been included to provide industry perspectives on policy. The council advises the government on fostering innovation, building startup infrastructure, and driving economic growth. For B2B marketers and tech providers, this council represents a key channel through which future regulatory and ecosystem-level policies for the Indian market may be influenced.",
+        "why_it_matters": "Changes in India's startup policy ecosystem directly influence procurement habits, compliance requirements, and digital infrastructure for B2B enterprises operating in the region. Since leaders from key enterprise software and tech ecosystems like Zoho and Sarvam AI are at the advisory table, upcoming policy recommendations may shape domestic technology adoption, data regulations, and AI deployment frameworks. B2B marketing operations targeting Indian tech companies and founders should monitor how these advisory discussions translate into digital economy regulations.",
+        "applications": [
+          "Aligning B2B go-to-market messaging with anticipated policy shifts in India's digital and tech sectors",
+          "Tracking policy announcements from NSAC members regarding AI, SaaS, and data compliance to update enterprise compliance strategies",
+          "Engaging with industry bodies represented on the council (such as FICCI, CII, and iSPIRT) for collaborative B2B marketing initiatives",
+          "Tailoring regional ABM campaigns toward the leadership priorities of scaling Indian startups"
+        ],
+        "recommendations": [
+          "Explore regulatory tracking feeds to monitor policy recommendations emerging from the NSAC over its two-year term, relevant tool types: regulatory intelligence platforms, likely benefit: early awareness of compliance and tech policy shifts, implementation considerations: assign an analyst to track DPIIT updates",
+          "Review current data privacy and AI governance compliance in customer data platforms, relevant tool types: CRM and data governance tools, likely benefit: risk mitigation ahead of policy developments, implementation considerations: audit data handling practices against emerging standards",
+          "Engage with industry associations mentioned in the council to understand upcoming B2B digital transformation trends, relevant tool types: industry networking and intelligence platforms, likely benefit: thought leadership alignment, implementation considerations: coordinate with regional partnership teams"
+        ],
+        "priority_reason": "While significant for national policy, the council appointments do not immediately change day-to-day B2B marketing operations or platform functionality.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
     {
       "id": "b319d636bd525fd1",
       "title": "Anthropic to restrict Claude from helping build more powerful AI models",
@@ -4068,308 +4343,6 @@
         "claude"
       ],
       "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "3aeade938fbaf241",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "canonical_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI News",
-      "source_id": "openai-news",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-18T08:00:00Z",
-      "collected_at": "2026-12-19T00:30:53Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The launch is announced by OpenAI for its global platform and API users without regional restrictions mentioned in the text.",
-      "priority": "High",
-      "priority_score": 13,
-      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "companies": [
-        "OpenAI"
-      ],
-      "topics": [
-        "AI",
-        "Video",
-        "APIs",
-        "Automation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-19T00:31:33Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "OpenAI News reports the introduction of GPT-Live-1.2, which brings full-duplex video to ChatGPT and the OpenAI API. According to the text, the model can see what users share while simultaneously listening and responding in real time.",
-        "summary": "OpenAI has launched GPT-Live-1.2, introducing full-duplex video capabilities to both ChatGPT and its developer API. This allows the model to process visual input in real time while engaging in simultaneous audio conversation. For B2B applications, this evolution suggests more sophisticated, multimodal interaction models that could transform automated interfaces and live demonstrations. However, as the source text is an excerpt, specific technical parameters, pricing, and availability details remain unconfirmed.",
-        "why_it_matters": "Real-time, full-duplex video processing opens up new possibilities for interactive B2B demonstrations, virtual sales assistants, and advanced customer support workflows. Instead of relying solely on text prompts or static image uploads, marketing and sales teams can explore live visual troubleshooting and dynamic product presentations. This could significantly shorten the sales cycle for complex technical products by offering instantaneous, visual-first query resolution.",
-        "applications": [
-          "Develop interactive virtual sales agents capable of analyzing physical product prototypes or architectural diagrams via live video during pitches.",
-          "Build advanced customer support bots that can visually diagnose hardware or software interface issues shared by clients in real time.",
-          "Create dynamic, multimodal lead qualification workflows on websites that guide prospects through physical setup or configuration steps visually.",
-          "Enhance internal training simulations for sales teams by incorporating real-time visual and auditory feedback."
-        ],
-        "recommendations": [
-          "Explore OpenAI API documentation for GPT-Live-1.2 to understand integration requirements, yielding improved prototype responsiveness for video-based campaigns.",
-          "Test proof-of-concept use cases for real-time video customer support to evaluate latency reduction and customer engagement benefits.",
-          "Review technical infrastructure readiness to ensure sufficient bandwidth for handling full-duplex video streams in customer-facing applications.",
-          "Assess data privacy and compliance policies when handling live video streams from prospects to maintain regulatory adherence."
-        ],
-        "priority_reason": "The release of full-duplex video capabilities in a major AI model and API changes the technical landscape for interactive customer engagement and automation.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article for API pricing, rate limits, latency specifications, and exact availability dates for GPT-Live-1.2."
-      }
-    },
-    {
-      "id": "d7e1ba763c15f50e",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "canonical_url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI News",
-      "source_id": "openai-news",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-18T08:00:00Z",
-      "collected_at": "2026-12-19T00:30:53Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The announcement is from OpenAI and applies globally to users of ChatGPT without geographic restriction.",
-      "priority": "Medium",
-      "priority_score": 12,
-      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "companies": [
-        "OpenAI"
-      ],
-      "topics": [
-        "ChatGPT",
-        "Artificial Intelligence",
-        "User Interface",
-        "MarTech"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-19T00:31:44Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "OpenAI News reports that OpenAI built Intelligent UI in ChatGPT using a new response format, a server-side compiler, a client runtime, and platform-native renderers. The publication provides an overview of the technical components used to create this user interface.",
-        "summary": "OpenAI News explains the architecture behind Intelligent UI in ChatGPT, detailing its reliance on a new response format, a server-side compiler, a client runtime, and platform-native renderers. Because the text is only a short excerpt, deeper details regarding how these UI components render specific content or data remain unstated. This development highlights a shift towards more dynamic, runtime-driven user interface generation within conversational platforms.",
-        "why_it_matters": "As conversational interfaces evolve to include richer, dynamic user interfaces, B2B marketers must consider how future chatbot interactions and AI-driven applications will present information to users. Understanding server-side compilation and platform-native rendering helps technical marketers anticipate how custom applications or lead-generation interfaces might be built or integrated within AI ecosystems.",
-        "applications": [
-          "Monitor the rollout of ChatGPT Intelligent UI capabilities to assess potential integration points for conversational lead-generation funnels",
-          "Evaluate how server-side compilation and platform-native renderers could influence future custom UI design for B2B client applications",
-          "Review technical documentation from OpenAI to understand how dynamic response formats impact structured data presentation in chat environments"
-        ],
-        "recommendations": [
-          "Explore OpenAI technical documentation on Intelligent UI components to understand response format specifications. Relevant tool types include developer APIs and UI frameworks. Likely benefit is better anticipation of interface capabilities. Implementation considerations require monitoring official release notes for developer access.",
-          "Test current ChatGPT capabilities for structuring complex data outputs to see how native rendering behaves today. Relevant tool types include prompt engineering and chat interfaces. Likely benefit is identifying current limitations before new UI features roll out. Implementation considerations involve tracking platform updates closely."
-        ],
-        "priority_reason": "It offers insight into a major platform UI upgrade, though the immediate operational impact on B2B campaigns requires further detail.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article to understand the technical architecture, specific use cases, and whether Intelligent UI is available to developers or end-users."
-      }
-    },
-    {
-      "id": "7b3bf7b082b096dc",
-      "title": "Anthropic launches Claude Conjectures and puts up to $100M behind testing them",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnlqUTNfb3NnY2pMTGFNSkhKdTd2NV8tLWJybUdZMlp1NnBuUWF2dFNuNDZHRGJuejgxdmZaMmdHcFVEVHc5T1Z3RC1icG45ZWRXa1AzejJWNFNEY2xpV0dkcDZqcmNLNUt1aGx6ZC1PTTBOaHdMRjJfb2FXOHcyUGpBbE9VOHgwNURPdnRKRnJTQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnlqUTNfb3NnY2pMTGFNSkhKdTd2NV8tLWJybUdZMlp1NnBuUWF2dFNuNDZHRGJuejgxdmZaMmdHcFVEVHc5T1Z3RC1icG45ZWRXa1AzejJWNFNEY2xpV0dkcDZqcmNLNUt1aGx6ZC1PTTBOaHdMRjJfb2FXOHcyUGpBbE9VOHgwNURPdnRKRnJTQQ?oc=5",
-      "source": "Pasquale Pillitteri",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-18T07:53:02Z",
-      "collected_at": "2026-12-18T08:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "High",
-      "priority_score": 13,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "e07a4a087887a8dd",
-      "title": "Claude Conjectures: $100m to test AI biology ideas",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFBtWDI4NnBpbWJoLW43QVFfUlF1eHAyR0lwVDRmWF9OWnN3elRjbDQ4M1I5RTBlbWctQksxVl93Z243dnQwU0Q2X29Sd2pLWmpSelNiZEo3QmRfVWY2eGVMV01EM05pcnJwclFyclhYaVVwSkw3M01MWTVlaktURWpnM3R4NkFNb0xsYmpOWm40Zw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFBtWDI4NnBpbWJoLW43QVFfUlF1eHAyR0lwVDRmWF9OWnN3elRjbDQ4M1I5RTBlbWctQksxVl93Z243dnQwU0Q2X29Sd2pLWmpSelNiZEo3QmRfVWY2eGVMV01EM05pcnJwclFyclhYaVVwSkw3M01MWTVlaktURWpnM3R4NkFNb0xsYmpOWm40Zw?oc=5",
-      "source": "Resultsense",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-18T07:51:35Z",
-      "collected_at": "2026-12-18T08:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "ea2aafea5a9de8f2",
-      "title": "Claude quick write dictates into any app: What Anthropic keeps",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPekNMM2NZeDFKZjJqeFpvNFB1UGVnTnY2U3psQlpfVkQtVHhmcldJUzRlZ0RrZS0yZXJjM0RDbUlvZVluRVNqSHdCWVE0VXljYnN2MEIwVnpHQ3pjUUdlWnlndWhjTE12OWRCRWxidEdEZWVSakVuMXpfd1ZGSFlHblhfampBYTZWcWJndUVVUGtGMXNsdUpMcVhjYVctMnRuOHlYWjNILWtKUQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPekNMM2NZeDFKZjJqeFpvNFB1UGVnTnY2U3psQlpfVkQtVHhmcldJUzRlZ0RrZS0yZXJjM0RDbUlvZVluRVNqSHdCWVE0VXljYnN2MEIwVnpHQ3pjUUdlWnlndWhjTE12OWRCRWxidEdEZWVSakVuMXpfd1ZGSFlHblhfampBYTZWcWJndUVVUGtGMXNsdUpMcVhjYVctMnRuOHlYWjNILWtKUQ?oc=5",
-      "source": "Notebookcheck",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-18T07:37:00Z",
-      "collected_at": "2026-12-18T08:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "494d570ef00a5c38",
-      "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
-      "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
-      "canonical_url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-18T07:28:32Z",
-      "collected_at": "2026-12-18T08:30:31Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "India",
-      "region_reason": "The funding and operations are focused on the Indian market, covering Indian pin codes and local consumption growth.",
-      "priority": "Medium",
-      "priority_score": 11,
-      "excerpt": "Supply chain startup Prozo has raised ₹330 Cr (about 36 Mn) in a Series C funding round led by global consumer-focused investment firm L Catterton, with participation from Oister Global. The investment will support the startup’s growth in warehousing, freight management, and order fulfilment…",
-      "companies": [
-        "Prozo",
-        "L Catterton",
-        "Oister Global",
-        "Sixth Sense Ventures",
-        "JAFCO Asia"
-      ],
-      "topics": [
-        "Supply Chain",
-        "Funding",
-        "Omnichannel",
-        "Logistics",
-        "MarTech"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-18T08:31:11Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that supply chain startup Prozo has raised ₹330 Cr in a Series C funding round led by L Catterton, with participation from Oister Global. The company operates over 70 fulfilment centres in India and provides a technology platform for brands to manage inventory and orders across omnichannel sales. Previous investors include Sixth Sense Ventures and JAFCO Asia.",
-        "summary": "Supply chain and fulfilment startup Prozo secured ₹330 Cr in a Series C round led by L Catterton, alongside Oister Global, to scale its warehousing and freight infrastructure. Founded in 2014, Prozo offers a proprietary technology platform that helps B2C and B2B brands manage inventory and order fulfilment across ecommerce, quick commerce, modern trade, and general trade channels. Investors noted that rising consumer expectations for faster deliveries and omnichannel availability are driving demand for specialist fulfilment partners like Prozo. The fresh capital will be used to expand operations, logistics networks, and technological capabilities.",
-        "why_it_matters": "For B2B marketers operating in India, the expansion of agile fulfilment networks directly impacts campaign promises related to delivery speed and product availability. When marketing teams run high-volume acquisition or retention campaigns—particularly across quick commerce and D2C channels—back-end supply chain reliability dictates campaign success and customer lifetime value. Greater investment in logistics tech signals that omnichannel inventory visibility is becoming a standard operational expectation for consumer brands.",
-        "applications": [
-          "Coordinate marketing campaign launch dates with real-time inventory and warehousing capacity data from platforms like Prozo",
-          "Align email and WhatsApp promotional triggers with regional fulfilment readiness across Prozo's 25,900+ covered pin codes",
-          "Integrate B2B inventory availability metrics into CRM dashboards to prevent marketing teams from promoting out-of-stock items",
-          "Evaluate logistics tech partners when scaling direct-to-consumer operations across modern trade and quick commerce channels"
-        ],
-        "recommendations": [
-          "Explore logistics integration capabilities in your CRM or ERP to sync marketing efforts with supply chain data; expected benefit is reduced customer friction during peak campaigns; implementation requires IT coordination.",
-          "Test geo-targeted email and WhatsApp campaigns mapped strictly to regions with robust third-party logistics coverage; expected benefit is improved delivery reliability; implementation involves segmenting audience lists by pin code.",
-          "Review inventory sync processes between ecommerce platforms and marketing automation tools; expected benefit is real-time dynamic content updates; implementation requires reviewing current martech data feeds.",
-          "Monitor how supply chain tech investments impact overall customer acquisition costs and retention metrics in Indian retail; expected benefit is sharper budget allocation; implementation involves quarterly analytics reviews."
-        ],
-        "priority_reason": "It highlights infrastructure improvements supporting omnichannel commerce, which indirectly affects digital marketing execution and campaign reliability.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "2d059def9c239727",
-      "title": "Anthropic offers up to $100M to test Claude's biology ideas",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHQ3d0VEM1ViUkoxWkJiYUtpRXkzRFZXaEhRbkVRemhxbGVQZXQxMnhyczU2ZVE3ZHpObGxSRGdsOFhWZG1JZ1VITEJSaWxfVVc4Y1RPOXZZY1dOTUZrZ190N1VhRVRGaVZHeV9ENDg1RTlJMzMwbg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHQ3d0VEM1ViUkoxWkJiYUtpRXkzRFZXaEhRbkVRemhxbGVQZXQxMnhyczU2ZVE3ZHpObGxSRGdsOFhWZG1JZ1VITEJSaWxfVVc4Y1RPOXZZY1dOTUZrZ190N1VhRVRGaVZHeV9ENDg1RTlJMzMwbg?oc=5",
-      "source": "Mashable",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-18T06:55:02Z",
-      "collected_at": "2026-12-18T08:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [
-        {
-          "source": "www.trendingtopics.eu",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0JJbjJXLUZDQTRodlIwNkloeXlOOE5oUE52OGZybVFsSEFtdmZNRDFVWXlnUXNVSVR5TGVjZ1paUUhxb040RnJYdG9ZNkRtN2RmUE1jOWZVUF9ydWhtV2FMZ21zMmlsbW9KRDJuXy1kMWNIS04wNjBjZV9sVjNpSXhtRHhZQQ?oc=5",
-          "title": "Anthropic Offers $100 Million to Test Claude’s Biology Ideas in the Lab"
-        }
-      ],
       "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
