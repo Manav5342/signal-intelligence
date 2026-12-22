@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-21T18:04:49Z",
+  "checked_at": "2026-12-22T00:30:57Z",
   "total": 32,
-  "ok": 31,
-  "failed": 1,
+  "ok": 30,
+  "failed": 2,
   "sources": [
     {
       "id": "openai-news",
@@ -10,8 +10,8 @@
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
       "status_code": 200,
-      "entries": 1484,
-      "usable_items": 1484,
+      "entries": 1486,
+      "usable_items": 1486,
       "error": null
     },
     {
@@ -60,8 +60,8 @@
       "url": "https://news.google.com/rss/search?q=Anthropic+Claude&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
       "status_code": 200,
-      "entries": 100,
-      "usable_items": 100,
+      "entries": 92,
+      "usable_items": 92,
       "error": null
     },
     {
@@ -188,11 +188,11 @@
       "id": "wati-blog",
       "name": "Google News: Wati",
       "url": "https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
-      "ok": true,
-      "status_code": 200,
-      "entries": 53,
-      "usable_items": 53,
-      "error": null
+      "ok": false,
+      "status_code": 429,
+      "entries": 0,
+      "usable_items": 0,
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en"
     },
     {
       "id": "gnews-whatsapp-global",
