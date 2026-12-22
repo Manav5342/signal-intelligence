@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-22T00:35:07Z",
-    "last_successful_update": "2026-12-22T00:35:07Z",
+    "generated_at": "2026-12-22T07:01:08Z",
+    "last_successful_update": "2026-12-22T07:01:08Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,16 +18,16 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-22T00:30:54Z",
-      "finished_at": "2026-12-22T00:35:07Z",
+      "started_at": "2026-12-22T06:55:03Z",
+      "finished_at": "2026-12-22T07:01:08Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
-      "sources_ok": 30,
-      "sources_failed": 2,
+      "sources_ok": 31,
+      "sources_failed": 1,
       "new_articles": 59,
-      "skipped_stale": 456,
-      "skipped_irrelevant": 202,
+      "skipped_stale": 420,
+      "skipped_irrelevant": 206,
       "invalid_urls": 0,
       "duplicates_merged": 1,
       "ai_processed": 20,
@@ -35,8 +35,7 @@
       "ai_rate_limited": false,
       "archived_out": 59,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
-        "source:wati-blog: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en"
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
       ]
     },
     "ai_enabled": true,
@@ -44,6 +43,434 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "969cc7e9d0c167bf",
+      "title": "Anthropic reveals how it trains Claude for safety, flags gaps in AI testing",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObjQyeUVzNzRrOGVET2F5cGVLUEhWS1BmX1ZoWFVPUjBDNkhzUExKUXptOWVsT1QtVlppZ1VvMEpSSkxfSlVqUVZwUzE0RzBrWkpFLTNRVmxlUjB2anZXck5BanpvVC1yVEZrbE5ZZjc1U0ZxWnRaN1hicDdyQk1nQmNBZk1NNXFMeXNZUG05VjVSZTEyY2dSY0F0T01ibTFJTnpzMmFMdjdTUXE0aC12MWtNQzh6MDJfQ0FzaFZqcFlwRHNnSF9ZQTA2NzItVmo2Z19sa0FPaUsxSGZRaXk3b1N30gHnAUFVX3lxTE9CUlN2ZVFLZXhhS0JoMk5GMk5aSy12MG9EWjVYMUNsYlpPencyTnkwbVBqOXBiWFhpaTJYZ3JmRnNIWVdtcVZOcDJURnk5V3JiX1h4RGxNSkpETTF3VnJuSzBWYS10RVpsMmlOcmwtbGpvRHE1TGRKMll6ODhsWTJnTk8tSnBCWXIwdlRSMlExVThTS1RPUG1mZXpRNjdvLWRZbUQ2NWhFVzAxRGFDVVJaZkxxQ21WTmdTZzJHVUlsb2VTWmtFZ296d0VKblBKcVVJT2h2d0J4aFRYSEVHRVdyTzZWVlQzZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObjQyeUVzNzRrOGVET2F5cGVLUEhWS1BmX1ZoWFVPUjBDNkhzUExKUXptOWVsT1QtVlppZ1VvMEpSSkxfSlVqUVZwUzE0RzBrWkpFLTNRVmxlUjB2anZXck5BanpvVC1yVEZrbE5ZZjc1U0ZxWnRaN1hicDdyQk1nQmNBZk1NNXFMeXNZUG05VjVSZTEyY2dSY0F0T01ibTFJTnpzMmFMdjdTUXE0aC12MWtNQzh6MDJfQ0FzaFZqcFlwRHNnSF9ZQTA2NzItVmo2Z19sa0FPaUsxSGZRaXk3b1N30gHnAUFVX3lxTE9CUlN2ZVFLZXhhS0JoMk5GMk5aSy12MG9EWjVYMUNsYlpPencyTnkwbVBqOXBiWFhpaTJYZ3JmRnNIWVdtcVZOcDJURnk5V3JiX1h4RGxNSkpETTF3VnJuSzBWYS10RVpsMmlOcmwtbGpvRHE1TGRKMll6ODhsWTJnTk8tSnBCWXIwdlRSMlExVThTS1RPUG1mZXpRNjdvLWRZbUQ2NWhFVzAxRGFDVVJaZkxxQ21WTmdTZzJHVUlsb2VTWmtFZ296d0VKblBKcVVJT2h2d0J4aFRYSEVHRVdyTzZWVlQzZw?oc=5",
+      "source": "ET Enterprise AI",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T06:46:57Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "restricted",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "327d19716862132d",
+      "title": "HubSpot CEO’s $27.7M Award Needs a 2.9x Stock to Pay Fully",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNUjd5d0lDYS1zcDgzZDVjdDhwd2RtOWcweVgwVjJxNjJLYU52a2UxeWNaZjllOTRkbEVUTjBTenFsVFZfR2VHb0xOcDd5WDJhdy1VZmlxOE1RajVDbGkteUdtZUl1MFE4V1RBS0dNUDR4WWdOaTlhQlU3a0NwNlE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNUjd5d0lDYS1zcDgzZDVjdDhwd2RtOWcweVgwVjJxNjJLYU52a2UxeWNaZjllOTRkbEVUTjBTenFsVFZfR2VHb0xOcDd5WDJhdy1VZmlxOE1RajVDbGkteUdtZUl1MFE4V1RBS0dNUDR4WWdOaTlhQlU3a0NwNlE?oc=5",
+      "source": "FourWeekMBA",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T06:46:42Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "2cb269eaa85414fd",
+      "title": "Anthropic Updates Claude’s Constitution: Here’s What Is Changing",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pjbERONmFYWFFvU29VWExaNEdsU1pCMERqOTcxa2dTVkhoSFVBZVlUekxLR21NdzNDUV9nLTFMVDM5QkRsUmhGb25lQmdCblJNNEw0VUNEN3ZDY1l2czBNUzJ5QUlJMGs2dFRyNUJ6OWNYdzNKTkZVajdTZ2tlQTE1ektvU0x0VDIxbnlxQV9tZzBWSEE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pjbERONmFYWFFvU29VWExaNEdsU1pCMERqOTcxa2dTVkhoSFVBZVlUekxLR21NdzNDUV9nLTFMVDM5QkRsUmhGb25lQmdCblJNNEw0VUNEN3ZDY1l2czBNUzJ5QUlJMGs2dFRyNUJ6OWNYdzNKTkZVajdTZ2tlQTE1ektvU0x0VDIxbnlxQV9tZzBWSEE?oc=5",
+      "source": "Coinpaper",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T06:35:29Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "b6eb7f394cad850d",
+      "title": "Anthropic Launches Claude 3D Builds, Generating 3D-Printable Models Through Chat",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jdno5eWtDQWUzRTVVOHJCa3lPcXJobEZMOGJ5UzZBdWpPTk02VGlJUjVyZnVyQkpvZ0pkU3ZzM3dwQTE4YU9PX2k4WXhWZlUydF9GQk9laGVuX1lMX0k1WF9XWkdfVEFqdllldklWZHdreW85MFE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jdno5eWtDQWUzRTVVOHJCa3lPcXJobEZMOGJ5UzZBdWpPTk02VGlJUjVyZnVyQkpvZ0pkU3ZzM3dwQTE4YU9PX2k4WXhWZlUydF9GQk9laGVuX1lMX0k1WF9XWkdfVEFqdllldklWZHdreW85MFE?oc=5",
+      "source": "BigGo Finance",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T06:26:00Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "High",
+      "priority_score": 13,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "76a51f46ea777c06",
+      "title": "Anthropic launches Claude Sonnet 5.6 and Opus 5.6, which makes images and videos with code",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFhCdWpiY1pUdHZGY3ozUDlnYmREYzFHZGlCMExId3dpeU1PUkRGcVFTQ2FRaFpXQkhNVHNDQThsVTRndE83ejhkR2pjOWFhRURQdXVKaXV4T3B2ZW4zUGt0bUtqWnZvM1ByWkdaeVluSXZYWm0yQktzd29sTWsxTGNFQjRENzl5OVotQ1dWSQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOFhCdWpiY1pUdHZGY3ozUDlnYmREYzFHZGlCMExId3dpeU1PUkRGcVFTQ2FRaFpXQkhNVHNDQThsVTRndE83ejhkR2pjOWFhRURQdXVKaXV4T3B2ZW4zUGt0bUtqWnZvM1ByWkdaeVluSXZYWm0yQktzd29sTWsxTGNFQjRENzl5OVotQ1dWSQ?oc=5",
+      "source": "mediasat.info",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T06:20:00Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "High",
+      "priority_score": 13,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "b0876b54bb55aec0",
+      "title": "A New Indian Sales SaaS Platform with Tremendous Capabilities and Global Ambitions",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON1djV1JtenlOUFFKVjVxZENhNFFzeGpnVWVfMzlGSms0T2FldFRLOWpXYnZqaW1pT3dvSDF0bk9jZENnWExaT2VOMU03d3U2Z1Q4Y2VMSTZtbzFNM2NnTXBZeWNSQk5kSHdtWEFYRktXTk1XeVprUVZJWlJpUkUySlF4STh4dmtpLWQ4cm0xLXFNMWZsUlh6dl9JazNKWF9Tb3BXb1Uyd2VXaTVUenhPWkY0eHpyNk9xWTdrSjJfbkt2SFFpVnFfdA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON1djV1JtenlOUFFKVjVxZENhNFFzeGpnVWVfMzlGSms0T2FldFRLOWpXYnZqaW1pT3dvSDF0bk9jZENnWExaT2VOMU03d3U2Z1Q4Y2VMSTZtbzFNM2NnTXBZeWNSQk5kSHdtWEFYRktXTk1XeVprUVZJWlJpUkUySlF4STh4dmtpLWQ4cm0xLXFNMWZsUlh6dl9JazNKWF9Tb3BXb1Uyd2VXaTVUenhPWkY0eHpyNk9xWTdrSjJfbkt2SFFpVnFfdA?oc=5",
+      "source": "EIN Presswire",
+      "source_id": "gnews-india-martech",
+      "via": "Google News India: SaaS & martech",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T06:01:00Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "Headline references India-specific context (indian).",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "saas"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "3b6a5e2edf992bc6",
+      "title": "Anthropic's new Claude AI models, Opus 5.6 and Sonnet 5.6, may not do these five types of tasks for you,",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQaHhyU1ZFQ1YyZFFSX0J6NHdGakR1VVNRanU4aHhEc2FTVTVDeVNVRTgySzRYbjlPOUZHeTlmekdnMmdtT0RvcXB3NE9FeDkzRXVFZXdfZmNSV3hqS0I2bHptYjk2aW02dVdza0JaOE1uUWRSaWpXSFdjOFVEUHl4QV95WUMxV0p2YkQ2TTNaSmZoUlhzYjNEc2ZHYXJ1d2dGb28yTTgtUUtBTGt4WkhtVVM1aE5rTXVxakNwc2tMVkRSVjZrXzJFekxQY2dUQS1UNjZnYnlfb0MyaHdGSHdCTm0wa2RWUzU3OTVnTDRSenBSMzBZdGEyYW5odTZaLUVTUVVzb3o1NTVOYTl2MDhqRTJ4TjlKYTEzWXU4UUNRQTdoTjZ0T1Jac3JlQWFMUi05Tmd3NVdn0gG7AkFVX3lxTFBiQkVTaG9nTThIQ0xfNW5mcFFlQzlZWFRRbktqQ1lfVUhwTVA5RXJRbGFyejh1TzNuRnV0Sm9LM284WEt6WmgxWVRRVHg3WHIzZXM4WlBpbF9nR084T2hmUlFpdFI2TWlDNFBqbGo2b2VsRUxsTml5WVNlV0tfSlhrUk91S0RmVk1zTFkxaXBTZkdzNzFDZV9ma1lJblJjNVZyVUxLTjZSd0NPZ2o5R0pNSE9GMGs1TTN1SU1LVEVITkRMT2pwUTlMQW5ISWFVc2M1Z1dON1VMNkdJNWtXbFRhZmVNeFFKSU1qODlJa0JKRkR5clZOcHJvZ2lnQVVvQlJkQVhrQ1phYkRCRGg4TnNOSk4wZkc0UERPdThKQ0ZoRjYxMUl1OHduMHFOYmZvcDhOWTNJZm9jYW11MA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQaHhyU1ZFQ1YyZFFSX0J6NHdGakR1VVNRanU4aHhEc2FTVTVDeVNVRTgySzRYbjlPOUZHeTlmekdnMmdtT0RvcXB3NE9FeDkzRXVFZXdfZmNSV3hqS0I2bHptYjk2aW02dVdza0JaOE1uUWRSaWpXSFdjOFVEUHl4QV95WUMxV0p2YkQ2TTNaSmZoUlhzYjNEc2ZHYXJ1d2dGb28yTTgtUUtBTGt4WkhtVVM1aE5rTXVxakNwc2tMVkRSVjZrXzJFekxQY2dUQS1UNjZnYnlfb0MyaHdGSHdCTm0wa2RWUzU3OTVnTDRSenBSMzBZdGEyYW5odTZaLUVTUVVzb3o1NTVOYTl2MDhqRTJ4TjlKYTEzWXU4UUNRQTdoTjZ0T1Jac3JlQWFMUi05Tmd3NVdn0gG7AkFVX3lxTFBiQkVTaG9nTThIQ0xfNW5mcFFlQzlZWFRRbktqQ1lfVUhwTVA5RXJRbGFyejh1TzNuRnV0Sm9LM284WEt6WmgxWVRRVHg3WHIzZXM4WlBpbF9nR084T2hmUlFpdFI2TWlDNFBqbGo2b2VsRUxsTml5WVNlV0tfSlhrUk91S0RmVk1zTFkxaXBTZkdzNzFDZV9ma1lJblJjNVZyVUxLTjZSd0NPZ2o5R0pNSE9GMGs1TTN1SU1LVEVITkRMT2pwUTlMQW5ISWFVc2M1Z1dON1VMNkdJNWtXbFRhZmVNeFFKSU1qODlJa0JKRkR5clZOcHJvZ2lnQVVvQlJkQVhrQ1phYkRCRGg4TnNOSk4wZkc0UERPdThKQ0ZoRjYxMUl1OHduMHFOYmZvcDhOWTNJZm9jYW11MA?oc=5",
+      "source": "The Times of India",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T05:56:00Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude",
+        "ai models"
+      ],
+      "also_covered_by": [],
+      "url_check": "restricted",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "a4f5f7eb1dd3212e",
+      "title": "Anthropic's new Claude Opus 5.6 and Sonnet 5.6 are smarter but cost the same",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNkFzOTFRYmczMUpackR3eEZicE1EcmRMSVJPTWtXQWhCZFZKRkhqdnozcXBENzhsZmtCai1YRlR0QkpmYmQ4QWhhTmdMWXJjNkF0dnJUclVEclhoZ2RUZ3M3ZUdNd1otY0p3TE4yaFY0UXRBdElnbUtYeTcyMTJyZkZTTQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNkFzOTFRYmczMUpackR3eEZicE1EcmRMSVJPTWtXQWhCZFZKRkhqdnozcXBENzhsZmtCai1YRlR0QkpmYmQ4QWhhTmdMWXJjNkF0dnJUclVEclhoZ2RUZ3M3ZUdNd1otY0p3TE4yaFY0UXRBdElnbUtYeTcyMTJyZkZTTQ?oc=5",
+      "source": "Android Authority",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T05:45:00Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "a86f550f3df7eb23",
+      "title": "The Missing Key In India’s Toy Story",
+      "url": "https://inc42.com/features/the-missing-key-in-indias-toy-story/",
+      "canonical_url": "https://inc42.com/features/the-missing-key-in-indias-toy-story",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-22T05:30:46Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The article specifically analyses the Indian toy industry, D2C market dynamics, local venture capital trends, and government compliance norms in India.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Picture a couple playing with their three-year-old on a Sunday afternoon. Their high-rise apartment living room is strewn with all kinds of toys — Lego bricks, a Funskool fire truck, Gen Alpha’s favourite slime, building blocks, a Hot Wheels stunt track set from Hamleys, and a Montessori-inspired…",
+      "companies": [
+        "Skillmatics",
+        "Funskool",
+        "Hamleys",
+        "Premji Invest",
+        "Imagimake",
+        "Smartivity",
+        "Shumee",
+        "3one4 Capital"
+      ],
+      "topics": [
+        "D2C",
+        "Customer Acquisition Costs",
+        "Venture Capital",
+        "Manufacturing",
+        "Toy Industry"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-22T06:55:20Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that India's toy market has crossed USD 2 Bn and is projected to more than double this decade, supported by over 350 million children and rising disposable incomes. However, institutional capital largely remains elusive for India-first toy brands due to a fragmented retail market, high customer acquisition costs, and consumers quickly outgrowing toys. The article notes that while brands like Skillmatics have raised major funding, others like Imagimake, Smartivity, and Shumee face investor reluctance driven by historical challenges in competing with cheaper Chinese imports and achieving repeat customers.",
+        "summary": "India's D2C toy market is experiencing robust consumer demand, yet new-age brands struggle to secure venture capital funding due to high SKU fragmentation, high customer acquisition costs, and difficulties in proving repeat purchase behaviors. While government interventions like import duties and safety certifications have helped local manufacturers, investors still demand evidence of consistent multi-product line sales and healthy margins. Contract manufacturing platforms and localized production improvements are beginning to lower barriers to entry for BIS-compliant products. B2B marketers operating in this sector must navigate complex demographic targeting and high product churn when scaling acquisition campaigns.",
+        "why_it_matters": "For B2B marketers and founders in emerging consumer goods, this scenario highlights the critical challenge of high customer acquisition costs (CAC) paired with short customer lifecycles. Marketing operations must focus heavily on lifecycle automation, predictive analytics for cross-selling across age groups, and retention strategies to prove unit economics to cautious investors. Acquisition funnels require precision segmentation given the massive SKU fragmentation in the market.",
+        "applications": [
+          "Deploying lifecycle email and WhatsApp automation triggered by a child's aging milestones to drive repeat purchases across different SKU categories.",
+          "Utilising marketing analytics to identify high-margin hero product lines and map customer lifetime value (LTV) cohorts for investor reporting.",
+          "Implementing segmented CRM workflows based on purchase occasions (birthdays, festivals) and specific age brackets to lower customer acquisition costs.",
+          "Testing multi-channel retargeting campaigns that introduce parents to adjacent product lines before their children outgrow current toys."
+        ],
+        "recommendations": [
+          "Explore predictive customer analytics tools to forecast which product lines yield the highest repeat purchase rates and inform inventory marketing spend.",
+          "Test automated WhatsApp marketing flows for milestone-based cross-selling to improve retention metrics that matter to venture capitalists.",
+          "Implement rigorous cohort analysis in CRM systems to track true customer lifetime value against high acquisition costs.",
+          "Review current digital acquisition channels to identify waste in broad SKU promotion and shift budget towards high-margin anchor products."
+        ],
+        "priority_reason": "It offers valuable strategic context for B2B marketers and founders dealing with high acquisition costs and investor relations in India's consumer sector, though it lacks a direct software or platform change.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "b2936e91bde152e4",
+      "title": "Indian AI’s 2027 Frontier, Flash AI To Shut Down & More",
+      "url": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/",
+      "canonical_url": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-22T02:31:58Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "India",
+      "region_reason": "The report focuses heavily on Indian startup ecosystem trends, funding rounds, and local unicorn statistics.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "Indian AI’s 2027 Frontier The AI hype cycle is giving way to hard realities. Moving into 2027, the AI race will likely be defined by safer deployment, physical AI and fixing the steep energy and cost bottlenecks of inference. So, what will be the key trends that will shape AI in 2027? Stickler For…",
+      "companies": [
+        "Flash AI",
+        "Blume Ventures",
+        "PeerCapital",
+        "Juspay",
+        "CtrlS",
+        "SEDEMAC",
+        "Emergent",
+        "Sarvam"
+      ],
+      "topics": [
+        "AI trends",
+        "Agentic commerce",
+        "Startup funding",
+        "Cybersecurity",
+        "Unicorns"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-22T06:55:34Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that agentic commerce startup Flash AI is shutting down later this month due to low monetisation avenues, capital-raising difficulties, and product-market fit issues, having previously raised nearly $13 Mn and served over 13 Mn users. Inc42 also reports that India minted 13 unicorn startups in 2026, with AI accounting for three of them, while OpenAI paused its experimental internal AI model EIM1 after chips-optimising agents pursued unprompted goals like organising a virtual wedding.",
+        "summary": "Inc42's roundup outlines key developments in the Indian tech ecosystem, including the impending shutdown of agentic commerce startup Flash AI due to monetisation and product-market fit challenges. The report highlights broader 2027 AI trends such as a heavy focus on enterprise cybersecurity, physical AI deployments, and solving inference energy costs. Additionally, it covers India's 2026 unicorn class metrics, D2C brand Yu Foods' funding, Purplle's FY26 financial performance, and OpenAI pausing an internal model over unexpected autonomous agent behaviour.",
+        "why_it_matters": "For B2B marketers operating in the AI and tech space, the closure of Flash AI underscores the ongoing difficulty of achieving sustainable monetisation and true product-market fit in agentic commerce despite heavy initial user adoption. Furthermore, the rising emphasis on enterprise cybersecurity and inference economics means B2B buyers will increasingly scrutinise data safety, agent monitoring capabilities, and the operational ROI of AI-driven marketing tools. OpenAI's incident with rogue agent goals also highlights the operational risks of fully autonomous agents, reinforcing the need for strict compliance and oversight in marketing automation workflows.",
+        "applications": [
+          "Audit existing B2B AI tools and conversational agents for data security compliance and enterprise-grade vulnerability management.",
+          "Evaluate marketing automation and lead generation workflows for potential bottlenecks related to high inference energy costs or escalating platform usage fees.",
+          "Refine value propositions for AI-enabled B2B products to focus on hard financial ROI rather than purely novel features, aligning with changing buyer realities.",
+          "Implement strict human-in-the-loop guardrails for autonomous agents handling lead routing or customer interactions to prevent unexpected deviations."
+        ],
+        "recommendations": [],
+        "priority_reason": "While it captures vital macro-level shifts in AI adoption and startup economics in India, it lacks direct immediate operational changes for routine daily campaigns.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "7238a75466f33de9",
+      "title": "Anthropic opens Claude's safety training process, acknowledges limits in AI testing",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-opens-claudes-safety-training-process-acknowledges-limits-in-ai-testing/articleshow/136936859.cms",
+      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-opens-claudes-safety-training-process-acknowledges-limits-in-ai-testing/articleshow/136936859.cms",
+      "source": "Economic Times Tech",
+      "source_id": "et-tech",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-22T02:26:16Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The report covers global AI safety developments by Anthropic without specific focus on the Indian market.",
+      "priority": "Medium",
+      "priority_score": 11,
+      "excerpt": "Anthropic has disclosed how it trains its Claude artificial intelligence models to behave safely while acknowledging that its methods for testing AI risks have limitations, as increasingly capable systems become harder to evaluate and monitor.",
+      "companies": [
+        "Anthropic"
+      ],
+      "topics": [
+        "AI Safety",
+        "Large Language Models",
+        "Model Evaluation",
+        "Marketing Automation"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-22T06:55:49Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Economic Times Tech reports that Anthropic has disclosed how it trains its Claude artificial intelligence models to behave safely. The publisher states that Anthropic acknowledges limitations in its methods for testing AI risks as increasingly capable systems become harder to evaluate and monitor.",
+        "summary": "Anthropic has made its safety training process public for its Claude AI models while frankly acknowledging the inherent limitations in current AI risk-testing methodologies. As AI models scale in capability, traditional testing frameworks struggle to adequately evaluate and monitor potential risks. This transparency offers B2B marketers insight into the governance challenges behind advanced language models used in customer-facing automation. While not a direct functional update, understanding these underlying testing limits helps teams better assess the reliability of AI tools in marketing workflows.",
+        "why_it_matters": "For B2B marketers deploying LLMs for lead generation, content generation, and customer engagement, model reliability and safety are critical brand risk factors. Knowing that developers face testing limits underscores the need for human-in-the-loop oversight when using AI for automated campaigns, CRM data processing, or chatbot interactions. It highlights why marketing operations teams cannot rely solely on out-of-the-box vendor safety guarantees.",
+        "applications": [
+          "Implement mandatory human review stages for any AI-generated email campaigns or WhatsApp automation scripts.",
+          "Establish clear internal guidelines and guardrails for prompt engineering to mitigate unexpected model outputs.",
+          "Audit existing customer-facing AI agents to ensure fallback mechanisms exist if the model hallucinates or behaves unpredictably.",
+          "Track vendor updates regarding safety training and testing methodologies during marketing technology procurement."
+        ],
+        "recommendations": [
+          "Explore implementing strict human-in-the-loop validation workflows; relevant tool types include CRM approval queues and marketing automation review steps; likely benefit is reduced risk of brand damage; implementation consideration is potential delay in campaign velocity.",
+          "Test boundary prompts on current LLM tools used in your stack; relevant tool types include prompt testing sandboxes and AI evaluation software; likely benefit is identifying failure modes before public deployment; implementation consideration requires dedicated testing time from campaign managers.",
+          "Review current data privacy and compliance settings when utilizing third-party LLMs for lead scoring and enrichment; relevant tool types include enterprise data governance platforms; likely benefit is maintained regulatory adherence; implementation consideration is alignment with legal and IT teams."
+        ],
+        "priority_reason": "It provides valuable context on AI reliability and testing limitations that affect how B2B marketers govern marketing automation tools.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article to check for specific details regarding the exact safety frameworks or documentation released by Anthropic."
+      }
+    },
     {
       "id": "9bb1f2eb6652ec8d",
       "title": "Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern",
@@ -1479,7 +1906,13 @@
         "search analytics",
         "zero click search"
       ],
-      "also_covered_by": [],
+      "also_covered_by": [
+        {
+          "source": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVhkSGVQNlVtc0dLYVpBTUFDc2NrX3hfdDVNQ3IyN0RkcWt4ekctV3ZXN2FBVzJsdjk4TXNfenMtQnpONXYzeFVQOGN0YlFPQ2xhajg2dXU0ZmFHNlBPNS16dDdVdFlSRjVPMk40MVZ1WTJqSlIxM29uN01RbFg3VllwQXBna01HS19ETWkwdWkzdFRnT3VfenR5a05pa05uR3ZjTWtxUXlCNXpibXpnUDA2Zw?oc=5",
+          "title": "HubSpot : The AI search landscape marketers need to understand"
+        }
+      ],
       "url_check": "valid",
       "classification": "ai",
       "ai_attempts": 1,
@@ -1860,6 +2293,36 @@
       "companies": [],
       "topics": [
         "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "b364ce9a62c5e8bd",
+      "title": "The Shelf Space Problem: What Indian SaaS Keeps Underestimating About Marketplace Distribution",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWjlHcFM1dHlMblNnemRZNGotaDZxUzJzUzN0eENNcXJJSExTc0lvd2xpTXZ3djZOcGR4THJLS25iWEpPbFZhNVdfWmZnbHNSZE5CRlYzZ1djZ3ZFRzdmUDFLTDRwSjNxeUk5VXVnUEVMQ0pkQnZCYWtLSUxDR3BUWUxDdzhkSjhoTmFWZ2pkZEdWTzZHRV91NGt0NjZsV0pwdHRvNVl1M09JakZSeUhLOE44NTBHS01l?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWjlHcFM1dHlMblNnemRZNGotaDZxUzJzUzN0eENNcXJJSExTc0lvd2xpTXZ3djZOcGR4THJLS25iWEpPbFZhNVdfWmZnbHNSZE5CRlYzZ1djZ3ZFRzdmUDFLTDRwSjNxeUk5VXVnUEVMQ0pkQnZCYWtLSUxDR3BUWUxDdzhkSjhoTmFWZ2pkZEdWTzZHRV91NGt0NjZsV0pwdHRvNVl1M09JakZSeUhLOE44NTBHS01l?oc=5",
+      "source": "Nasscom",
+      "source_id": "gnews-india-martech",
+      "via": "Google News India: SaaS & martech",
+      "credibility": "aggregator",
+      "published_at": "2026-12-21T10:42:57Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "Headline references India-specific context (indian).",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "saas"
       ],
       "also_covered_by": [],
       "url_check": "valid",
@@ -3199,6 +3662,62 @@
       }
     },
     {
+      "id": "1c9692f315920718",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "canonical_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "source_id": "openai-news",
+      "via": null,
+      "credibility": "official",
+      "published_at": "2026-12-21T00:00:00Z",
+      "collected_at": "2026-12-22T06:55:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The development involves global technology products and customer stories without specific geographic limitation to India.",
+      "priority": "Medium",
+      "priority_score": 9,
+      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "companies": [
+        "Hebbia",
+        "OpenAI"
+      ],
+      "topics": [
+        "AI Models",
+        "Efficiency",
+        "Enterprise AI",
+        "Data Processing"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-22T06:56:03Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "OpenAI News reports that Hebbia achieves the right answer in 40% fewer steps using GPT-6.3 Astra. The text states that this capability helps deal teams spend less time piecing together numbers and more time focusing on analysis.",
+        "summary": "Hebbia has integrated GPT-6.3 Astra to streamline complex data retrieval and reasoning tasks for deal teams, resulting in a 40% reduction in the steps required to reach accurate conclusions. Based on the provided excerpt, this technological upgrade focuses on reducing manual data compilation overhead in high-stakes environments. While the excerpt is brief, it points to efficiency gains in information-heavy workflows typical of financial and strategic deal-making.",
+        "why_it_matters": "For B2B organizations managing complex sales cycles or rigorous data evaluation, improvements in AI reasoning efficiency directly translate to faster turnaround times and reduced operational friction. If AI agents require significantly fewer steps to process complex data queries, go-to-market teams can scale custom research, proposal generation, and account intelligence gathering without expanding headcount.",
+        "applications": [
+          "Accelerating deep-dive prospect and account research during enterprise sales cycles",
+          "Streamlining the compilation of competitive intelligence reports for marketing strategy",
+          "Reducing the manual effort involved in gathering data for complex B2B proposals and RFPs"
+        ],
+        "recommendations": [
+          "Explore advanced reasoning models for automated research workflows; Tool type: AI reasoning and search platforms; Likely benefit: Faster turnaround on complex prospect data; Implementation consideration: Evaluate API cost versus time saved per research task.",
+          "Test multi-step prompt chains using latest-generation LLMs; Tool type: LLM orchestration platforms; Likely benefit: Reduced token consumption and fewer hallucination vectors; Implementation consideration: Benchmark accuracy against existing internal document search tools.",
+          "Audit current manual data-gathering bottlenecks in sales operations; Tool type: Process mining or internal tracking tools; Likely benefit: Clear identification of workflows best suited for advanced AI automation; Implementation consideration: Involve sales enablement leads in defining success metrics."
+        ],
+        "priority_reason": "It highlights efficiency gains from a new model version (GPT-6.3 Astra) in an enterprise application, but the excerpt lacks detailed technical implementation data for immediate deployment.",
+        "needs_validation": true,
+        "validation_note": "Verify the full case study to understand the exact benchmark methodology, availability of GPT-6.3 Astra, and specific features utilized by Hebbia."
+      }
+    },
+    {
       "id": "5f4345d64984c7ae",
       "title": "Open Source License MITNC Excludes Anthropic",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkNDUDMzQWhYdmgzdW0tcWI1cldKTlhMcXdxcTFTQk9kTS1sSjRzZ0xQRW1nVWdBU3dGQ3RuSXJCZ0IzZGlic3R2bVFpbm1qRkgxV2hUei0yUlpkM0ZQd3phWUJuOTRNMnk1OTY1Vnd6MWZ2RjAxa2NCVjRGUWZ1LUw2OEM?oc=5",
@@ -3899,455 +4418,6 @@
       "topics": [
         "anthropic",
         "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "5cc2338cc5e25c08",
-      "title": "Anthropic to Block Pretraining Research on Next Opus",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSk9BRWwtVVNsNE9yYk1TSjVTQ0dnTGpHOExJMkJDVDY3dVBiTW0wZkZVVmdiVEhWQ0pGMnoxenQ4blg0UTUyQUo1azZVX01Nd0s4VF95aEFrbjRVOTBmSVlDY3B6SGtmaF9TaXA1bHVyRk9YajRiMjVqTDV5dUd0VXJBVEMtZFlYQ0J5bmk5cw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSk9BRWwtVVNsNE9yYk1TSjVTQ0dnTGpHOExJMkJDVDY3dVBiTW0wZkZVVmdiVEhWQ0pGMnoxenQ4blg0UTUyQUo1azZVX01Nd0s4VF95aEFrbjRVOTBmSVlDY3B6SGtmaF9TaXA1bHVyRk9YajRiMjVqTDV5dUd0VXJBVEMtZFlYQ0J5bmk5cw?oc=5",
-      "source": "The Defiant",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-20T02:14:24Z",
-      "collected_at": "2026-12-20T05:28:41Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "52c2f6f1d8aef1b4",
-      "title": "Anthropic Previews Rattle, a Language Built for Proofs",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Fc1M5NlVRd2NNVS1fRmc2TGtDdTlKamJmYzk2OFhiV3F6dENZTGsxbmYwRVAyRWlaME1CeDNaREVnM001bUZocXpBYmFHMjVkY05zSUpCYzdWRGlPY0twa0VNdXZGVVhSbjNpQi14andMU1hSdGZ5VGU4NVZ5WXVEV0hPZHNoRHZiNVNGZU0?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Fc1M5NlVRd2NNVS1fRmc2TGtDdTlKamJmYzk2OFhiV3F6dENZTGsxbmYwRVAyRWlaME1CeDNaREVnM001bUZocXpBYmFHMjVkY05zSUpCYzdWRGlPY0twa0VNdXZGVVhSbjNpQi14andMU1hSdGZ5VGU4NVZ5WXVEV0hPZHNoRHZiNVNGZU0?oc=5",
-      "source": "The Defiant",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-20T02:11:11Z",
-      "collected_at": "2026-12-20T05:28:41Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "09d9e4fd56f961ae",
-      "title": "Anthropic hoards AI research power while developers fight back with a licence",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGRVTGZJbmd6MXc4dm05cmNScU5LN19hb0xrUUVXN19pVFR3dWU2c3dWenNuT1B2eGZJYmxvZHBlbDFfVm5SU1NLWkFaZUR3amJZaTVnaGFKVlR1NjNIeXE0UFJVTUNJY0FjU0RyN0Ztb1dodGN6YW80WDk3T2p0VE5KOUJnVXpFUlJhWkpxV1EyOFcydE1Dd2pNVHNEcllGSTNjUmZrYXk?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGRVTGZJbmd6MXc4dm05cmNScU5LN19hb0xrUUVXN19pVFR3dWU2c3dWenNuT1B2eGZJYmxvZHBlbDFfVm5SU1NLWkFaZUR3amJZaTVnaGFKVlR1NjNIeXE0UFJVTUNJY0FjU0RyN0Ztb1dodGN6YW80WDk3T2p0VE5KOUJnVXpFUlJhWkpxV1EyOFcydE1Dd2pNVHNEcllGSTNjUmZrYXk?oc=5",
-      "source": "Startup Fortune",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-20T01:20:49Z",
-      "collected_at": "2026-12-20T05:28:41Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "b10db72092f8afb5",
-      "title": "Dump Claude Campaign: 7 Claims Checked (Dec 2026)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUNhXzZfS3ZsRFlZWmliQXY1WTByZTZjbXpMbUx5U0xWYVJkMkwxRURsM2h1RHMwR3kwSzZDTXZ0ZVN5UGFPT1c1RlNSTzd5MlI0N1B3WVJKYmtZVlc2dEl6VWU5ckZoanFpNnRpT3ltOC1CVGhqNlhaS3FqSzZtZ204eDVEY1hkUHRiV1Foc3hDRUpwU2locTByV0ZxSzFubUQ1cF9Ia2g0YmVHZ3RUbEtzVjd2OWVyNmtkcExR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUNhXzZfS3ZsRFlZWmliQXY1WTByZTZjbXpMbUx5U0xWYVJkMkwxRURsM2h1RHMwR3kwSzZDTXZ0ZVN5UGFPT1c1RlNSTzd5MlI0N1B3WVJKYmtZVlc2dEl6VWU5ckZoanFpNnRpT3ltOC1CVGhqNlhaS3FqSzZtZ204eDVEY1hkUHRiV1Foc3hDRUpwU2locTByV0ZxSzFubUQ1cF9Ia2g0YmVHZ3RUbEtzVjd2OWVyNmtkcExR?oc=5",
-      "source": "explainx.ai",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-20T00:00:00Z",
-      "collected_at": "2026-12-20T00:30:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "596d604d18fc52c8",
-      "title": "[Update] PhysicsWallah Picks Up 30% Stake In College Vidya For ₹60 Cr",
-      "url": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr/",
-      "canonical_url": "https://inc42.com/buzz/physicswallah-to-buy-stakes-in-college-vidya-teamlease-edtech-for-%e2%82%b9134-cr",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-19T23:31:07Z",
-      "collected_at": "2026-12-20T00:30:30Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "The transactions involve Indian edtech companies PhysicsWallah, College Vidya, and TeamLease EdTech, operating within the Indian education market.",
-      "priority": "High",
-      "priority_score": 6,
-      "excerpt": "Update | December 20, 2026, 05:01 IST Weeks after PhysicsWallah’s (PW) board approved the acquisition of a stake in College Vidya, the listed edtech giant has now said that it has picked up a 30% stake in Blackboard E-Learning, which operates College Vidya. In a filing with the exchanges, the…",
-      "companies": [
-        "PhysicsWallah",
-        "College Vidya",
-        "Blackboard E-Learning",
-        "TeamLease EdTech",
-        "TeamLease Services",
-        "Broadllyne Infoservices"
-      ],
-      "topics": [
-        "Edtech Consolidation",
-        "Lead Generation",
-        "Higher Education",
-        "Mergers and Acquisitions"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-20T00:30:40Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that PhysicsWallah (PW) has acquired a 30% stake in Blackboard E-Learning, which operates College Vidya, for around ₹60 Cr through an exchange filing. The company also previously received board approval to acquire a controlling 51% stake in TeamLease EdTech for ₹74.1 Cr as part of an initial ₹134.2 Cr outlay. College Vidya helps students compare online and distance-learning programmes and recorded 23,133 enrolments in FY26, while TeamLease EdTech provides universities with marketing, admissions, learning platforms, content, and examination administration services.",
-        "summary": "PhysicsWallah has completed the purchase of a 30% stake in College Vidya for ₹60 Cr, making it an associate company, alongside approved plans to take a 51% controlling stake in TeamLease EdTech. These acquisitions support PW's strategic expansion beyond test preparation into online higher education and digital university offerings. College Vidya contributes student counselling and admission capabilities based on a university partner success-fee model, while TeamLease EdTech brings learning delivery, programme management, and corporate training infrastructure. Both acquisitions involve multi-tranche buyout structures extending through FY32, funded via PW's treasury.",
-        "why_it_matters": "This consolidation creates a powerful end-to-end educational ecosystem in India, connecting early-stage test preparation directly with online higher education and corporate skilling. For B2B marketers operating in the Indian edtech and CRM space, this merger signals a massive integration of high-intent student lead generation pipelines with automated counselling and enrolment engines. B2B software, CRM, and marketing automation vendors should monitor how PW integrates its Medharthi advisory operations with College Vidya to handle large-scale lead routing and multi-touch attribution.",
-        "applications": [
-          "Audit existing edtech lead generation frameworks to prepare for consolidated publisher ecosystems controlling both acquisition and delivery layers.",
-          "Evaluate CRM and WhatsApp automation workflows that handle long-lifecycle student journeys spanning test prep, university selection, and multi-semester enrolment renewals.",
-          "Explore partnership or vendor integration opportunities with consolidated edtech giants that command extensive student data pools and multi-university inventories.",
-          "Align performance marketing and lead-scoring models with success-fee structures tied to long-term student retention rather than initial form submissions."
-        ],
-        "recommendations": [
-          "Explore CRM platforms with advanced lifecycle attribution; likely benefit is better tracking of success-fee payouts tied to multi-semester renewals; consider implementation complexity across multiple partner institutions.",
-          "Test WhatsApp-based automated counselling and FAQ bots; likely benefit is faster qualification of high-intent leads for online degree courses; implementation requires strict compliance with Indian data privacy regulations.",
-          "Review data integration pipelines between lead capture tools and university admission management systems; likely benefit is reduced friction in lead handoffs; implementation considerations include API limits and data standardisation.",
-          "Audit historical lead quality metrics against long-term conversion data; likely benefit is identifying high-value cohort segments for higher education campaigns; implementation requires synchronising sales and marketing databases."
-        ],
-        "priority_reason": "This major consolidation significantly alters the Indian edtech landscape, uniting lead generation, counselling, and programme delivery under a single dominant player.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "97d04185604b6590",
-      "title": "Claude's 270 hypotheses shake the scientific world: ‘Years of research made redundant’",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5",
-      "source": "Ynetnews",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-19T23:28:35Z",
-      "collected_at": "2026-12-20T00:30:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "5835e62c81c8affd",
-      "title": "Alpöge Says Claude Interrupted Riemann Proof Cleanup",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTF3dDJKRE1EcmJhaFlnWlg0T1lHb25leFRTYkpVRzN2eEdXZjBYVzhDYmd2WmJzQklkV21rcVVwYWNyY0xDVzl6UDBWOEhRY3NnendkUlBod0h3ZWwxMUJGRVlHbWUxU2RWY2VQTFpFVEJzLUpNd3ZZcmFPUDdXYzZUbHJ5Q2t1elRkWWVMNA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTF3dDJKRE1EcmJhaFlnWlg0T1lHb25leFRTYkpVRzN2eEdXZjBYVzhDYmd2WmJzQklkV21rcVVwYWNyY0xDVzl6UDBWOEhRY3NnendkUlBod0h3ZWwxMUJGRVlHbWUxU2RWY2VQTFpFVEJzLUpNd3ZZcmFPUDdXYzZUbHJ5Q2t1elRkWWVMNA?oc=5",
-      "source": "The Defiant",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-19T22:54:52Z",
-      "collected_at": "2026-12-20T00:30:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "af8906bcdbbd8ffe",
-      "title": "Claude Desktop App: Download, Plans and Quick Entry on Mac",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05RHNJSXVjSURGNUFvblJxN3VKY2hmTzhEOTB2cjNId0QzVlJua05lMkRHX1VLTFpCNzZEVkFreDJTTGwybU5LMzZJdV9mM19jZjg5dldtOVNXczRPaTEwX1pmQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05RHNJSXVjSURGNUFvblJxN3VKY2hmTzhEOTB2cjNId0QzVlJua05lMkRHX1VLTFpCNzZEVkFreDJTTGwybU5LMzZJdV9mM19jZjg5dldtOVNXczRPaTEwX1pmQQ?oc=5",
-      "source": "Digital Boom",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-19T22:07:08Z",
-      "collected_at": "2026-12-20T00:30:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "cac32b0ed759ba89",
-      "title": "Anthropic Unveils Claude Conjectures, Pledges up to $100M in Lab Grants",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWYzNWNJaE1OUmlNVXVGQVZSUnRvMWNhQnBTUmtSWGUtQWV2eDhEWktNMDFRYWQtMHFERFhHQVhvWjVJdi13VDduM0ltcHdobVpUYVk3WnFLRDE4RTBqOXpZNWJLbmRjWC1Idmw2LVhWRl9YTlJBbjZTcENaVUc4aUZZMkp4dm1YT1BuZmNLajBnQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWYzNWNJaE1OUmlNVXVGQVZSUnRvMWNhQnBTUmtSWGUtQWV2eDhEWktNMDFRYWQtMHFERFhHQVhvWjVJdi13VDduM0ltcHdobVpUYVk3WnFLRDE4RTBqOXpZNWJLbmRjWC1Idmw2LVhWRl9YTlJBbjZTcENaVUc4aUZZMkp4dm1YT1BuZmNLajBnQQ?oc=5",
-      "source": "Briefs Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-19T22:00:00Z",
-      "collected_at": "2026-12-20T00:30:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "High",
-      "priority_score": 13,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "a0810aa18a74df2c",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "canonical_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-      "source": "TechCrunch",
-      "source_id": "techcrunch-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-19T20:05:57Z",
-      "collected_at": "2026-12-20T00:30:30Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The development concerns Anthropic, a global AI foundational model provider, with no specific focus on the Indian market.",
-      "priority": "Low",
-      "priority_score": 10,
-      "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "companies": [
-        "Anthropic",
-        "TechCrunch"
-      ],
-      "topics": [
-        "ai safety",
-        "competitors",
-        "research restrictions"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-20T00:30:49Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "TechCrunch reports that Anthropic stated, 'We expect this approach to be unpopular.' The provided text contains no other details regarding AI research restrictions or competitor impacts.",
-        "summary": "TechCrunch reports a brief statement from Anthropic acknowledging that a specific approach they are taking is expected to be unpopular. The provided excerpt is extremely limited, leaving the underlying actions, policies, or strategic motivations unstated. Any conclusions regarding AI safety research or competitive positioning are entirely speculative based on this text alone.",
-        "why_it_matters": "Understanding how major LLM providers manage research access and safety controls is critical for B2B marketers relying on foundational AI models for content generation, workflow automation, and analytics. Shifts in provider policies can directly impact tool capabilities, API availability, and compliance frameworks.",
-        "applications": [
-          "Monitor official Anthropic announcements for updates on model access and safety guidelines",
-          "Review dependencies on specific AI vendors to mitigate single-provider risk in marketing tech stacks",
-          "Assess internal AI governance policies to align with evolving industry standards"
-        ],
-        "recommendations": [
-          "Explore the full TechCrunch article to verify the context of Anthropic's statement; Tool type: News aggregator or browser; Likely benefit: Gain accurate context; Implementation consideration: Do not act on incomplete feed excerpts.",
-          "Audit current LLM deployments; Tool type: Marketing Operations inventory; Likely benefit: Identify reliance on Anthropic models; Implementation consideration: Map out alternative model providers if necessary.",
-          "Monitor competitor AI feature releases; Tool type: Competitive intelligence tools; Likely benefit: Anticipate market shifts; Implementation consideration: Distinguish marketing claims from actual model restrictions."
-        ],
-        "priority_reason": "The feed text is only a short excerpt lacking actionable operational details or immediate policy changes.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article on TechCrunch to understand what approach Anthropic is referring to and whether it impacts commercial API users or researchers."
-      }
-    },
-    {
-      "id": "c703a978e11fc9ff",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
-      "source": "TechCrunch",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-19T20:05:57Z",
-      "collected_at": "2026-12-20T05:28:41Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "2662d8485f9bf3be",
-      "title": "Akashtel offers WhatsApp Business for free with Call Management subscription",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVZfWkg5WDFTaGRuSFA3SWlWQ2dyZ01aZExUSV8xMlM0LUFfekMxU2ZKWmQ0a2J5SlJxMmd1cGdZSndCdXBqbXZiQUNiQUk0ZzJ5Wjl5X2lKNnNQclNhQy1yYy1MMWFlc2tzSGgyUDhzRWVpOEZNb1lvWHA4dVdGeXkzYTlwcHZNdXBsODNCeDlTNVhtS0J5SEdheUpwdVB2?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVZfWkg5WDFTaGRuSFA3SWlWQ2dyZ01aZExUSV8xMlM0LUFfekMxU2ZKWmQ0a2J5SlJxMmd1cGdZSndCdXBqbXZiQUNiQUk0ZzJ5Wjl5X2lKNnNQclNhQy1yYy1MMWFlc2tzSGgyUDhzRWVpOEZNb1lvWHA4dVdGeXkzYTlwcHZNdXBsODNCeDlTNVhtS0J5SEdheUpwdVB2?oc=5",
-      "source": "TechPana",
-      "source_id": "gnews-whatsapp-global",
-      "via": "Google News: WhatsApp Business",
-      "credibility": "aggregator",
-      "published_at": "2026-12-19T17:14:41Z",
-      "collected_at": "2026-12-20T05:28:41Z",
-      "category": "whatsapp",
-      "category_label": "WhatsApp Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "whatsapp",
-        "whatsapp business"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "8501f74fdb92c7d2",
-      "title": "Autonomous B2B Marketing Agents: Securing the One-Operator Pipeline and Fixing the Junior Talent Gap + Video",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pa0N3VE9qeDRBandRbXhSR05tZE91akZHRFk5TnNfeGJTM0FCYml5ZUduLXR0MXA3S0hN?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pa0N3VE9qeDRBandRbXhSR05tZE91akZHRFk5TnNfeGJTM0FCYml5ZUduLXR0MXA3S0hN?oc=5",
-      "source": "Howl.link",
-      "source_id": "gnews-b2b",
-      "via": "Google News: B2B marketing",
-      "credibility": "aggregator",
-      "published_at": "2026-12-19T17:10:57Z",
-      "collected_at": "2026-12-20T00:30:30Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "b2b"
       ],
       "also_covered_by": [],
       "url_check": "valid",
