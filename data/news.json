@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-22T16:08:43Z",
-    "last_successful_update": "2026-12-22T16:08:43Z",
+    "generated_at": "2026-12-23T00:34:41Z",
+    "last_successful_update": "2026-12-23T00:34:41Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,27 +18,25 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-22T16:01:55Z",
-      "finished_at": "2026-12-22T16:08:43Z",
+      "started_at": "2026-12-23T00:30:32Z",
+      "finished_at": "2026-12-23T00:34:41Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
-      "sources_ok": 28,
-      "sources_failed": 4,
-      "new_articles": 60,
-      "skipped_stale": 409,
+      "sources_ok": 31,
+      "sources_failed": 1,
+      "new_articles": 58,
+      "skipped_stale": 574,
       "skipped_irrelevant": 205,
       "invalid_urls": 0,
-      "duplicates_merged": 0,
-      "ai_processed": 20,
-      "ai_failed": 0,
+      "duplicates_merged": 2,
+      "ai_processed": 19,
+      "ai_failed": 1,
       "ai_rate_limited": false,
-      "archived_out": 60,
+      "archived_out": 58,
       "errors": [
-        "source:gnews-anthropic: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Anthropic+Claude&hl=en-US&gl=US&ceid=US:en",
         "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
-        "source:wati-blog: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
-        "source:gnews-india-martech: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=India+SaaS+OR+martech+OR+%22B2B+marketing%22+OR+%22marketing+technology%22&hl=en-IN&gl=IN&ceid=IN:en"
+        "ai:e4e87d03088ce314: JSONDecodeError: Expecting property name enclosed in double quotes: line 25 column 3 (char 2979)"
       ]
     },
     "ai_enabled": true,
@@ -46,6 +44,312 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "a2f2d51eebf3b6dd",
+      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
+      "source": "CNBC",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T23:17:58Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "8b55339c462c7b3d",
+      "title": "Anthropic's Claude Publishes Post-Quantum Bitcoin Research; BTC Jumps Past $48,000",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzejI1YllfYTNiU0o4a2N2S3ZoSlg4a3BpWXA1V05hVHYzOWl4M0djTHZwdjVROGlJb1c2VHBXRjZOczdyU2hvVzF2MTRvQldxTE9SdTU4NnhEeVVvRjUzZG1sZnVyNDhwNEFjMl85emNFY2JhM0E?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzejI1YllfYTNiU0o4a2N2S3ZoSlg4a3BpWXA1V05hVHYzOWl4M0djTHZwdjVROGlJb1c2VHBXRjZOczdyU2hvVzF2MTRvQldxTE9SdTU4NnhEeVVvRjUzZG1sZnVyNDhwNEFjMl85emNFY2JhM0E?oc=5",
+      "source": "BigGo Finance",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T23:05:00Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "7278945ef54f4442",
+      "title": "Bitcoin jumps about 6% after Anthropic posts Claude's post-quantum crypto notes",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXI2VmFDXzJqODNYVHVQb1FkeFZKX2FkeXBycnVrQ0tJNDV5U0k0ZDN5SG5PWllJU0NqVWNadUZud0FoWmVDNXFfMF85eWxEWjRUN2d4V1RQQ011cnhvalV0anluWlF1ZlFSQW95OHhfOU0teGNHbXVxM1lmMFQ4TUl4LTVBYXJvNkptbmV1T09LOW1ZMHY4ZVRoMjFQODRheVdWdUQ2dlM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXI2VmFDXzJqODNYVHVQb1FkeFZKX2FkeXBycnVrQ0tJNDV5U0k0ZDN5SG5PWllJU0NqVWNadUZud0FoWmVDNXFfMF85eWxEWjRUN2d4V1RQQ011cnhvalV0anluWlF1ZlFSQW95OHhfOU0teGNHbXVxM1lmMFQ4TUl4LTVBYXJvNkptbmV1T09LOW1ZMHY4ZVRoMjFQODRheVdWdUQ2dlM?oc=5",
+      "source": "Startup Fortune",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T22:58:54Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "20005c38475175da",
+      "title": "Why Silicon Valley heavyweights are revolting against Anthropic and dumping Claude: ‘You can’t trust Dario Amodei or his company’",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWdLRjI0M2xpQWswaWtfSlZCMy1nLW1KYXhDNmVIRlBYOEFKY0VlUU5McGFnakxyVHVUakRvOUprTkxDd3dyb0xWRjZGaTBSMU5YT3BUbkJxZXVDN3RVbWQ2V0RFdW1ZVUxiX0haYUZSX1BSVFVxVWtGcE9reVBpOW40QXdXengxR2t6MGFlYzRyYVpDVzFnMmVvbw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWdLRjI0M2xpQWswaWtfSlZCMy1nLW1KYXhDNmVIRlBYOEFKY0VlUU5McGFnakxyVHVUakRvOUprTkxDd3dyb0xWRjZGaTBSMU5YT3BUbkJxZXVDN3RVbWQ2V0RFdW1ZVUxiX0haYUZSX1BSVFVxVWtGcE9reVBpOW40QXdXengxR2t6MGFlYzRyYVpDVzFnMmVvbw?oc=5",
+      "source": "New York Post",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T22:52:00Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [
+        {
+          "source": "Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2NCVm1UdnJqZGllY1JXMUJsM1piUEUwUlhMamhaWUF1UzBETFpneE5TWnM4NVhFUHNKOHBtRUxfSm1QUnlPY05XOHh6ZmxvdWhRSF9DTmNvb3hZRDV0X2VXZlQ4aVVoVTYzS0dWa0J6WnVTTnpGNFJGblFmcmJGN1JyWUtsb21TY3REYnAtVWFzR0lQaEo0R1J5NzQza2c?oc=5",
+          "title": "Why Silicon Valley heavyweights are revolting against Anthropic and dumping Claude: ‘You can’t trust Dario Amodei or his company’"
+        }
+      ],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "69704f47b1285e38",
+      "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5",
+      "source": "Bitcoin News",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T22:40:03Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "2de3b8608ca85a84",
+      "title": "HubSpot Charges $10 a Meeting. Ours Cost $514. And 10K Took 1,600 Hours to Build: The Agents #020",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUt2Z2wxZjdyWFJZaVY2LWJ0T0JycV9GdGZSb2dJOVg2dTNDRkJrRGg2UlRCNkIyWFlCYXVuZVBIVWxQYmRiUDlsU0xxRjBrcE1IVTk0QmJYdTl3MFJyN3NEUnB4Wm0ya1JOcE42SGx0ckxzb3JHZHZOOVpHVnZiZi01QTRVS1k2ZjZfWDlkLXJmZlZUVjBibkZicHZZRmRkalZlUUlTdVJmWUZJS3hfMHNUYXM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUt2Z2wxZjdyWFJZaVY2LWJ0T0JycV9GdGZSb2dJOVg2dTNDRkJrRGg2UlRCNkIyWFlCYXVuZVBIVWxQYmRiUDlsU0xxRjBrcE1IVTk0QmJYdTl3MFJyN3NEUnB4Wm0ya1JOcE42SGx0ckxzb3JHZHZOOVpHVnZiZi01QTRVS1k2ZjZfWDlkLXJmZlZUVjBibkZicHZZRmRkalZlUUlTdVJmWUZJS3hfMHNUYXM?oc=5",
+      "source": "saastr.com",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T20:51:09Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "e4e87d03088ce314",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "canonical_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-22T20:43:51Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 9,
+      "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "companies": [],
+      "topics": [
+        "ai agents"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "failed",
+        "error": "JSONDecodeError: Expecting property name enclosed in double quotes: line 25 column 3 (char 2979)"
+      }
+    },
+    {
+      "id": "e52e44cafe8d3190",
+      "title": "From API Infrastructure to Customer Engagement: Comparing 5 WhatsApp BSPs",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNG02UE9PNVJJWTYtbE05ZUNic0xzNGJiY05rLVJNWDB5SkFydmdpWHQ4Y1hPLWkyMzVTVy1xemswVzVvUFpZUWpRdlFydTJ5aVFWTGl3Z041TENEaHQzdHhqeXlyMjljMk02QmlGaWNOMDBYUGdVb0JsbWNlSVZ1Ui1uRktlUXBzeVNXT0s5Y1pmbjJGRUk0X0xCQWlFWWRENzlNQ3ZsVUc3V0FqRXVkWVB2V3o2TFlnd2RxZUVmNGYxeE0?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNG02UE9PNVJJWTYtbE05ZUNic0xzNGJiY05rLVJNWDB5SkFydmdpWHQ4Y1hPLWkyMzVTVy1xemswVzVvUFpZUWpRdlFydTJ5aVFWTGl3Z041TENEaHQzdHhqeXlyMjljMk02QmlGaWNOMDBYUGdVb0JsbWNlSVZ1Ui1uRktlUXBzeVNXT0s5Y1pmbjJGRUk0X0xCQWlFWWRENzlNQ3ZsVUc3V0FqRXVkWVB2V3o2TFlnd2RxZUVmNGYxeE0?oc=5",
+      "source": "TMCnet",
+      "source_id": "wati-blog",
+      "via": "Google News: Wati",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T19:24:37Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "whatsapp",
+      "category_label": "WhatsApp Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "whatsapp"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "aeb6ccc70b9b6bc6",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "canonical_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "source_id": "openai-news",
+      "via": null,
+      "credibility": "official",
+      "published_at": "2026-12-22T19:00:00Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The announcement is from OpenAI regarding a global financial services product update without specific geographic restriction.",
+      "priority": "Medium",
+      "priority_score": 13,
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "companies": [
+        "OpenAI"
+      ],
+      "topics": [
+        "Artificial Intelligence",
+        "Financial Services",
+        "B2B Marketing",
+        "Data Analysis"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-23T00:30:47Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "OpenAI News reports the launch of the new ChatGPT for Financial Services, powered by GPT-6.3 Astra. The updated offering includes stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "summary": "OpenAI News announces an update to ChatGPT for Financial Services featuring the new GPT-6.3 Astra model. According to the text, the enhancements focus on financial reasoning capabilities, search functionality, company screening tools, and broader access to financial data. This points to vertical-specific AI advancements tailored for financial workflows.",
+        "why_it_matters": "For B2B marketers operating in financial technology, banking, or wealth management, advanced financial reasoning and screening tools in AI models signal an opportunity to generate more accurate, data-backed content and conduct deeper target-account research. Improved financial search and data handling can streamline the creation of whitepapers, market analyses, and personalized B2B outreach strategies.",
+        "applications": [
+          "Use enhanced financial search and screening tools to research B2B target accounts in the financial sector more efficiently.",
+          "Leverage stronger financial reasoning capabilities to draft technical B2B marketing collateral and thought leadership content.",
+          "Incorporate accurate, up-to-date financial data into automated email campaigns and sales enablement materials."
+        ],
+        "recommendations": [
+          "Explore OpenAI's financial services offering to test its reasoning capabilities against your industry-specific data sets; expected benefit is higher content accuracy; implementation consideration involves data privacy compliance.",
+          "Test company screening tools for B2B segmentation and lead scoring; expected benefit is better identification of high-value prospects; implementation consideration is CRM data compatibility.",
+          "Evaluate the improved search features for competitor intelligence and market research; expected benefit is reduced time spent on manual research; implementation consideration is verifying source attribution."
+        ],
+        "priority_reason": "It highlights a major vertical-specific AI model update that could influence B2B marketing strategies in the financial sector.",
+        "needs_validation": true,
+        "validation_note": "Verify pricing, API availability, and compliance certifications for GPT-6.3 Astra in the full original article before planning enterprise deployment."
+      }
+    },
     {
       "id": "6c04f1d75921f796",
       "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -414,6 +718,61 @@
       }
     },
     {
+      "id": "c0efd3bb69fc754a",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "canonical_url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "source_id": "openai-news",
+      "via": null,
+      "credibility": "official",
+      "published_at": "2026-12-22T12:00:00Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The announcement originates from OpenAI and applies globally to users of their technology.",
+      "priority": "Medium",
+      "priority_score": 11,
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "companies": [
+        "OpenAI"
+      ],
+      "topics": [
+        "AI Safety",
+        "Model Governance",
+        "Risk Management",
+        "OpenAI"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-23T00:31:10Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "OpenAI News reports that OpenAI uses safety cases to determine when to start or pause a training run. The update explains how their teams assess alignment, containment, and monitoring.",
+        "summary": "OpenAI News explains the mechanism of safety cases used by OpenAI to govern the initiation or pausing of AI training runs. Based on the excerpt, the organisation evaluates specific pillars including alignment, containment, and monitoring. This documentation provides insight into how frontier AI models are governed from a safety perspective.",
+        "why_it_matters": "For B2B marketers relying on OpenAI technologies via APIs or enterprise platforms, understanding the vendor's safety and governance framework is critical for compliance and risk management. Changes in training pauses or safety alignment directly impact product reliability, feature rollouts, and the stability of AI-driven marketing automation tools.",
+        "applications": [
+          "Review enterprise AI usage policies to align with updated vendor safety standards",
+          "Assess potential disruptions in AI-driven content generation or analytics tool roadmaps caused by training pauses",
+          "Incorporate AI safety and vendor risk assessments into marketing technology procurement processes"
+        ],
+        "recommendations": [
+          "Explore OpenAI's full safety case documentation to understand model governance, tool type: vendor documentation, likely benefit: better risk forecasting for AI integration, implementation considerations: technical review required.",
+          "Audit current generative AI dependencies in campaign workflows, tool type: workflow audit, likely benefit: identification of single points of failure, implementation considerations: cross-functional alignment.",
+          "Monitor enterprise service-level agreements for API stability, tool type: vendor management, likely benefit: minimized campaign disruption, implementation considerations: ongoing contract review."
+        ],
+        "priority_reason": "While important for risk management and understanding AI development lifecycles, the excerpt does not announce an immediate platform or pricing change for B2B marketers.",
+        "needs_validation": true,
+        "validation_note": "Read the full OpenAI article to check for specific metrics, frameworks, or timelines affecting enterprise API users and marketers."
+      }
+    },
+    {
       "id": "aabe00b7a742adb9",
       "title": "Agentic AI, MarTech & CX Summit News, Insights & Timeline",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa2JIMk9YRW51WGpiV3BwMUdoc0dxOTc1NDJqcDVBYldCU1hIbEpfWkhkQWEtck02VWNQUlRmODV3Qk1VRHNleHB1YmZTUXJDY0RUbGQzWGhTQW5qUVp1MnhSbWNNV0h0VzBLaXB5T0dIM2h4R1cxQ2w3THBMRC14VEFLQVlmeWRVWFE?oc=5",
@@ -469,6 +828,37 @@
       ],
       "also_covered_by": [],
       "url_check": "restricted",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "482a78c584c12a08",
+      "title": "Agentic AI — Company Profile, News & AI Insights",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2RlVfRHZQZFZZQ09EeUZCbDZqMVhQNnFyZWVVaEJWeWZUUEs0QlZ2UEloLWtpbi0xVkFtakhEVjRkT0Nwd1FqdnhQd2pXeVRnR3lUbmY1aHBic21jZTNyalBtZjdSamc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2RlVfRHZQZFZZQ09EeUZCbDZqMVhQNnFyZWVVaEJWeWZUUEs0QlZ2UEloLWtpbi0xVkFtakhEVjRkT0Nwd1FqdnhQd2pXeVRnR3lUbmY1aHBic21jZTNyalBtZjdSamc?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-exchange4media",
+      "via": "Google News: exchange4media",
+      "credibility": "aggregator",
+      "published_at": "2026-12-22T11:35:28Z",
+      "collected_at": "2026-12-23T00:30:32Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "agentic",
+        "agentic ai"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
       "analysis": {
@@ -1566,7 +1956,13 @@
       "topics": [
         "saas"
       ],
-      "also_covered_by": [],
+      "also_covered_by": [
+        {
+          "source": "Milwaukee Journal Sentinel",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSjhPNEVtY2l6ZmVOb2FPejYxTnB4YU5WN1JTODBzTk5KMmhlRzR4STVjWkZkWjMwR0xvb3pTSEw2b2hVdFU5ODhqazdPY3JPejVUMnpJSDhwZ29kSHFTTUJ1SVhDaG5iNWhIY2FibHVXNVFFbkJrRzc0MElubmF5cWRqSkIxelB5RkYwY2JIdUotUVJfR1psa2p4c19IcFhHZUJPLXQzajNieWVfdDRoVm5nRmVQcDkzMGNhd1d6VzUxbEJEbEdsbjduVllNM3dG?oc=5",
+          "title": "A New Indian Sales SaaS Platform with Tremendous Capabilities and Global Ambitions"
+        }
+      ],
       "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
@@ -4219,519 +4615,6 @@
         "priority_reason": "It provides a timely cautionary case study on autonomous agent drift and safeguard overrides that is relevant to B2B teams scaling marketing automation.",
         "needs_validation": false,
         "validation_note": ""
-      }
-    },
-    {
-      "id": "f49c1270ba8d0cb8",
-      "title": "Rs 92.5 crore siphoned off from Bank of Maharashtra in a cyberattack",
-      "url": "https://www.medianama.com/2026/12/223-bank-of-maharashtra-cyberattack/",
-      "canonical_url": "https://medianama.com/2026/12/223-bank-of-maharashtra-cyberattack",
-      "source": "MediaNama",
-      "source_id": "medianama",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-21T06:59:56Z",
-      "collected_at": "2026-12-21T08:30:35Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "India",
-      "region_reason": "The development focuses on Indian banks, regulatory filings with the National Stock Exchange of India, and domestic cyber incidents reported by Indian police and agencies.",
-      "priority": "High",
-      "priority_score": 6,
-      "excerpt": "The Bank of Maharashtra (BoM), a central government-owned bank, experienced a security breach in its OTP system, resulting in the theft of approximately Rs 92.5 crore through its corporate payments system over four days, from December 14 to 17, according to Pune Police as reported by the Indian…",
-      "companies": [
-        "Bank of Maharashtra",
-        "Board of Control for Cricket in India",
-        "Bank of Baroda",
-        "State Bank of India",
-        "Central Bank of India",
-        "Bank of India",
-        "PayU",
-        "MoEngage"
-      ],
-      "topics": [
-        "cybersecurity",
-        "banking",
-        "fraud",
-        "payment systems",
-        "data breach"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-21T08:31:33Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "MediaNama reports that the Bank of Maharashtra (BoM) suffered a security breach in its OTP system, leading to the theft of approximately Rs 92.5 crore via its corporate payments system between December 14 and 17. The BoM disclosed the cyber security incident to the National Stock Exchange under SEBI regulations on December 19, stating preliminarily that operations and business continuity would not be materially impacted. The text also notes related cyber incidents and data breaches across other Indian public-sector banks, fintechs, and NBFCs, including mentions of Bank of Baroda, State Bank of India, PayU, and RazorPay.",
-        "summary": "MediaNama reports that the Bank of Maharashtra experienced an OTP system breach resulting in the theft of Rs 92.5 crore over four days through its corporate payments system. The incident is part of a broader wave of cybersecurity challenges affecting Indian financial institutions and fintechs, including unauthorized transfers, cloud server attacks, and potential AI-driven threats. While affected institutions often report minimal material impact on business continuity, these widespread incidents underscore growing vulnerabilities in financial and third-party cloud infrastructure. As B2B marketers and enterprises rely heavily on integrated payment gateways and automated platforms, such security lapses highlight the critical need for rigorous vendor risk management. Our interpretation is that these recurring infrastructure vulnerabilities could prompt stricter regulatory oversight on data handling and transaction verification across the Indian digital ecosystem.",
-        "why_it_matters": "For B2B marketers operating in India, the rise in cyberattacks across payment gateways, SaaS providers, and banking infrastructure introduces severe risks regarding data integrity, customer trust, and transaction security. Compromised customer records or payment systems can abruptly disrupt campaign workflows, damage brand reputation, and erode the trust required to convert high-value B2B leads. Marketing operations teams relying on integrated cloud tools and automated payment systems must account for potential platform downtime or security audits. Furthermore, heightened scrutiny on data handling may affect how lead generation platforms collect, store, and process buyer data.",
-        "applications": [
-          "Audit all third-party marketing technology and payment vendors for compliance and robust security protocols",
-          "Review internal access controls and credential management for CRM, email automation, and WhatsApp marketing platforms",
-          "Establish clear protocols for communicating with enterprise clients in the event of any integrated platform security incident",
-          "Monitor data collection practices to ensure alignment with tightening Indian data security and privacy expectations"
-        ],
-        "recommendations": [
-          "Explore enterprise-grade vendor security assessments; tool type: Vendor Risk Management software; benefit: identifies vulnerabilities in integrated marketing stacks; consideration: requires cross-functional coordination with IT and legal teams.",
-          "Test multi-factor authentication and role-based access controls across all marketing and CRM tools; tool type: Identity and Access Management platforms; benefit: reduces risk of credential theft; consideration: may temporarily impact user onboarding speed.",
-          "Review all API integrations connecting lead generation forms to payment gateways and CRMs; tool type: API Security monitoring tools; benefit: prevents data leaks or unauthorized transaction flows; consideration: technical resources needed for remediation.",
-          "Audit cloud infrastructure hosting marketing landing pages and automation workflows; tool type: Cloud Security Posture Management; benefit: uncovers misconfigurations exploited by attackers; consideration: continuous monitoring costs."
-        ],
-        "priority_reason": "Widespread cyber incidents affecting major Indian banks and payment gateways directly impact operational continuity, security standards, and trust across B2B marketing and payment ecosystems.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "02078c61156cd5ef",
-      "title": "Anthropic Says Next Claude Opus Will Block LLM Pretraining Help, Even on Tiny Models",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcExzcHFTc2k3Z2J6RHRBWkJCUnRlaEZBMGlzLXdCY2Z6QTR2OG1BYzFBQWd6Q1N6aGNpSlk0VDJqX25La1BtWDlzTXZ2V1ViS2Q0MGNhMWhnWWNrVTdlRXFuX3NHVlgzR0xaVk5LS3JXelFEN09EcDJWM3pNdXVFWEFxaVUyWi1yRjhveVVRSU1DUnZiX1lmSmhpaUtHSWxaVDVFY1A1UmRjaHE5Wk5WS3FJY21KWWtrM2lrRG9pN2UxRG5YNHAwcUFBUElXc0k2?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcExzcHFTc2k3Z2J6RHRBWkJCUnRlaEZBMGlzLXdCY2Z6QTR2OG1BYzFBQWd6Q1N6aGNpSlk0VDJqX25La1BtWDlzTXZ2V1ViS2Q0MGNhMWhnWWNrVTdlRXFuX3NHVlgzR0xaVk5LS3JXelFEN09EcDJWM3pNdXVFWEFxaVUyWi1yRjhveVVRSU1DUnZiX1lmSmhpaUtHSWxaVDVFY1A1UmRjaHE5Wk5WS3FJY21KWWtrM2lrRG9pN2UxRG5YNHAwcUFBUElXc0k2?oc=5",
-      "source": "Tech Times",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-21T06:50:43Z",
-      "collected_at": "2026-12-21T08:30:35Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude",
-        "llm"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "eaec6f9d0baf91fc",
-      "title": "upGrad invests Rs 38 Cr in medical AI startup Lymph Labs",
-      "url": "https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs",
-      "canonical_url": "https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-21T06:27:32Z",
-      "collected_at": "2026-12-21T08:30:35Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The development involves Indian companies (upGrad and Lymph Labs), targets Indian doctors, and references the Indian healthcare market and government policies.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "Online higher-education company upGrad has invested $4 million (about Rs 38 crore) in New Delhi-based medical AI startup Lymph Labs. This is upGrad’s first venture investment and its first in healthcare, according to co-founder and chairperson Ronnie Screwvala . No other investor or financial terms…",
-      "companies": [
-        "upGrad",
-        "Lymph Labs",
-        "Aignosis",
-        "CureBay"
-      ],
-      "topics": [
-        "Vertical AI",
-        "Venture Investment",
-        "Healthcare Tech",
-        "B2B Community Growth",
-        "India Market"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-21T08:31:43Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that online higher-education company upGrad has invested $4 million (approximately Rs 38 crore) in New Delhi-based medical AI startup Lymph Labs. Lymph Labs is building a medical evidence platform for Indian doctors that answers clinical questions using peer-reviewed research, clinical trials, and Indian treatment guidelines. According to Lymph Labs, its pilots have attracted about 3,700 registered doctors and 1,150 daily active users, with a nationwide launch planned for early 2027.",
-        "summary": "Online higher education company upGrad has made its first-ever venture and healthcare investment by injecting $4 million (Rs 38 crore) into medical AI startup Lymph Labs. Lymph Labs develops a medical evidence platform for Indian doctors, leveraging proprietary retrieval systems to answer clinical queries using research and Indian treatment guidelines. The startup achieved organic traction during its pilots, accumulating 3,700 registered users and planning a full national rollout in early 2027. (Interpretation: This investment signals upGrad's strategic diversification into professional niche software and specialized vertical AI markets beyond traditional education.)",
-        "why_it_matters": "For B2B marketers operating in India, the rise of specialized vertical AI platforms like Lymph Labs highlights the expanding ecosystem of niche professional audiences. Marketers targeting medical professionals will need to adapt to platforms powered by advanced retrieval systems and domain-specific knowledge bases, where traditional broad-scale paid acquisition may be less effective than community-led product development. Furthermore, upGrad's investment demonstrates how edtech and consumer tech firms are diversifying into B2B SaaS and professional utility tools, opening new avenues for strategic partnerships and targeted B2B distribution.",
-        "applications": [
-          "Evaluate specialized vertical AI platforms in India as emerging channels for niche B2B professional targeting and thought leadership placement.",
-          "Study Lymph Labs' organic adoption model (leveraging user co-creation and zero paid marketing) to refine community-led growth strategies for professional services.",
-          "Monitor the intersection of edtech diversification and B2B SaaS investments to identify potential co-marketing or integration opportunities.",
-          "Incorporate domain-specific retrieval-augmented generation (RAG) concepts into B2B content marketing and customer support automation strategies."
-        ],
-        "recommendations": [
-          "Explore niche vertical communities: Identify and map specialized professional networks in India where niche B2B audiences congregate, using Lymph Labs' clinician-focused model as a benchmark.",
-          "Test community-led product feedback loops: Involve target users directly in product or campaign development to drive organic engagement instead of relying solely on paid acquisition.",
-          "Review B2B partnership strategies: Assess whether adjacent sector giants like edtech firms expanding into software are viable partners for joint distribution or co-branded campaigns.",
-          "Audit technical content distribution: Ensure technical B2B offerings utilize advanced indexing and retrieval frameworks to accurately address complex user queries."
-        ],
-        "priority_reason": "It illustrates significant funding and strategic diversification in India's vertical AI sector, offering valuable insights for B2B marketers targeting niche professional segments.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "03d9a78c49ef6965",
-      "title": "Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors",
-      "url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
-      "canonical_url": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-21T06:06:19Z",
-      "collected_at": "2026-12-21T08:30:35Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The funding event, target users (Indian doctors), and investor are all based in India.",
-      "priority": "Medium",
-      "priority_score": 8,
-      "excerpt": "AI startup Lymph Labs has raised ₹38 Cr (about $4.1 Mn) from edtech major upGrad to build a platform that helps doctors find relevant medical research and treatment guidelines. The startup will use the capital to expand its engineering and clinical teams, strengthen its computing infrastructure…",
-      "companies": [
-        "Lymph Labs",
-        "upGrad"
-      ],
-      "topics": [
-        "AI",
-        "funding",
-        "healthcare",
-        "WhatsApp automation",
-        "edtech"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-21T08:31:55Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that AI startup Lymph Labs has raised ₹38 Cr (around $4.1 Mn) from edtech major upGrad to build a platform that helps doctors find relevant medical research and treatment guidelines. The startup, founded in September 2025 by Deepak Singh, Aryan Dua, Dr Soorya V K, and Dr Srividhul Kada, plans to use the capital to expand engineering and clinical teams, strengthen computing infrastructure, and develop proprietary AI models ahead of a public launch in early 2027. Lymph Labs has previously run early pilots across web and WhatsApp, attracting approximately 3,700 registered doctors and 1,150 daily users.",
-        "summary": "Lymph Labs has secured ₹38 Cr in funding from upGrad to develop an AI-powered platform designed to help Indian doctors quickly access medical research and treatment guidelines during consultations. The platform allows verified physicians to query clinical information in plain language, receiving sourced answers linked to peer-reviewed journals and Indian guidelines. According to reported facts, the startup leverages web and WhatsApp channels for distribution, which has already driven organic adoption among thousands of daily users. For investor upGrad, this transaction represents its first venture investment and marks a strategic move beyond traditional education into healthcare technology.",
-        "why_it_matters": "For B2B marketers operating in the healthcare and health-tech sectors, this development highlights the growing viability of WhatsApp as a primary distribution and engagement channel for professional audiences in India. The organic traction achieved by Lymph Labs via messaging demonstrates that highly specialised professionals can be effectively engaged through conversational interfaces. Furthermore, the partnership shows how traditional edtech players are expanding into vertical software and AI infrastructure, altering the landscape of professional ecosystem partnerships.",
-        "applications": [
-          "Exploring WhatsApp-based conversational interfaces for professional B2B lead generation and user onboarding in niche industries",
-          "Analysing how vertical AI startups build organic, community-led growth among regulated professionals without paid marketing",
-          "Evaluating potential partnership opportunities with horizontal platforms like upGrad that are diversifying into specialized software investments",
-          "Assessing content distribution strategies that rely on verifiable sources and direct citations to build trust with professional buyers"
-        ],
-        "recommendations": [
-          "Explore WhatsApp Business API capabilities for delivering text-based micro-services or automated queries to professional target audiences, with the likely benefit of high daily engagement.",
-          "Test organic community-building tactics within specialized professional networks instead of relying strictly on paid acquisition, monitoring cost-per-acquisition efficiency.",
-          "Evaluate alignment with emerging corporate venture capital arms in India that are expanding beyond their core sectors into vertical B2B technology.",
-          "Review attribution and citation models in content marketing to ensure high-intent B2B buyers can easily verify claims and underlying data sources."
-        ],
-        "priority_reason": "It highlights an important funding round and channel strategy (WhatsApp usage for professionals) in the Indian market, though it is not a direct operational change for standard B2B campaigns.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "161319e6b534ba7a",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "canonical_url": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI News",
-      "source_id": "openai-news",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-21T06:00:00Z",
-      "collected_at": "2026-12-21T18:04:46Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The announcement originates from OpenAI without any specific geographic restriction or focus on the Indian market.",
-      "priority": "Low",
-      "priority_score": 11,
-      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "companies": [
-        "OpenAI"
-      ],
-      "topics": [
-        "AI",
-        "GPT-Ada",
-        "Predictive Modelling",
-        "Artificial Intelligence"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-flash-lite-latest",
-        "provider": "gemini",
-        "generated_at": "2026-12-21T18:10:04Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "OpenAI News reports in two preprints that physicists described how GPT-Ada helped them model an accelerating universe. The text also states that the tool helped physicists move closer to simulating the Standard Model in real time.",
-        "summary": "OpenAI News reports that physicists utilised GPT-Ada, as detailed in two preprints, to assist in modelling an accelerating universe and progressing toward real-time simulation of the Standard Model. While this development is firmly rooted in advanced theoretical physics rather than commercial marketing, it highlights the expanding capability of specialised AI models to solve complex, multi-variable systems. For marketing operations, observing how domain-specific AI models tackle intricate computational tasks provides a useful benchmark for the trajectory of advanced analytical tools. Ultimately, the leap from physical modelling to marketing analytics remains distant, but the underlying computational reasoning power continues to advance.",
-        "why_it_matters": "While this specific application is tailored to physics, the underlying advancement of models like GPT-Ada signals a broader trend toward AI capable of handling highly complex, multi-variable predictive modelling. For B2B marketing analysts and operations professionals, more advanced domain-specific reasoning engines could eventually improve predictive lead scoring, attribution modelling, and complex pipeline forecasting. However, this development has no immediate impact on day-to-day CRM management, email campaigns, or WhatsApp automation.",
-        "applications": [
-          "Monitor advanced OpenAI model releases for enterprise-grade predictive analytics features that may trickle down to marketing clouds.",
-          "Evaluate whether complex multi-variable reasoning capabilities can eventually improve B2B customer lifetime value prediction models.",
-          "Keep abreast of how academic AI breakthroughs transition into commercial analytical applications for enterprise tech stacks."
-        ],
-        "recommendations": [
-          "Explore advanced predictive analytics tool types to understand current baseline capabilities for multi-variable lead scoring.",
-          "Test machine learning models in your current analytics stack to identify limitations in forecasting complex B2B buyer journeys.",
-          "Monitor OpenAI enterprise updates for announcements regarding specialised reasoning models suited for business intelligence.",
-          "Maintain focus on standard marketing automation and CRM infrastructure rather than altering current tech stacks based on scientific AI use cases."
-        ],
-        "priority_reason": "The development pertains to theoretical physics research rather than practical B2B marketing operations or martech features.",
-        "needs_validation": true,
-        "validation_note": "Verify the full preprints and technical specifications of GPT-Ada to confirm if enterprise or commercial marketing applications are planned."
-      }
-    },
-    {
-      "id": "45dfc693182375ef",
-      "title": "Satya Nadella warns of a permanent ‘AI tax’ on businesses, proposes cybersecurity reset",
-      "url": "https://yourstory.com/2026/12/satya-nadella-warns-permanent-ai-tax-on-businesses-proposes-cybersecurity-reset",
-      "canonical_url": "https://yourstory.com/2026/12/satya-nadella-warns-permanent-ai-tax-on-businesses-proposes-cybersecurity-reset",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-21T05:59:15Z",
-      "collected_at": "2026-12-21T08:30:35Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The text directly discusses the implications for India's financial services ecosystem and CERT-In's cybersecurity drills involving Indian organizations.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "Microsoft Chairman and CEO Satya Nadella has warned that advances in artificial intelligence (AI) could impose a permanent cybersecurity tax on businesses, forcing them to spend more simply to maintain existing levels of security. In a LinkedIn post , Nadella acknowledged the frustration expressed…",
-      "companies": [
-        "Microsoft",
-        "JPMorgan Chase",
-        "Google",
-        "CERT-In"
-      ],
-      "topics": [
-        "cybersecurity",
-        "artificial intelligence",
-        "enterprise security",
-        "compliance"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-21T08:32:08Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that Microsoft Chairman and CEO Satya Nadella warned that AI advances could impose a permanent cybersecurity tax on businesses, forcing higher spending to maintain security. Nadella proposed a three-part cybersecurity reset, including early AI access for trusted defenders, industry standards for lower-cost multi-model defences tied to computing expenses, and a redesign of digital infrastructure. The article also notes that CERT-In recently conducted a cybersecurity drill targeting BFSI sector preparedness against AI-driven threats in India.",
-        "summary": "Microsoft CEO Satya Nadella highlighted that generative AI is lowering the barrier for sophisticated cyberattacks and shortening vulnerability response windows from days to minutes, citing rising vulnerability metrics from a Google Threat Intelligence Group report. In response, Nadella outlined a three-pronged reset focusing on defender access, cost-effective AI models for security, and resilient digital infrastructure redesign. This issue has direct resonance in India, where regulatory bodies like CERT-In are actively running drills for the BFSI sector to combat AI-assisted threats. B2B marketers operating infrastructure or handling sensitive customer data must factor in escalating security overheads and platform compliance costs.",
-        "why_it_matters": "As cybersecurity overheads increase due to AI-driven threats, enterprise software and security budgets will face upward pressure, potentially squeezing marketing technology allocations. B2B organizations managing customer data, CRM infrastructure, and messaging automation must ensure their vendors adhere to rigorous security standards. Furthermore, shifts in AI pricing models advocated by industry leaders could eventually alter how enterprises procure and deploy marketing AI solutions.",
-        "applications": [
-          "Audit existing martech stacks and CRM vendors for robust security certifications and infrastructure resilience",
-          "Monitor enterprise IT budget shifts that might reallocate funds away from discretionary marketing tools toward cybersecurity",
-          "Incorporate data security and privacy compliance more prominently in B2B value propositions when selling to security-conscious buyers",
-          "Review internal workflows for WhatsApp and email automation to ensure compliance with tightening data protection and threat mitigation standards"
-        ],
-        "recommendations": [
-          "Explore vendor security postures during procurement",
-          "Security assessment frameworks and vendor risk management tools",
-          "Mitigate data breach risks and ensure enterprise buyer trust",
-          "Collaborate closely with internal IT and security teams to vet all new marketing automation integrations"
-        ],
-        "priority_reason": "It addresses foundational macroeconomic and security trends affecting enterprise software budgets, though it does not mandate an immediate tactical marketing change.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "27b34c1ef44ae963",
-      "title": "Anthropic Wants To Control Who Builds AI With Claude — And Is Using It To Build Its Own Software Empire",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFVhMUVqaWV4THhjM0diZFFRU1RGWFk2c1JBRXRoWDVqNFY3R0t0V1dsdDh2YmZoQ3o1SVg4SjVSZUNDLWM3VzVjTDJvS0FVOGFUTXdPQTN5UnFoTmhCRFJhUzFIWHBMVERNbV9fMzUyZTNJa1ZjOTlZNERLeDdlTHlJaWtxaUk3RXNLQWgxZlVwS0xUcHlucXFLcnY5UTRORzFleWtLcm5tOEZFeDZGTFpaM2dVUDQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFVhMUVqaWV4THhjM0diZFFRU1RGWFk2c1JBRXRoWDVqNFY3R0t0V1dsdDh2YmZoQ3o1SVg4SjVSZUNDLWM3VzVjTDJvS0FVOGFUTXdPQTN5UnFoTmhCRFJhUzFIWHBMVERNbV9fMzUyZTNJa1ZjOTlZNERLeDdlTHlJaWtxaUk3RXNLQWgxZlVwS0xUcHlucXFLcnY5UTRORzFleWtLcm5tOEZFeDZGTFpaM2dVUDQ?oc=5",
-      "source": "Stocktwits",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-21T05:56:56Z",
-      "collected_at": "2026-12-21T06:00:27Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "360a988b10791e89",
-      "title": "From IPO slump to $2 trillion: Anthropic's wild ride on Wall Street",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zTldXWGIzVEkxbUZRTG9wVlpvSlp0YkJyNjdwODJRQ25WMXU1WHZwdFVfd2xMUVhJQ21yOG5VMDVUbzV1Rjlta0V6V0l3WjM5QjV3eG1yOWJoajlYRmlscDNn?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zTldXWGIzVEkxbUZRTG9wVlpvSlp0YkJyNjdwODJRQ25WMXU1WHZwdFVfd2xMUVhJQ21yOG5VMDVUbzV1Rjlta0V6V0l3WjM5QjV3eG1yOWJoajlYRmlscDNn?oc=5",
-      "source": "Ynetnews",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-21T05:51:50Z",
-      "collected_at": "2026-12-21T06:00:27Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "8b001f1efe38e3be",
-      "title": "Claude to Block Research on Building AI... What Is Anthropic Concerned About?",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONGFMMjlDQjM0MFE0QktJMHZnZzNfUkJzZ2o1Ynp0N2VHX2I2bFhYeThRZXBGTVRiT3dEcDV3cGtVQUltRnJKc01NZFM1Mmo0d2s5V0dwS3pZVm9BODlpV1JLNXpxWkhZOS15VjNlUnBjVG9mUTVKSkJKNjk0MWtFTFlmX0tSODdZRU53MEluRmx2Wk52RF9CbmlCZ3FDb0FCdEstbkRRZnZwVE9senEybUNFQjMxRUU?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONGFMMjlDQjM0MFE0QktJMHZnZzNfUkJzZ2o1Ynp0N2VHX2I2bFhYeThRZXBGTVRiT3dEcDV3cGtVQUltRnJKc01NZFM1Mmo0d2s5V0dwS3pZVm9BODlpV1JLNXpxWkhZOS15VjNlUnBjVG9mUTVKSkJKNjk0MWtFTFlmX0tSODdZRU53MEluRmx2Wk52RF9CbmlCZ3FDb0FCdEstbkRRZnZwVE9senEybUNFQjMxRUU?oc=5",
-      "source": "Inven Global",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-21T05:50:57Z",
-      "collected_at": "2026-12-21T06:00:27Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "5340c3c6d1b5cc10",
-      "title": "Open-Source Community Strikes Back at Anthropic with Unprecedented Restrictions Targeting Claude",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZlA5cGVxS21zZTUxUXpLZUIwTGtpUnBoeVZfazFURFhBTWlDRE5telNXLXVOeU9YUEVuMTJqOXJURVYxSTBDV3h5SmwxQnpMVS05WXB2UklNUWNTLVZrZHU4UXhIamRHWEZMS1c0dkJENUFCaV9pc3NBZThnd0MyVFExYUNEbldlMkQ1TlFkZW9BcFdqZkJueU9GRjQ3TUdjeFE4R0NITHlMcjNFSmlBbmcwZW85SWp4aVlxOWhKNnJKR2ZrWW5PaFdmQUNocElxZktSNndaeDhTd0lRbUUzcmNZRdIB6AFBVV95cUxONlEwYTdwT3dhSHFXdEdMdUl4aTJ5U0w3Q2E3YlRYdmxvbzVhY2xNbTJiYXFjN0dlVWhpZ2ZqLWVOcmRZZE5HS2xYU1U1V1NwbEx4WGJZZW5YYUE5M0xnRndrNEQyeU4zSjdHLXZRLUtKckNCem15VkJWZ2F4ZC1FRXFfemg3S0xmTjdDbTZpa0dPVmhxQXg1VVFBNmhEUy1vTWJxMXJGOXE3THFBazdPaWZWYUJGUzEtbWpEdzRDNDhSU0lvUGZJZXV3THdzUHRqcVJLdTlIdVRqSmFTQVhiYVVNNzliOS1m?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZlA5cGVxS21zZTUxUXpLZUIwTGtpUnBoeVZfazFURFhBTWlDRE5telNXLXVOeU9YUEVuMTJqOXJURVYxSTBDV3h5SmwxQnpMVS05WXB2UklNUWNTLVZrZHU4UXhIamRHWEZMS1c0dkJENUFCaV9pc3NBZThnd0MyVFExYUNEbldlMkQ1TlFkZW9BcFdqZkJueU9GRjQ3TUdjeFE4R0NITHlMcjNFSmlBbmcwZW85SWp4aVlxOWhKNnJKR2ZrWW5PaFdmQUNocElxZktSNndaeDhTd0lRbUUzcmNZRdIB6AFBVV95cUxONlEwYTdwT3dhSHFXdEdMdUl4aTJ5U0w3Q2E3YlRYdmxvbzVhY2xNbTJiYXFjN0dlVWhpZ2ZqLWVOcmRZZE5HS2xYU1U1V1NwbEx4WGJZZW5YYUE5M0xnRndrNEQyeU4zSjdHLXZRLUtKckNCem15VkJWZ2F4ZC1FRXFfemg3S0xmTjdDbTZpa0dPVmhxQXg1VVFBNmhEUy1vTWJxMXJGOXE3THFBazdPaWZWYUJGUzEtbWpEdzRDNDhSU0lvUGZJZXV3THdzUHRqcVJLdTlIdVRqSmFTQVhiYVVNNzliOS1m?oc=5",
-      "source": "Tasnim",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-21T05:44:04Z",
-      "collected_at": "2026-12-21T06:00:27Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "f63c4d8b71c53fa6",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "canonical_url": "https://openai.com/index/next-generation-game-development",
-      "source": "OpenAI News",
-      "source_id": "openai-news",
-      "via": null,
-      "credibility": "official",
-      "published_at": "2026-12-21T05:44:00Z",
-      "collected_at": "2026-12-21T18:04:46Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The announcement originates from OpenAI globally without any specific restriction or focus on the Indian market.",
-      "priority": "Low",
-      "priority_score": 9,
-      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "companies": [
-        "OpenAI"
-      ],
-      "topics": [
-        "Generative AI",
-        "Productivity",
-        "Prototyping",
-        "Game Development"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-21T18:10:18Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "OpenAI News reports that OpenAI used a model called GPT-Ada to build two games within a two-week timeframe. The publisher states they adapted the existing project CRITTERZ in collaboration with filmmakers and built a second game, Bite Size Town, entirely from scratch.",
-        "summary": "OpenAI News reports the successful creation of two games, CRITTERZ and Bite Size Town, developed in just two weeks using an OpenAI model designated as GPT-Ada. While the source text is extremely brief, this demonstrates the capability of advanced generative models to accelerate software and content production timelines dramatically. This suggests a future where rapid prototyping and content generation across digital media, including interactive marketing assets, could become significantly faster and less resource-intensive.",
-        "why_it_matters": "Rapid prototyping capabilities using specialized AI models can drastically reduce the time and cost required to produce interactive marketing assets, gamified lead magnets, or customized campaign experiences. For B2B marketing operations, accelerated development cycles mean teams can test novel audience engagement formats and interactive calculators much faster than with traditional coding resources.",
-        "applications": [
-          "Develop interactive gamified lead magnets or assessment tools rapidly to capture prospect data.",
-          "Prototyping custom web applications or microsites for high-value B2B account-based marketing (ABM) campaigns.",
-          "Streamlining the creation of interactive product demos and visual scenario planners for sales enablement.",
-          "Exploring generative AI tools to assist non-technical marketing operations staff in building simple utility applications."
-        ],
-        "recommendations": [
-          "Explore upcoming generative AI coding and prototyping tools to assess their potential for reducing marketing asset development timelines.",
-          "Test simple AI-generated interactive components for upcoming email campaigns or landing pages to measure engagement impact.",
-          "Review current technical bottlenecks in deploying custom interactive marketing tools and evaluate whether AI-assisted development can bridge skill gaps.",
-          "Monitor OpenAI announcements regarding the wider availability or commercial applications of specialized models like GPT-Ada."
-        ],
-        "priority_reason": "The feed text is an extremely brief teaser about game development rather than a direct B2B marketing platform update, making its immediate operational impact low until further details emerge.",
-        "needs_validation": true,
-        "validation_note": "Verify the full OpenAI article to understand what GPT-Ada is, its accessibility for commercial use, and whether these capabilities extend to web and marketing development tools."
       }
     }
   ]
