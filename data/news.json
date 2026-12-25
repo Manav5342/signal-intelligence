@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-25T06:46:18Z",
-    "last_successful_update": "2026-12-25T06:46:18Z",
+    "generated_at": "2026-12-25T08:34:12Z",
+    "last_successful_update": "2026-12-25T08:34:12Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,15 +18,15 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-25T06:42:53Z",
-      "finished_at": "2026-12-25T06:46:18Z",
+      "started_at": "2026-12-25T08:30:36Z",
+      "finished_at": "2026-12-25T08:34:12Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
-      "sources_ok": 30,
-      "sources_failed": 2,
+      "sources_ok": 31,
+      "sources_failed": 1,
       "new_articles": 59,
-      "skipped_stale": 607,
+      "skipped_stale": 706,
       "skipped_irrelevant": 197,
       "invalid_urls": 0,
       "duplicates_merged": 1,
@@ -35,8 +35,7 @@
       "ai_rate_limited": false,
       "archived_out": 59,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
-        "source:gnews-whatsapp-india: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22WhatsApp+Business%22+OR+%22WhatsApp+marketing%22+India&hl=en-IN&gl=IN&ceid=IN:en"
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
       ]
     },
     "ai_enabled": true,
@@ -44,6 +43,36 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "6e89ad04dc35dac4",
+      "title": "Is HubSpot (HUBS) A Bargain Following Profit Growth And Slower Revenue Guidance?",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU2xhOGFFdEpJemNRdmRmcHMxLWN5TmFLNVZiVVVOMkszRXBmaTduVGdsQ3pfSGptYUk5WU9XTndzWXloUVlBSjFUOExvSGN4Zk5Jd0NHbWQ4clNpVWdSLWxuaDZnaTJlY0Npd1VZSFRaQ2J2dFphZ3NBMmg1ZExXaUFHY1NjVlc0bW1EREJyV05Ec0g1b0Vjc1lpaFMtaTdiUzRGV2lfSVNZTEh2WjFSVFNIN2FtaVNsdW1xdWFuRzI3Z9IBxwFBVV95cUxPZXpIbUJBMDd3Rk5nS0wwZExRX0NqWVdqRWpBNE56M2Q3bHFSLWxIZXAtaU8yQlpYOTFxSFZDLWdYTDdxY2F1bHVHRC1SdU5UYVJkUV9qZ0pXRXhURUZ5a0JOTkhFWkVoZnpIWnRlbGY0ZXotMGNNWEJvR0VCSTJvMlV0b1doamx5b1lNb1FuQlVhdUF5dlNjQmQyaXZ4WnJqUjZqbUtjb2JlMTdnMkpIQTNFa2JMSy1IZXRuQzBJQkViNHMxam5r?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU2xhOGFFdEpJemNRdmRmcHMxLWN5TmFLNVZiVVVOMkszRXBmaTduVGdsQ3pfSGptYUk5WU9XTndzWXloUVlBSjFUOExvSGN4Zk5Jd0NHbWQ4clNpVWdSLWxuaDZnaTJlY0Npd1VZSFRaQ2J2dFphZ3NBMmg1ZExXaUFHY1NjVlc0bW1EREJyV05Ec0g1b0Vjc1lpaFMtaTdiUzRGV2lfSVNZTEh2WjFSVFNIN2FtaVNsdW1xdWFuRzI3Z9IBxwFBVV95cUxPZXpIbUJBMDd3Rk5nS0wwZExRX0NqWVdqRWpBNE56M2Q3bHFSLWxIZXAtaU8yQlpYOTFxSFZDLWdYTDdxY2F1bHVHRC1SdU5UYVJkUV9qZ0pXRXhURUZ5a0JOTkhFWkVoZnpIWnRlbGY0ZXotMGNNWEJvR0VCSTJvMlV0b1doamx5b1lNb1FuQlVhdUF5dlNjQmQyaXZ4WnJqUjZqbUtjb2JlMTdnMkpIQTNFa2JMSy1IZXRuQzBJQkViNHMxam5r?oc=5",
+      "source": "Simply Wall St",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-25T07:11:35Z",
+      "collected_at": "2026-12-25T08:30:36Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "ea6d0fecd0b9680d",
       "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
@@ -840,6 +869,99 @@
       }
     },
     {
+      "id": "b6ce266e974c2a64",
+      "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWGo2LVJCdXpKaUhGbUI0dnhIYkZXSlVMbU5VOUx1ZTd6YUZINVhEZ19YWGd4Q1lBVVZTRVRTd0RGVTdpS2FyZTZ6bVRNLWpmR3pZN1NLZEdTbTFKS0IxSU9FYVNlaElRZHVxS21NZWJBcnFiZ1NISU9ENXJuSlJUZlNIVFgzOWJheTZ5RmdvalJQWFFnUkNVUktWT29xR3lma3hBdklWd1d3S2RUTUtYamtjUzcwWUFEUlR3SnNXZ3F5c0xNNTdmM0hHNmZIZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWGo2LVJCdXpKaUhGbUI0dnhIYkZXSlVMbU5VOUx1ZTd6YUZINVhEZ19YWGd4Q1lBVVZTRVRTd0RGVTdpS2FyZTZ6bVRNLWpmR3pZN1NLZEdTbTFKS0IxSU9FYVNlaElRZHVxS21NZWJBcnFiZ1NISU9ENXJuSlJUZlNIVFgzOWJheTZ5RmdvalJQWFFnUkNVUktWT29xR3lma3hBdklWd1d3S2RUTUtYamtjUzcwWUFEUlR3SnNXZ3F5c0xNNTdmM0hHNmZIZw?oc=5",
+      "source": "Forbes",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-24T17:50:58Z",
+      "collected_at": "2026-12-25T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "4d42dff14121852e",
+      "title": "Claude Code's desktop pivot, Gray Swan's $300k test and the \"nerfed model\" myth",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGVQZW5jNjhHbW5TQTcxWWNOSkNuZFM2QkVFSk00eEJydm9zenM5Y0pGRXR4ZWpWOFZEYUxxc25fODdjdUp1MDZhd2R5WlI5RDBjTFJmTExoZjlpLWt2OGlyWFJUVGlnTGh5bFN0aFlxWmFCcExVdzdIbkpkUWo4ZXRYdnBpMy1JSzhQc21rbGwwS3BBdlRIckUwa2dlWG5pSHNrbUxtSnZ1eGQ3QUE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGVQZW5jNjhHbW5TQTcxWWNOSkNuZFM2QkVFSk00eEJydm9zenM5Y0pGRXR4ZWpWOFZEYUxxc25fODdjdUp1MDZhd2R5WlI5RDBjTFJmTExoZjlpLWt2OGlyWFJUVGlnTGh5bFN0aFlxWmFCcExVdzdIbkpkUWo4ZXRYdnBpMy1JSzhQc21rbGwwS3BBdlRIckUwa2dlWG5pSHNrbUxtSnZ1eGQ3QUE?oc=5",
+      "source": "Dealroom",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-24T17:32:54Z",
+      "collected_at": "2026-12-25T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "fb8f26f08df1d5c2",
+      "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQelRyNjZ2SDk1SXhSRFJnUXBPM3dKR0FYS3RteGpvOC16NzZQV3E5cmpRcG5WalBCdWhTbkhtcTZQcURBTnY5ZHNTa2JlRDU1NXE2OEdnTnY1SV9tbGJmVFV0aXlILWVCZno2Vk90QVVQM3h0N29kdUpCVWdBaVl0dmdOYnZjQkdjSmJQNVh6N3RMTEZXOER1ZEtXbzRXVkhBdVlpT010SjJDSnRRMm9vU3hlTWtQTkRBZWRFbFZvUHBZV25xZUZDTDBxaTZvVFpCancybGRVOGNQazJSa2xiZDc1d1ZNWVJLeDc4ZE5saFpCT0pZRlZFTFhIZ09QMjd3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQelRyNjZ2SDk1SXhSRFJnUXBPM3dKR0FYS3RteGpvOC16NzZQV3E5cmpRcG5WalBCdWhTbkhtcTZQcURBTnY5ZHNTa2JlRDU1NXE2OEdnTnY1SV9tbGJmVFV0aXlILWVCZno2Vk90QVVQM3h0N29kdUpCVWdBaVl0dmdOYnZjQkdjSmJQNVh6N3RMTEZXOER1ZEtXbzRXVkhBdVlpT010SjJDSnRRMm9vU3hlTWtQTkRBZWRFbFZvUHBZV25xZUZDTDBxaTZvVFpCancybGRVOGNQazJSa2xiZDc1d1ZNWVJLeDc4ZE5saFpCT0pZRlZFTFhIZ09QMjd3?oc=5",
+      "source": "TradingView",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-24T16:24:41Z",
+      "collected_at": "2026-12-25T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "gemini",
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "2018f0593f9e033e",
       "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
       "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
@@ -1021,6 +1143,38 @@
       }
     },
     {
+      "id": "a57344c7784ba7ac",
+      "title": "Anthropic updates Claude's seven hard constraints and adds rules for working with other AI agents",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeDk0VDVBUGZyUTN0U0wzbURyVTBkcjNtQ09GeWI0bTh1X3NQTFJqYWhMc1pEZVNWbmdKNU1lcU5TVVMya3o1aFdvbUd0UkZOM1pXcnlvYndjWXViaG1MN3ZJZnZzMnNHOGk2LW5DZFZxRUw4ZlFScEMyaFNJVWlrcHBkVEtBZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeDk0VDVBUGZyUTN0U0wzbURyVTBkcjNtQ09GeWI0bTh1X3NQTFJqYWhMc1pEZVNWbmdKNU1lcU5TVVMya3o1aFdvbUd0UkZOM1pXcnlvYndjWXViaG1MN3ZJZnZzMnNHOGk2LW5DZFZxRUw4ZlFScEMyaFNJVWlrcHBkVEtBZw?oc=5",
+      "source": "Crypto Briefing",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-24T14:37:58Z",
+      "collected_at": "2026-12-25T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude",
+        "ai agents"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "597d6e71731a59d4",
       "title": "Anthropic Just Released 2 New Versions of Claude. Here's Which One You Should Actually Use",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUlRWnNMb1JpdUhFNWwydkpsSDFVQktiTHRmd1JBX2xfSjVXczdNUE1JMXZCNnpxTHI3UkFpNG4wOXRsaXgta2hzTFNOX2NaT1VpS3pIcHhRQVRQYzlleHVjTnZtSDhSTEdKYnhrV2lwVHlnVDBkLS1pTVZ5eEpham9KTUNIZTFfMmRXSGQxSkpJZnE3bGZOUEZYYzFyR3pXbGpSaUxpRF93aXJNWEhXQUFVOFI1WDBMVDhHcW9PNE5NMkFWRlZR?oc=5",
@@ -1173,6 +1327,37 @@
         "priority_reason": "Mandatory interoperability, strict user verification, and AI labelling proposals could fundamentally change conversational marketing, messaging automation, and compliance requirements in India.",
         "needs_validation": false,
         "validation_note": ""
+      }
+    },
+    {
+      "id": "8657118a0ace0454",
+      "title": "Jefferies Reiterates Anthropic as Top Pick as Claude Opus 5.6 Task Costs Fall 88%",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTHRZUjJad1pVVGtjMGMydUFVT2JjTkh6UmZ0TGVCZ2ZRX2dNT3lUWTJjNDhQVDB3T09XbWlyY0pTTEEtU3lvMlc5MzBPcjdtS0NyMkFnbHliek8tTU1wQTZXcXNMMkhNcEV0LWtsZ0xhYkJfNHpuQk41UENGOVZsSmF3SjJ3X0pJZkN0SU42UENtX2NkaWZZa1NmVUs2bi1QUjVPaXZiS1M3WWRYS0Z2ZWx5djJRaGsxVTVwdTNRSUZsWmVwWElYbUhIZmphU3pEblRjQkJlMEt4S2c?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTHRZUjJad1pVVGtjMGMydUFVT2JjTkh6UmZ0TGVCZ2ZRX2dNT3lUWTJjNDhQVDB3T09XbWlyY0pTTEEtU3lvMlc5MzBPcjdtS0NyMkFnbHliek8tTU1wQTZXcXNMMkhNcEV0LWtsZ0xhYkJfNHpuQk41UENGOVZsSmF3SjJ3X0pJZkN0SU42UENtX2NkaWZZa1NmVUs2bi1QUjVPaXZiS1M3WWRYS0Z2ZWx5djJRaGsxVTVwdTNRSUZsWmVwWElYbUhIZmphU3pEblRjQkJlMEt4S2c?oc=5",
+      "source": "TradingView",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-24T13:20:35Z",
+      "collected_at": "2026-12-25T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -4182,291 +4367,6 @@
         "priority_reason": "It offers valuable context on how AI and machine learning alter risk assessment and segmentation, which influences B2B financial marketing and lead scoring strategies.",
         "needs_validation": false,
         "validation_note": ""
-      }
-    },
-    {
-      "id": "eeae94e2e49fbc59",
-      "title": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
-      "url": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts",
-      "canonical_url": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-23T10:42:52Z",
-      "collected_at": "2026-12-23T15:55:29Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "The article focuses exclusively on Indian technology funding, startup ecosystems, and geographic distribution across Indian cities.",
-      "priority": "Medium",
-      "priority_score": 8,
-      "excerpt": "India’s technology companies attracted $11.9 billion in equity funding between January 1 and December 22 2026, marginally above the $11.8 billion raised in 2025, according to the Tracxn India Tech 2026 report. However, funding rounds fell 38% to 1,623, while the number of companies receiving…",
-      "companies": [
-        "Tracxn",
-        "Nxtra",
-        "CRED",
-        "CtrlS",
-        "KreditBee",
-        "Weaver",
-        "NITI Aayog",
-        "Adani Group"
-      ],
-      "topics": [
-        "Tech Funding",
-        "Venture Capital",
-        "Startup Ecosystem",
-        "Data Centres",
-        "Digital Lending"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-flash-lite-latest",
-        "provider": "gemini",
-        "generated_at": "2026-12-23T15:59:49Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that India's technology companies attracted $11.9 billion in equity funding between January 1 and December 22, 2026, slightly above the $11.8 billion raised in 2025, according to the Tracxn India Tech 2026 report. However, funding rounds fell 38% to 1,623, while the average funding round size rose 62% to $7.3 million. Early-stage funding grew 15% to $5.5 billion, while seed funding fell 31% and late-stage funding slipped 3%.",
-        "summary": "YourStory reports via the Tracxn India Tech 2026 report that India's tech funding remained flat at $11.9 billion in 2026, though deal volumes contracted significantly as capital concentrated in fewer businesses. Early-stage funding was the only category to grow, reaching $5.5 billion, while data centres and digital lending attracted major investments. Geographically, Bengaluru, Gurugram, and Mumbai captured 74% of the total funding. Exit activity weakened through declines in acquisitions and IPOs, though the number of new unicorns rose to nine.",
-        "why_it_matters": "A 38% drop in funding rounds and a 32% decline in first-time funded companies indicate a more selective B2B market where enterprise clients and vendor stability will face increased scrutiny. B2B marketers targeting Indian tech startups must adapt to fewer, better-funded accounts that have larger ticket sizes ($7.3 million average round) and are heavily investing in infrastructure, data centres, and digital lending. With seed funding falling and exit activity weakening, pipeline generation strategies must shift toward established late-stage or well-backed early-stage players rather than broad startup outreach.",
-        "applications": [
-          "Refine ideal customer profile (ICP) tiers to focus outreach on well-funded early-stage and data-centre or digital lending verticals rather than broad startup lists.",
-          "Adjust account-based marketing (ABM) thresholds to target the 463 companies that secured first-time funding or the 1,623 total round recipients with higher-value enterprise offerings.",
-          "Align campaign messaging with the infrastructure and digital lending growth drivers highlighted by top fundraisers like Nxtra, CtrlS, and KreditBee.",
-          "Monitor regional concentration in Bengaluru, Gurugram, and Mumbai to optimize localized B2B marketing event budgets and territory planning."
-        ],
-        "recommendations": [
-          "Explore CRM data enrichment tools to filter out inactive startups and prioritize accounts that successfully raised funds in late 2026.",
-          "Test ABM campaign strategies targeting data-centre infrastructure and fintech sectors, measuring pipeline velocity against traditional broad-market lead gen.",
-          "Review sales-marketing alignment processes to ensure sales teams focus on the larger average round sizes ($7.3M) rather than smaller seed-stage prospects.",
-          "Monitor upcoming quarterly Tracxn and YourStory updates to track whether the contraction in deal volume stabilizes in the next fiscal year."
-        ],
-        "priority_reason": "While it does not change martech platform functionality, the macro shift in startup funding volumes and sector concentrations directly impacts Indian B2B targeting and pipeline planning.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "ea2e9bcabc872326",
-      "title": "Bengaluru Tech Summit 2026: Karnataka outlines its next phase of technology-led growth",
-      "url": "https://yourstory.com/2026/12/bengaluru-tech-summit-2026-karnataka-next-phase-of-technology",
-      "canonical_url": "https://yourstory.com/2026/12/bengaluru-tech-summit-2026-karnataka-next-phase-of-technology",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-23T10:33:34Z",
-      "collected_at": "2026-12-23T15:55:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The development focuses entirely on Karnataka's technology summit, regional startup investments, and local workforce skilling initiatives in India.",
-      "priority": "Medium",
-      "priority_score": 8,
-      "excerpt": "The 29th edition of Bengaluru Tech Summit (BTS) 2026 concluded on November 19 at the Bangalore International Exhibition Centre (BIEC), bringing together global technology leaders, policymakers, innovators, investors, startups, and academia to discuss emerging technologies and the future of…",
-      "companies": [
-        "Google",
-        "Salesforce",
-        "Pega Systems",
-        "Sarvam AI",
-        "Gnani.ai",
-        "Amagi Media Labs",
-        "Wakefit Innovations",
-        "Zetwerk"
-      ],
-      "topics": [
-        "Artificial Intelligence",
-        "Startup Ecosystem",
-        "Workforce Development",
-        "B2B Technology"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-23T16:00:17Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that the 29th Bengaluru Tech Summit (BTS) 2026 concluded on November 19 at the Bangalore International Exhibition Centre under the theme 'AI & Beyond'. The event featured 1,518 exhibitors, 704 speakers, 923 startups, and 70,129 attendees across 64 countries, while facilitating investment commitments of Rs 1,054.92 crore across 20 startups. Additionally, the Government of Karnataka partnered with Google, Salesforce, Pega Systems, Sarvam AI, and Gnani.ai to train 63,200 students and professionals in emerging AI technologies.",
-        "summary": "The Bengaluru Tech Summit 2026 brought together global technology leaders, startups, and policymakers with a core focus on artificial intelligence, deeptech ecosystems, and workforce development in Karnataka. The summit featured major investment announcements, founder showcases, and international partnerships alongside a government-led AI skilling initiative involving global tech giants like Google and Salesforce. We interpret these skilling and deeptech advancements as a signal that the local talent pool will increasingly possess advanced capabilities in generative AI, enterprise platforms, and voice AI over the coming years.",
-        "why_it_matters": "For B2B marketers operating in or targeting India, the rapid scaling of an AI-ready workforce through partnerships with Google, Salesforce, and Sarvam AI means that local marketing operations, CRM administration, and WhatsApp automation talent will become more sophisticated. B2B software and service vendors can leverage this growing pool of skilled professionals for local implementation, while regional marketers should anticipate a higher baseline expectation for AI-driven customer engagement from Indian B2B buyers.",
-        "applications": [
-          "Recruit or upskill local marketing operations talent familiar with advanced Salesforce and generative AI integrations highlighted in the regional skills push.",
-          "Evaluate localized voice AI solutions and agentic AI tools developed by regional innovators like Sarvam AI and Gnani.ai for B2B customer engagement.",
-          "Target regional tech hubs and decision-makers in Karnataka who are actively engaging with deeptech and AI transformation initiatives.",
-          "Align B2B marketing messaging with the state's dominant themes of enterprise AI readiness, sports analytics, and deeptech infrastructure."
-        ],
-        "recommendations": [
-          "Explore local partnerships with specialized tech talent trained through the newly announced Karnataka AI skilling programs to support CRM and marketing automation rollouts.",
-          "Test regional voice AI and generative AI platforms for WhatsApp and email nurturing sequences to match the evolving technological maturity of the Indian market.",
-          "Monitor enterprise technology adoption trends emerging from Karnataka's network of Centres of Excellence to identify early shifts in B2B buyer preferences.",
-          "Review regional data privacy and responsible AI frameworks as local training heavily emphasizes ethical AI deployment."
-        ],
-        "priority_reason": "It highlights major regional AI skilling initiatives and startup investments that will shape the local martech and enterprise technology talent landscape.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "915d6adc4df70b8c",
-      "title": "From saas-bahu spoofs to brand films: How Meta's Muse Video 2 is finding a place in India",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQi11bEZydTVpaHQxb1lac3Y5UjI1Q0FYRmhHdXFIWHluWGpjWUFBUHhkZHZuSmR2R2ROVndOU21iM0NWNVRIT3hQTmw4T3h4Q0tjMHpTVm1vOHY3MmV5bERJWDUtUTRlbUZTMEc0dHlwTERzbXA2WlVaNlVIVDgxbWxURGlPX0FxenFVT0Y3R2FlczlpX3hWTkZPX19KSVRxUlh6dzhRVm4zeXpNNXpnSUNHMTZSMW9tbXJ1OFpQMXpiZTQwd0VXSzlsQ1B6eHRTdDFqa2JqaGhRR2xjZW9oa2xRV3NVM0hSQjRyS19HbE9QeEluOUHSAfsBQVVfeXFMTjBNUnFDRGpBQU5QUU5VR2VETnVvNEdNVTV0VFZQakR2ckhHcnZadF9CNWExVXVZc2NIS2cyTUgwXzBjd0RqUmNjZUpOSlB4VzFvWGotRFA2N21yZGtERjJEMjV3Q3ZXS3dVaEIzSHZuMm03YkttWFBXR1Q1U3BsbWNBU1QxSmdUUElGUjVjQm9TX2xFN29NNnZVYXZ2ZjU2ZUh0OU5ZRG5NTUJadHExNjN1bm9jUVZNblp6bzZRTnFFcXVEa1N3ZkZjeGRVOTI1UUxhYnVpMUw0ZG9WcnZWZl8wZk0yU0lPUlBLZER2MlhKQjBZcm8ybmYyNEE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQi11bEZydTVpaHQxb1lac3Y5UjI1Q0FYRmhHdXFIWHluWGpjWUFBUHhkZHZuSmR2R2ROVndOU21iM0NWNVRIT3hQTmw4T3h4Q0tjMHpTVm1vOHY3MmV5bERJWDUtUTRlbUZTMEc0dHlwTERzbXA2WlVaNlVIVDgxbWxURGlPX0FxenFVT0Y3R2FlczlpX3hWTkZPX19KSVRxUlh6dzhRVm4zeXpNNXpnSUNHMTZSMW9tbXJ1OFpQMXpiZTQwd0VXSzlsQ1B6eHRTdDFqa2JqaGhRR2xjZW9oa2xRV3NVM0hSQjRyS19HbE9QeEluOUHSAfsBQVVfeXFMTjBNUnFDRGpBQU5QUU5VR2VETnVvNEdNVTV0VFZQakR2ckhHcnZadF9CNWExVXVZc2NIS2cyTUgwXzBjd0RqUmNjZUpOSlB4VzFvWGotRFA2N21yZGtERjJEMjV3Q3ZXS3dVaEIzSHZuMm03YkttWFBXR1Q1U3BsbWNBU1QxSmdUUElGUjVjQm9TX2xFN29NNnZVYXZ2ZjU2ZUh0OU5ZRG5NTUJadHExNjN1bm9jUVZNblp6bzZRTnFFcXVEa1N3ZkZjeGRVOTI1UUxhYnVpMUw0ZG9WcnZWZl8wZk0yU0lPUlBLZER2MlhKQjBZcm8ybmYyNEE?oc=5",
-      "source": "Moneycontrol.com",
-      "source_id": "gnews-india-martech",
-      "via": "Google News India: SaaS & martech",
-      "credibility": "aggregator",
-      "published_at": "2026-12-23T10:22:38Z",
-      "collected_at": "2026-12-23T15:55:29Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "India",
-      "region_reason": "Headline references India-specific context (india).",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "saas"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "1a2500f3091b702e",
-      "title": "Meta faces antitrust scrutiny in India over WhatsApp’s ban on rival AI agents",
-      "url": "https://www.medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban/",
-      "canonical_url": "https://medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban",
-      "source": "MediaNama",
-      "source_id": "medianama",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-23T09:46:46Z",
-      "collected_at": "2026-12-23T15:55:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The development focuses on antitrust scrutiny by Indian regulators (CCI and MeitY) and the impact on the Indian market and startups.",
-      "priority": "High",
-      "priority_score": 14,
-      "excerpt": "India’s competition regulator, the Competition Commission of India (CCI), said it will examine allegations that Meta is abusing its dominant position by blocking rival AI agents on WhatsApp, Reuters reported . The scrutiny follows a confidential filing submitted on December 19 by the non-profit…",
-      "companies": [
-        "Meta",
-        "Together We Fight Society",
-        "Apple",
-        "Zomato",
-        "Swiggy",
-        "MakeMyTrip",
-        "Haptik AI",
-        "PuchAI"
-      ],
-      "topics": [
-        "Antitrust",
-        "WhatsApp",
-        "AI Agents",
-        "Meta",
-        "Regulatory Scrutiny"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-23T15:55:44Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "MediaNama reports that India's Competition Commission of India (CCI) will examine allegations that Meta is abusing its dominant position by blocking rival AI agents on WhatsApp, following a confidential filing by the non-profit Together We Fight Society. Meta launched its own AI agent, Muse, in India on December 16, shortly after rival agents lost access to WhatsApp under a policy update prohibiting AI providers from using the business platform when AI is the primary functionality. Union IT Minister Ashwini Vaishnaw stated that the Ministry of Electronics and Information Technology (MeitY) will also call Meta to discuss this restrictive policy.",
-        "summary": "MediaNama reports that Meta is facing antitrust scrutiny in India from the Competition Commission of India and the Ministry of Electronics and Information Technology over its WhatsApp policy restricting rival AI agents. A non-profit filing alleges that Meta's Business API policy update unfairly blocks competitors while allowing its own Muse AI agent to operate on the platform. This mirrors regulatory probes in the UK, EEA, Brazil, and Turkey regarding anti-competitive platform behavior in messaging ecosystems. For marketers, this highlights ongoing regulatory risks and platform dependencies associated with conversational AI distribution channels. If regulators mandate open access, it could alter how third-party AI agents reach Indian consumers via WhatsApp.",
-        "why_it_matters": "B2B marketers and tech providers relying on WhatsApp for conversational AI deployment face heightened platform risk due to Meta's shifting Business API policies. Antitrust interventions in India could eventually force Meta to reopen WhatsApp to third-party AI agents, changing distribution strategies for conversational commerce. Marketers must monitor regulatory outcomes across global jurisdictions to understand whether proprietary AI assistants will maintain a monopoly on major messaging rails.",
-        "applications": [
-          "Audit current dependencies on WhatsApp Business API for AI agent deployment and conversational commerce workflows.",
-          "Evaluate alternative messaging channels such as RCS, Telegram, or custom mobile applications to diversify customer touchpoints away from Meta.",
-          "Monitor regulatory updates from the CCI and MeitY regarding third-party AI access rules in India.",
-          "Prepare compliance contingency plans for conversational AI applications that rely on primary-functionality chatbot integrations."
-        ],
-        "recommendations": [
-          "Explore multi-channel conversational frameworks; relevant tool types include omnichannel CPaaS platforms to reduce single-platform dependency and protect against API shutdowns.",
-          "Test non-WhatsApp distribution channels for customer service and commerce bots to ensure business continuity if platform rules tighten further.",
-          "Review upcoming WhatsApp API terms closely with legal counsel, focusing on policy updates regarding primary AI functionality restrictions.",
-          "Assess alternative AI agent deployment models that integrate directly into client websites or native apps rather than relying solely on messaging apps."
-        ],
-        "priority_reason": "Platform policy restrictions and active antitrust investigations directly impact how B2B marketers and AI providers distribute conversational solutions on major messaging channels.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "4e2bc1357ce17db3",
-      "title": "Jahid Ahmed joins Dubai-based DAMAC Properties as Digital Head – Acquisition",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTZET1JHXzV2T0ZoQ2g1anpqbUUwN3pQTTZrQ3RQbWxuOEVvaDY5WHpOTF9NdmVIRVNWeG9vNXRvODNTejg2UV80Nm1mNEpGRVAtSE5aWEtnLU9CYTVQdDRIc1Q3MzYwWlluSmh5XzFLVXZ6cnZ4RW9fVEtPTnRycEdJREVVczB2RE1zTmNsV3JsRUZDelBiMVpJYmtYZkpiOHNHNmFyTzZqNUpPWll3Undod2ZYMmU5MkJhWXI4UTBSTEJ2ZTdHMU9OS2lHc1E3RnZZeg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTZET1JHXzV2T0ZoQ2g1anpqbUUwN3pQTTZrQ3RQbWxuOEVvaDY5WHpOTF9NdmVIRVNWeG9vNXRvODNTejg2UV80Nm1mNEpGRVAtSE5aWEtnLU9CYTVQdDRIc1Q3MzYwWlluSmh5XzFLVXZ6cnZ4RW9fVEtPTnRycEdJREVVczB2RE1zTmNsV3JsRUZDelBiMVpJYmtYZkpiOHNHNmFyTzZqNUpPWll3Undod2ZYMmU5MkJhWXI4UTBSTEJ2ZTdHMU9OS2lHc1E3RnZZeg?oc=5",
-      "source": "Exchange4Media",
-      "source_id": "gnews-exchange4media",
-      "via": "Google News: exchange4media",
-      "credibility": "aggregator",
-      "published_at": "2026-12-23T08:07:53Z",
-      "collected_at": "2026-12-23T08:30:35Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "Global",
-      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
-      "priority": "Medium",
-      "priority_score": 8,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "acquisition"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "807406c072f7f5b3",
-      "title": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5",
-      "source": "CoinDesk",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-23T06:43:02Z",
-      "collected_at": "2026-12-23T08:30:35Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
       }
     }
   ]
