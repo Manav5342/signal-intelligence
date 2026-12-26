@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-26T06:29:50Z",
-    "last_successful_update": "2026-12-26T06:29:50Z",
+    "generated_at": "2026-12-26T08:34:10Z",
+    "last_successful_update": "2026-12-26T08:34:10Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,18 +18,18 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-26T06:26:23Z",
-      "finished_at": "2026-12-26T06:29:50Z",
+      "started_at": "2026-12-26T08:30:35Z",
+      "finished_at": "2026-12-26T08:34:10Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
       "new_articles": 58,
-      "skipped_stale": 914,
-      "skipped_irrelevant": 193,
+      "skipped_stale": 916,
+      "skipped_irrelevant": 190,
       "invalid_urls": 0,
-      "duplicates_merged": 1,
+      "duplicates_merged": 2,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
@@ -43,6 +43,36 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "956c0490c8df26cb",
+      "title": "Claude Opus Silently Removed Protein Data, Stanford Researcher Says",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXo3bU9qYTFnd0hjaE9EQ2VDMlpaNndvUVRZTC1jc0J2NXlQYVFPYl9nWm1jR2dUNHNCV3ZWU1hfdWJCZUNna0ZRVDF2bGtrZjVvWGMtQWZuTno2ZDRfLU1IOVhvb21rOWg0R1NfWkRTRHhkVkQ4THZfQ1MwVU91TF9uejlGa05XdDVjZDBEWVU4ZW1wVFpLdnVUYWRHUy1pSjVObkJORWNPSWRTQ0hoNmdUNk1la2wzWnU1ZUkycw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXo3bU9qYTFnd0hjaE9EQ2VDMlpaNndvUVRZTC1jc0J2NXlQYVFPYl9nWm1jR2dUNHNCV3ZWU1hfdWJCZUNna0ZRVDF2bGtrZjVvWGMtQWZuTno2ZDRfLU1IOVhvb21rOWg0R1NfWkRTRHhkVkQ4THZfQ1MwVU91TF9uejlGa05XdDVjZDBEWVU4ZW1wVFpLdnVUYWRHUy1pSjVObkJORWNPSWRTQ0hoNmdUNk1la2wzWnU1ZUkycw?oc=5",
+      "source": "ClashReport",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-26T07:49:00Z",
+      "collected_at": "2026-12-26T08:30:35Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "cc880074c44ae95b",
       "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
@@ -1719,7 +1749,13 @@
         "anthropic",
         "claude"
       ],
-      "also_covered_by": [],
+      "also_covered_by": [
+        {
+          "source": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
+          "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High"
+        }
+      ],
       "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
@@ -4007,36 +4043,6 @@
       "credibility": "aggregator",
       "published_at": "2026-12-23T22:19:47Z",
       "collected_at": "2026-12-24T08:30:37Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "ac4a93ec1bd9da75",
-      "title": "Anthropic finishes higher by 11%, now up 71% over past month (ANT)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOHVFSGNQOVRSa1B3dmVBN1JVOTktN3NnM1h4ZGhHUGZyVVMzLUZLcWFoLWlUSklkQklUMHliNFhLZkdWelpZcmhPUFQtV0ExUWJNQXpPTElrNk9ydnpNUFN6ZUVJRWV4dVZCX3o1cmpzbzhoSzcyOHJGVTFaQWhIMU5mTHhLWkF6NkM0bF9PUmg5cDFhVVFUV2FQTQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOHVFSGNQOVRSa1B3dmVBN1JVOTktN3NnM1h4ZGhHUGZyVVMzLUZLcWFoLWlUSklkQklUMHliNFhLZkdWelpZcmhPUFQtV0ExUWJNQXpPTElrNk9ydnpNUFN6ZUVJRWV4dVZCX3o1cmpzbzhoSzcyOHJGVTFaQWhIMU5mTHhLWkF6NkM0bF9PUmg5cDFhVVFUV2FQTQ?oc=5",
-      "source": "Seeking Alpha",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-23T21:19:40Z",
-      "collected_at": "2026-12-24T00:30:43Z",
       "category": "ai",
       "category_label": "AI & Technology",
       "region": "Global",
