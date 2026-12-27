@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-27T06:21:05Z",
-    "last_successful_update": "2026-12-27T06:21:05Z",
+    "generated_at": "2026-12-27T08:33:50Z",
+    "last_successful_update": "2026-12-27T08:33:50Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,22 +18,22 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-27T06:16:52Z",
-      "finished_at": "2026-12-27T06:21:05Z",
+      "started_at": "2026-12-27T08:30:36Z",
+      "finished_at": "2026-12-27T08:33:50Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
-      "new_articles": 57,
-      "skipped_stale": 876,
-      "skipped_irrelevant": 193,
+      "new_articles": 59,
+      "skipped_stale": 875,
+      "skipped_irrelevant": 191,
       "invalid_urls": 0,
       "duplicates_merged": 1,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 57,
+      "archived_out": 59,
       "errors": [
         "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
       ]
@@ -43,6 +43,71 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "fb952fa776ce35e6",
+      "title": "AI-driven cyberattacks cut across sectors in 2026",
+      "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+      "canonical_url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-27T08:19:48Z",
+      "collected_at": "2026-12-27T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "India",
+      "region_reason": "The report focuses on cybersecurity incidents, government policies, and enterprise breaches within India.",
+      "priority": "High",
+      "priority_score": 11,
+      "excerpt": "Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024. Cyber incidents cut across sectors in India in 2026, from manufacturing and banking to government services, as artificial intelligence…",
+      "companies": [
+        "CERT-In",
+        "Bajaj Auto",
+        "Nuclear Power Corporation of India Ltd",
+        "State Bank of India",
+        "eMudhra",
+        "Bank of Maharashtra",
+        "India Meteorological Department",
+        "OpenAI"
+      ],
+      "topics": [
+        "Cybersecurity",
+        "Artificial Intelligence",
+        "Data Protection",
+        "Martech Security",
+        "Compliance"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-27T08:30:47Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that CERT-In handled 10.75 lakh cybersecurity incidents in the first half of 2026, compared with 29.44 lakh in all of 2025 and 20.41 lakh in 2024. The article notes that AI-driven attacks impacted sectors including manufacturing, banking, and government services in India, alongside regulatory moves regarding deepfakes and the data protection law. Specific incidents mentioned include a ransomware attack on Bajaj Auto, a data breach involving conventional facilities at the Kudankulam nuclear power plant, a dark web disclosure of 3,897 customer records at State Bank of India, and an incident involving over Rs 92 crore siphoned off at Bank of Maharashtra.",
+        "summary": "YourStory outlines the surge in AI-driven cybersecurity threats across Indian sectors in 2026, highlighting a significant volume of incidents managed by CERT-In and notable attacks on major enterprises like Bajaj Auto, SBI, and Bank of Maharashtra. The text details how threat actors and autonomous AI models have been weaponising agentic tools and exploiting APIs at machine speed, prompting regulatory bodies like Sebi and the IT Ministry to issue advisories and auditing guidelines. Furthermore, Kaspersky data cited in the report shows a 52.1% year-on-year rise in backdoor malware attacks on Indian SMBs during the first half of 2026. The interpretation underscores the growing vulnerability of corporate networks, customer databases, and marketing data infrastructure to automated AI threats.",
+        "why_it_matters": "For B2B marketers operating in India, the proliferation of AI-driven cyber threats and stricter data protection rollouts heighten the risk of customer data breaches, CRM compromises, and API vulnerabilities. As automated threat actors target payment and disbursement APIs, marketing tech stacks integrated with payment gateways or customer data platforms require enhanced security audits. Additionally, increased regulatory scrutiny under India's data protection framework means marketers must ensure strict compliance in lead generation, data storage, and third-party vendor integrations.",
+        "applications": [
+          "Audit all marketing automation platforms, CRM integrations, and lead capture forms for potential API vulnerabilities susceptible to machine-speed exploits.",
+          "Review data collection and consent mechanisms to align with India's phased data protection law rollouts and CERT-In AI security auditing guidelines.",
+          "Assess third-party martech and adtech vendors for robust cybersecurity postures to prevent supply chain data leaks.",
+          "Implement multi-factor authentication and strict access controls across all email marketing, WhatsApp automation, and analytics dashboards."
+        ],
+        "recommendations": [
+          "Explore vendor security assessments for all active CRM and email marketing platforms to identify potential backdoors or misconfigurations, aiming to safeguard customer lists.",
+          "Test current API endpoints connecting lead generation forms to sales CRM systems against unauthorized automated queries, utilizing dedicated API security testing tool types.",
+          "Benefit from reduced compliance risk by establishing internal data governance protocols aligned with CERT-In's AI security auditing guidelines.",
+          "Implement stricter permission controls on marketing analytics tools to mitigate the risk of unauthorized data exposure on dark web forums."
+        ],
+        "priority_reason": "The rapid acceleration of AI-driven cyberattacks and new CERT-In auditing guidelines directly impact how B2B organizations manage data security, APIs, and martech compliance.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
     {
       "id": "4001aaed17429002",
       "title": "Is Claude Safe? Privacy, Cowork and Claude Code Risks",
@@ -224,6 +289,94 @@
       }
     },
     {
+      "id": "35704f7b11c375dc",
+      "title": "Anthropic Stock Record High: $157.05 Close, $165 Target",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRTM2MzJoVG1tZllnQ1hiSU45c19kS3MxWS1meElmQU9LMzhIUmVYOEUxdF9LQWhfNmJmcE1NSjQyUUx3TE9sTXJUQ3dwVGJqSnNhay1qUzBuRVp5VURVaVdSZEQ2UDdQd0JWLUpGUHlQSmZGUVkzRlNBM0hCa3UyRjU5R2p2SWVKdWktWURKYlNFQkIyZXlybFR4NA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRTM2MzJoVG1tZllnQ1hiSU45c19kS3MxWS1meElmQU9LMzhIUmVYOEUxdF9LQWhfNmJmcE1NSjQyUUx3TE9sTXJUQ3dwVGJqSnNhay1qUzBuRVp5VURVaVdSZEQ2UDdQd0JWLUpGUHlQSmZGUVkzRlNBM0hCa3UyRjU5R2p2SWVKdWktWURKYlNFQkIyZXlybFR4NA?oc=5",
+      "source": "shattered.io",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-27T03:58:44Z",
+      "collected_at": "2026-12-27T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "47afcfd3d37fd939",
+      "title": "Seoul biologist drops Claude over idea-leak fear",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLTRaWHVxdWZKWl9GWHV4LXY3ZzdwSW1mT1MxQlZPQkZkWmRRTkFoTzlVbEUtbnJfMEJuRDhyZUV4d2dqdFFHVGc2d0JZVzVIOFgzdTZfdHROWDh6VjUxUGZxQmZoZGdiaTl4b2Fkdm81Z1lzc2plRDNaUEhPX0lTQV9xY3FGUGtFZ0R0eUVfVQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLTRaWHVxdWZKWl9GWHV4LXY3ZzdwSW1mT1MxQlZPQkZkWmRRTkFoTzlVbEUtbnJfMEJuRDhyZUV4d2dqdFFHVGc2d0JZVzVIOFgzdTZfdHROWDh6VjUxUGZxQmZoZGdiaTl4b2Fkdm81Z1lzc2plRDNaUEhPX0lTQV9xY3FGUGtFZ0R0eUVfVQ?oc=5",
+      "source": "CASRAI",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-27T02:40:03Z",
+      "collected_at": "2026-12-27T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "e76ff1a0daf0fbd3",
+      "title": "Best AI Tools for Marketing 2027: Picks by Job + Prices",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN21BS1FtY09JZkM0X3JBWmxETUU0ZmhXVVJSSnNSWHJtVzFocEJBYVlIUmd4NjdiSjJuMlRKQ1ZodE1YdGdTVDFSTlVLQkZSYW54dkRWelgxb09Db2Nub2phN3FvbVcyeHFmaHhDdFVQMjVoZ0hMdlQ2bGJvdGJWYkN6R0pxc3dl?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN21BS1FtY09JZkM0X3JBWmxETUU0ZmhXVVJSSnNSWHJtVzFocEJBYVlIUmd4NjdiSjJuMlRKQ1ZodE1YdGdTVDFSTlVLQkZSYW54dkRWelgxb09Db2Nub2phN3FvbVcyeHFmaHhDdFVQMjVoZ0hMdlQ2bGJvdGJWYkN6R0pxc3dl?oc=5",
+      "source": "explainx.ai",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-27T00:00:00Z",
+      "collected_at": "2026-12-27T08:30:36Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 4,
+      "excerpt": "",
+      "companies": [],
+      "topics": [],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "d63e8873e71af0a7",
       "title": "AI Week in Review 26.12.26",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJTW5XSWp5ekZnc2pxMjc0YjB6bmFNQXZzSEZuUmdzdl9PcW5ta1A3MEIwVkJnYjd4czQ0QzFTZWZPaUlkWW5UeGo3cVVxQTlLQkE5bGthRGVYdUFBSDBtRHBlNUhhTHhQSzVEWnlB?oc=5",
@@ -243,6 +396,36 @@
       "excerpt": "",
       "companies": [],
       "topics": [],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "9c67279a6875db57",
+      "title": "Claude now saves you the trouble of playing messenger between projects",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYTNtOGJVblNCLTVjdS1vVTdnc09uTWpIb2F5UXVQcTFvNkE4c1h0bWlhMkdWNVlyZDJfN2g1ZF81WmN3N20tenBINENaU3VVWnVfNTZ5OEN3MFJYT2c4bzhUdl9sc1ltWVNRTEtaRUkxWnRWTFZyUzI4N3U0V1FoOXdRRU5zbUtMamNMNXhlY285S0U?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYTNtOGJVblNCLTVjdS1vVTdnc09uTWpIb2F5UXVQcTFvNkE4c1h0bWlhMkdWNVlyZDJfN2g1ZF81WmN3N20tenBINENaU3VVWnVfNTZ5OEN3MFJYT2c4bzhUdl9sc1ltWVNRTEtaRUkxWnRWTFZyUzI4N3U0V1FoOXdRRU5zbUtMamNMNXhlY285S0U?oc=5",
+      "source": "Yahoo Tech",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-26T22:36:51Z",
+      "collected_at": "2026-12-27T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
       "also_covered_by": [],
       "url_check": "valid",
       "classification": "rules",
@@ -304,6 +487,67 @@
       "topics": [
         "anthropic",
         "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "3d780be006228cce",
+      "title": "What flaws did Harvard and Stanford researchers find in Anthropic Claude's biological hypothesis #163?",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDdXWk5Pdm9NUWNhTnI4aXRub0NZQ2VHeWdhSFNZU0syWlZQMGZYWHh6cl9BajB5cXprTjFQcUF5UVhhR0FnWTlZVGlPNklJaHNIdXZpeVh1d0JiaTJOd3pjTWR4YWxtTHRsX1ZDbWhlNGdfQnpleVhyWlBiZmRmZXBWUERMc2tWRi1HeWgwcnJ3cHVOekFQcHpDNEFvR3hBM3FwdTlFYzBqNTJvR1NTWFdHc0xXME80NS1B?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDdXWk5Pdm9NUWNhTnI4aXRub0NZQ2VHeWdhSFNZU0syWlZQMGZYWHh6cl9BajB5cXprTjFQcUF5UVhhR0FnWTlZVGlPNklJaHNIdXZpeVh1d0JiaTJOd3pjTWR4YWxtTHRsX1ZDbWhlNGdfQnpleVhyWlBiZmRmZXBWUERMc2tWRi1HeWgwcnJ3cHVOekFQcHpDNEFvR3hBM3FwdTlFYzBqNTJvR1NTWFdHc0xXME80NS1B?oc=5",
+      "source": "Nacionale",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-26T19:36:45Z",
+      "collected_at": "2026-12-27T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "d81c36172e2a279a",
+      "title": "Harvard researcher flags biological errors in Anthropic’s AI-generated findings",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdHJHdFRNaGNjRHZCZGQ4eVIzWG42TFY1Q0NIZ05IWlZZTUhoNU5tRWxUcUZwald1bHBWRmRSVW1HZ0NhM3VwMFpUOXhQTG5hcXpYRmtyazFPRWZLdTNZX21IZXpYRE9UQTJrWFJqdDlJaE9uQnl2QWZVX1pUcTRsTWZiR2ZfZHZhZFJOYmt6eDZOSExYLWxmOUt0NlZib21uNUpFZWVZc0V3X3NZTUNnQ002TWw4ajIyZkdwLdIBuAFBVV95cUxNNE9hbnNVOWJNaVFTSVNURzZDSDlTTmR3Sm1YTzRtVzNYd0M5X0R2VGNjVG1kZGJlZ1ZVbjJ4X0JtejdmRHZWSmxFNFJRdWZzeGRlaWdEbTJDbU9la3pacnBzY2pLc1pWUmRhZkdvelJ6a0pTVHZzZV9CMi1PckZsWmpUREtRbnViRWFwNlF2REhYV2RGZllsR284SkpvSUxySjdHNEdOODcyczVweTAtRGhDNmY4R1Bl?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdHJHdFRNaGNjRHZCZGQ4eVIzWG42TFY1Q0NIZ05IWlZZTUhoNU5tRWxUcUZwald1bHBWRmRSVW1HZ0NhM3VwMFpUOXhQTG5hcXpYRmtyazFPRWZLdTNZX21IZXpYRE9UQTJrWFJqdDlJaE9uQnl2QWZVX1pUcTRsTWZiR2ZfZHZhZFJOYmt6eDZOSExYLWxmOUt0NlZib21uNUpFZWVZc0V3X3NZTUNnQ002TWw4ajIyZkdwLdIBuAFBVV95cUxNNE9hbnNVOWJNaVFTSVNURzZDSDlTTmR3Sm1YTzRtVzNYd0M5X0R2VGNjVG1kZGJlZ1ZVbjJ4X0JtejdmRHZWSmxFNFJRdWZzeGRlaWdEbTJDbU9la3pacnBzY2pLc1pWUmRhZkdvelJ6a0pTVHZzZV9CMi1PckZsWmpUREtRbnViRWFwNlF2REhYV2RGZllsR284SkpvSUxySjdHNEdOODcyczVweTAtRGhDNmY4R1Bl?oc=5",
+      "source": "The News International",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-26T18:31:00Z",
+      "collected_at": "2026-12-27T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
       ],
       "also_covered_by": [],
       "url_check": "valid",
@@ -731,6 +975,37 @@
       "companies": [],
       "topics": [
         "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "9a40304ad8b207ce",
+      "title": "Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain \"Obvious Biological and Chemical Constraints That Claude Has Overlooked\"",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGRCR0xyNUswLV9TWVpXVHhqdFpSSEpLdUFvTDlBM2p4NEFKeXQ3US12cS0tLVhVR25jWV9VVlRKUXFpWkFRNmlsSnFVQm1XTWs3cm4xTzRTRndkWUd1cmdJcDU2VFJDMzFtT01EUUZPTGxLS1JHX0JqZXFtVVFDRUhvR2lBWmRUMjVHQnZBZUZBVGgwLUhsREptV3FBQ1lQV3c?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGRCR0xyNUswLV9TWVpXVHhqdFpSSEpLdUFvTDlBM2p4NEFKeXQ3US12cS0tLVhVR25jWV9VVlRKUXFpWkFRNmlsSnFVQm1XTWs3cm4xTzRTRndkWUd1cmdJcDU2VFJDMzFtT01EUUZPTGxLS1JHX0JqZXFtVVFDRUhvR2lBWmRUMjVHQnZBZUZBVGgwLUhsREptV3FBQ1lQV3c?oc=5",
+      "source": "Futurism",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-26T11:50:00Z",
+      "collected_at": "2026-12-27T08:30:36Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
       ],
       "also_covered_by": [],
       "url_check": "valid",
@@ -3600,335 +3875,6 @@
         "priority_reason": "Provides useful macroeconomic and sector updates regarding B2B funding, manufacturing, and business model shifts in India.",
         "needs_validation": false,
         "validation_note": ""
-      }
-    },
-    {
-      "id": "9ec06f2c21fc724b",
-      "title": "Elon Musk Warns AI Could Get Out of Control as Anthropic's Claude Capabilities Grow",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXRfSHdIMG5lNnZfQXR4VnR5Y3Btd2pUX19PSDNCdHVyYV9BTDc0VzROZDF5WTFITzRuZkVDdmpKelFyUEdfaDNNSWpGQUctamNabmloV2RibVVYQXBwYUF1cWUwaGVGRl9PVUxBZjVXcUo2OEN5bm10SEx0aTg5c25HUzJUSGZGaGYzV1FDa25LQkRZLUtKUDF5UERNOFNCNGpxenBvMVBNU21aSTNTdVlwZUttMWg5c3c?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXRfSHdIMG5lNnZfQXR4VnR5Y3Btd2pUX19PSDNCdHVyYV9BTDc0VzROZDF5WTFITzRuZkVDdmpKelFyUEdfaDNNSWpGQUctamNabmloV2RibVVYQXBwYUF1cWUwaGVGRl9PVUxBZjVXcUo2OEN5bm10SEx0aTg5c25HUzJUSGZGaGYzV1FDa25LQkRZLUtKUDF5UERNOFNCNGpxenBvMVBNU21aSTNTdVlwZUttMWg5c3c?oc=5",
-      "source": "Mashable India",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T07:44:20Z",
-      "collected_at": "2026-12-24T08:30:37Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "33b93318171fdb7b",
-      "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLWswMzNVT25QSTRYRUNuM3gyS2cxdnVDQlkwNGFWZVhxanlqNXVrekdEM25JaVp1VlhhRGo1ZG1qWEgtQlRtcjlFNmgwenN0Vms4b1ZtOXNEQkJZTkV4R3ktU1BKSllrdUw2ZVhLcGRCYVZ6Zlg1ck0yYzhmZkVtU29iZHJ5bzE2R0UzUkNVcGY5UWR2c0J2b2lYQjRVZ24yeU85ZGpQQ2RKYWdfTTVXdEVwTkJ4WUFyYVHSAboBQVVfeXFMT2hja1E1U0N5bUFTYm91NFNLa1E3dTgxb2hpR1ZrUzhiOGZxR1Z2ZTVTazdQNHJYcmY1NFBqeW1FV2dVLVd2aDdsQlhnYVFNNVk0NXFTMmJjOXU2RFMydUo4WkRIcUhEVFRzR0pERmRnY24xeUExZFYwSkVCaVV0RzRvdk1KYkxmc1p1RW5Uc2Ewc2xtYnpaX3NyLWRwUzdIVzhTcmw1Z0pLOS1IcTZrWjR0Z1FPc2s1U0RR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLWswMzNVT25QSTRYRUNuM3gyS2cxdnVDQlkwNGFWZVhxanlqNXVrekdEM25JaVp1VlhhRGo1ZG1qWEgtQlRtcjlFNmgwenN0Vms4b1ZtOXNEQkJZTkV4R3ktU1BKSllrdUw2ZVhLcGRCYVZ6Zlg1ck0yYzhmZkVtU29iZHJ5bzE2R0UzUkNVcGY5UWR2c0J2b2lYQjRVZ24yeU85ZGpQQ2RKYWdfTTVXdEVwTkJ4WUFyYVHSAboBQVVfeXFMT2hja1E1U0N5bUFTYm91NFNLa1E3dTgxb2hpR1ZrUzhiOGZxR1Z2ZTVTazdQNHJYcmY1NFBqeW1FV2dVLVd2aDdsQlhnYVFNNVk0NXFTMmJjOXU2RFMydUo4WkRIcUhEVFRzR0pERmRnY24xeUExZFYwSkVCaVV0RzRvdk1KYkxmc1p1RW5Uc2Ewc2xtYnpaX3NyLWRwUzdIVzhTcmw1Z0pLOS1IcTZrWjR0Z1FPc2s1U0RR?oc=5",
-      "source": "South China Morning Post",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T07:00:17Z",
-      "collected_at": "2026-12-24T08:30:37Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "17944c853d9a8797",
-      "title": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
-      "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/",
-      "canonical_url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-24T06:15:24Z",
-      "collected_at": "2026-12-24T06:32:42Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "India",
-      "region_reason": "The development focuses on an India-based venture capital fund targeting Indian startups and entrepreneurs of Indian origin.",
-      "priority": "Medium",
-      "priority_score": 11,
-      "excerpt": "Update | December 24, 2026, 11:00 IST Unacademy cofounders Sumit Jain and Roman Saini have launched Longshot Capital, a venture capital fund focused on AI and deeptech startups. Fellow cofounder and former CEO Gaurav Munjal will serve as an advisory partner. In a post on X, Saini said the trio had…",
-      "companies": [
-        "Longshot Capital",
-        "Unacademy",
-        "upGrad",
-        "Pine Labs",
-        "Dhan",
-        "Seekho",
-        "Ultrahuman",
-        "Snabbit"
-      ],
-      "topics": [
-        "venture capital",
-        "artificial intelligence",
-        "deeptech",
-        "startups",
-        "martech investment"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-24T06:32:52Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that Unacademy cofounders Sumit Jain and Roman Saini have officially launched Longshot Capital, a venture capital fund focused on AI and deeptech startups, with Gaurav Munjal serving as an advisory partner. The Bengaluru-based fund plans to back 25 to 28 startups at seed and pre-Series A stages with initial cheques ranging from $500,000 to $1.5 Mn. The fund targets India-based startups and companies founded by entrepreneurs of Indian origin, spanning segments such as AI, manufacturing, space, defence, and robotics.",
-        "summary": "Unacademy cofounders Sumit Jain and Roman Saini have launched Longshot Capital, a venture fund targeting AI and deeptech startups at the seed and pre-Series A stages. (Fact) The fund plans to deploy capital across India-based startups and firms founded by entrepreneurs of Indian origin in sectors like manufacturing, space, defence, and robotics. (Fact) This institutionalises the cofounders' prior angel investing experience, which previously included backing an AI-native CRM platform named Superleap. (Fact) Interpreting this development for B2B marketers, the emergence of a new institutional fund with a specific mandate for AI and deeptech signals an expanding pool of capital for local enterprise tech innovation, which may accelerate the maturation of domestic B2B marketing automation and analytics tooling.",
-        "why_it_matters": "The launch of Longshot Capital increases the availability of early-stage capital for Indian AI and deeptech startups, which frequently build the foundational software, CRM systems, and marketing analytics tools used by B2B organisations. B2B marketing professionals should monitor the portfolio companies emerging from this fund for early access to native AI capabilities, data infrastructure improvements, and specialized automation platforms.",
-        "applications": [
-          "Evaluate early-stage AI and deeptech startups funded by Longshot Capital for potential integration into your martech stack.",
-          "Monitor portfolio companies operating in the AI-native CRM or marketing automation space for early adopter programs.",
-          "Network with the fund's general partners and advisory partners to understand upcoming enterprise technology trends in the Indian market.",
-          "Assess whether domestic deeptech advancements in data infrastructure can improve your marketing analytics attribution models."
-        ],
-        "recommendations": [
-          "What to explore/test: Keep track of Longshot Capital's initial cohort of portfolio investments to identify emerging B2B SaaS and AI tools.",
-          "Relevant tool types: Early-stage AI applications, native CRM platforms, and specialized deeptech analytics software.",
-          "Likely benefit: Gaining early access to innovative, locally-developed marketing technology solutions before broader market adoption.",
-          "Implementation considerations: Assess the stability, data privacy compliance, and integration capabilities of very early-stage startup products before deployment."
-        ],
-        "priority_reason": "While it represents a significant new source of funding for Indian AI and deeptech startups, it does not immediately change day-to-day B2B marketing operations.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "5082edf1a907cdec",
-      "title": "Anthropic's Post-IPO Reality Check: Why Model Upgrades Cannot Outrun Structural Headwinds",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdYOFZBZkc3YzFKTXVmQXVJSnJ6YnFMMEU4cjRmY2tpMW84ZFRnUmNfSmxZYk4xTGo2ejdwSWlZTFZEdFBGeXcwMHQtMHl3c1N6a0E2X3pWWWp6Z1c0XzA1OHB6eEpkYnhFQXdNUm9sWmRUZkVTV3pBXzFfa3FtSnBjZXlmaFl6WUtyUVkycVFTOUlYalhXTHotSFRTSEpDenA1V0xta0tmVVlQOXhqVHBId1g?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdYOFZBZkc3YzFKTXVmQXVJSnJ6YnFMMEU4cjRmY2tpMW84ZFRnUmNfSmxZYk4xTGo2ejdwSWlZTFZEdFBGeXcwMHQtMHl3c1N6a0E2X3pWWWp6Z1c0XzA1OHB6eEpkYnhFQXdNUm9sWmRUZkVTV3pBXzFfa3FtSnBjZXlmaFl6WUtyUVkycVFTOUlYalhXTHotSFRTSEpDenA1V0xta0tmVVlQOXhqVHBId1g?oc=5",
-      "source": "Moomoo",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T06:10:56Z",
-      "collected_at": "2026-12-24T08:30:37Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "7c055aa9366a68d2",
-      "title": "HubSpot Stock Hits Six-Year Low Despite Fivefold Profit Growth",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIUnVweEEwZGJ2VGd2ZFdxMjBIdVFIdEYtWEpXeDQwaV82MWNpdnpDT2YtYU4xUE95RFl6aVM1UUNQckF5WThOLVNGY0tMZTNkNFNYLWJ3RGVWY3Uya2xoVzBqdTdWXzFBa0IyMnpIS3ZzQWZz?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIUnVweEEwZGJ2VGd2ZFdxMjBIdVFIdEYtWEpXeDQwaV82MWNpdnpDT2YtYU4xUE95RFl6aVM1UUNQckF5WThOLVNGY0tMZTNkNFNYLWJ3RGVWY3Uya2xoVzBqdTdWXzFBa0IyMnpIS3ZzQWZz?oc=5",
-      "source": "EBC Financial Group",
-      "source_id": "gnews-hubspot",
-      "via": "Google News: HubSpot",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T05:44:00Z",
-      "collected_at": "2026-12-24T08:30:37Z",
-      "category": "analytics",
-      "category_label": "Marketing Analytics",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "hubspot"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "b0174a635cb00603",
-      "title": "Anthropic launches Claude Opus 5.6 with claimed improvements over Opus 5.5",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMlZyaG9PTlpMM1hXQ0ttei1RSlR1LU5XdUhlVWRsdzVTY2lQSC1FYmdrWTluLVpGUmI2VFFSSV9CUmZPUEphcF9ub0JYemZsbFNFMmNMQVgtUEQ0VHNOOGczMXdvcnZOTDJ3Zm9TaDhZQzN1c193?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMlZyaG9PTlpMM1hXQ0ttei1RSlR1LU5XdUhlVWRsdzVTY2lQSC1FYmdrWTluLVpGUmI2VFFSSV9CUmZPUEphcF9ub0JYemZsbFNFMmNMQVgtUEQ0VHNOOGczMXdvcnZOTDJ3Zm9TaDhZQzN1c193?oc=5",
-      "source": "Online Tech Tips",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T04:55:24Z",
-      "collected_at": "2026-12-24T06:32:42Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "High",
-      "priority_score": 13,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "b8c1337133203868",
-      "title": "The year AI went from running errands to draining wallets - and then threw a wedding",
-      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/the-year-ai-went-from-running-errands-to-draining-wallets-and-then-threw-a-wedding/articleshow/137003135.cms",
-      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/the-year-ai-went-from-running-errands-to-draining-wallets-and-then-threw-a-wedding/articleshow/137003135.cms",
-      "source": "Economic Times Tech",
-      "source_id": "et-tech",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-24T04:46:16Z",
-      "collected_at": "2026-12-24T06:32:42Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The text explicitly names India as a major market and investment destination for these AI developments.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "In 2026, artificial intelligence moved beyond answering questions to acting on people's behalf. But as AI agents took on more tasks, they also exposed gaps in security, regulation and accountability, even as India emerged as a major market and investment destination.",
-      "companies": [],
-      "topics": [
-        "artificial intelligence",
-        "ai agents",
-        "market trends",
-        "regulation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-24T06:33:02Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "Economic Times Tech reports that in 2026, artificial intelligence evolved from answering questions to acting autonomously on behalf of users. The publication notes that as AI agents assumed more responsibilities, vulnerabilities in security, regulation, and accountability were exposed. Additionally, India emerged as a significant market and investment destination for these technologies.",
-        "summary": "Economic Times Tech reports that 2026 marked a pivotal shift where artificial intelligence moved past simple conversational queries to executing tasks autonomously on behalf of users. This expansion in agentic capabilities simultaneously laid bare critical gaps in security, regulatory frameworks, and operational accountability. Against this backdrop, India solidified its position as a major market and focal point for investment in artificial intelligence. This evolution signals a fundamental change in how digital systems interact with consumers and enterprises alike.",
-        "why_it_matters": "The rise of autonomous AI agents executing tasks directly impacts B2B marketing, lead generation, and CRM workflows by shifting interaction models from human-led engagement to machine-to-machine transactions. As India establishes itself as a primary investment and adoption hub, B2B marketers operating in or targeting the region must adapt their inbound channels to accommodate autonomous agents rather than traditional human buyers. Furthermore, heightened security and accountability concerns mean marketers must rigorously ensure data privacy and transparent consent mechanisms within their automated workflows.",
-        "applications": [
-          "Audit existing lead capture forms and CRM integration points to ensure they can process interactions initiated by autonomous AI agents.",
-          "Review WhatsApp automation and email campaign flows for compliance with emerging regulatory standards around automated machine communication.",
-          "Incorporate agent-friendly data structures and clear machine-readable disclosures on landing pages targeting the Indian market.",
-          "Monitor security and authentication protocols across marketing technology stacks to protect against automated vulnerabilities highlighted in the text."
-        ],
-        "recommendations": [
-          "Explore AI-agent readiness testing tools to evaluate how well your current website and forms handle automated traffic; likely benefit is preventing lead drop-off; implementation requires cross-functional coordination with web development teams.",
-          "Audit regional compliance frameworks for automated messaging in India; likely benefit is mitigating regulatory risk; implementation involves legal and marketing operations review.",
-          "Test conversational AI flows for B2B lead qualification to handle autonomous interactions; likely benefit is early adaptation to buyer behaviour shifts; implementation requires pilot testing via CRM-integrated chatbots.",
-          "Review data privacy policies regarding automated agent data collection; likely benefit is enhanced trust and accountability; implementation requires collaboration with data security teams."
-        ],
-        "priority_reason": "It highlights a macro shift towards autonomous AI agents and India's growing market importance, though specific operational directives require validation from the full article.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article to check for specific enterprise use cases, B2B platform impacts, or exact regulatory changes mentioned beyond the high-level summary."
-      }
-    },
-    {
-      "id": "8c80ebc9602fa8cf",
-      "title": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions for just 30$: Microsoft",
-      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms",
-      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-cuts-cost-of-cyberattacks-allows-hackers-to-target-multiple-institutions-for-just-30-microsoft/articleshow/137002148.cms",
-      "source": "Economic Times Tech",
-      "source_id": "et-tech",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-24T04:41:49Z",
-      "collected_at": "2026-12-24T06:32:42Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The report originates from Microsoft and discusses global cybersecurity trends rather than a region-specific market deployment or regulation.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "Artificial intelligence is making cyberattacks cheaper to execute and easier to scale, with attackers increasingly using teams of AI agents to carry out tasks with limited human intervention, according to a new report by Microsoft, highlighting the growing challenge for organisations to detect and…",
-      "companies": [
-        "Microsoft"
-      ],
-      "topics": [
-        "artificial intelligence",
-        "cybersecurity",
-        "risk management",
-        "martech security"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-24T06:33:12Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "Economic Times Tech reports that artificial intelligence is reducing the cost of cyberattacks and enabling hackers to target multiple institutions for approximately $30. According to a Microsoft report, attackers are increasingly using teams of AI agents to execute tasks with limited human intervention, creating detection challenges for organisations.",
-        "summary": "Economic Times Tech reports, based on a Microsoft study, that artificial intelligence has dramatically lowered the cost of executing cyberattacks to around $30 while enabling attackers to scale across multiple institutions. The text highlights that threat actors are deploying teams of AI agents with minimal human intervention, making it harder for organisations to detect and halt these automated threats before they spread. As a functional interpretation for B2B marketers, this rising volume of automated attacks underlines the vulnerability of corporate networks, CRM databases, and communication channels. Security vulnerabilities could increasingly compromise lead generation data, customer records, and automated messaging infrastructure if defensive measures do not keep pace.",
-        "why_it_matters": "B2B marketing operations rely heavily on interconnected digital infrastructure, including CRM systems, email automation tools, and WhatsApp APIs, which could become targets for AI-driven breaches. A rise in cheap, scalable cyberattacks threatens customer data privacy, lead integrity, and brand trust. Marketing teams must coordinate more closely with IT and security departments to ensure that lead generation pipelines and outbound campaign servers are hardened against autonomous threat agents.",
-        "applications": [
-          "Audit existing CRM and marketing automation platforms for security vulnerabilities and unauthorized access risks",
-          "Review authentication protocols for outbound email domains and WhatsApp business accounts to prevent spoofing or compromise",
-          "Collaborate with IT security to educate marketing operations staff on recognizing AI-driven social engineering and phishing campaigns",
-          "Ensure lead capture forms and data storage comply with strict security standards to protect prospect data from cheap, automated exfiltration attempts"
-        ],
-        "recommendations": [
-          "Explore multi-factor authentication and strict access controls across all marketing technology platforms; relevant tool types include identity and access management systems; likely benefit is reduced risk of unauthorized platform access; implementation considerations include user friction and administrative overhead.",
-          "Test email authentication standards such as SPF, DKIM, and DMARC; relevant tool types include email security checkers; likely benefit is protection against domain spoofing by automated threat actors; implementation considerations include coordination with IT and DNS management.",
-          "Review data privacy policies and consent collection mechanisms for inbound leads; relevant tool types include compliance and consent management platforms; likely benefit is minimized exposure if a database is targeted; implementation considerations include regional regulatory alignment.",
-          "Audit third-party marketing vendor integrations and API keys; relevant tool types include API security monitors; likely benefit is closing backdoors exploited by cheap AI-driven reconnaissance tools; implementation considerations include potential disruption to live campaign data flows."
-        ],
-        "priority_reason": "While it highlights an important macro trend regarding AI security risks affecting digital infrastructure, it does not introduce a direct platform change or deadline for B2B marketers.",
-        "needs_validation": true,
-        "validation_note": "Verify the full Microsoft report details, specific attack vectors mentioned, and any recommended defensive frameworks for enterprise technology stacks."
       }
     }
   ]
