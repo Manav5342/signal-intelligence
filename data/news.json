@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-28T00:34:10Z",
-    "last_successful_update": "2026-12-28T00:34:10Z",
+    "generated_at": "2026-12-28T07:15:14Z",
+    "last_successful_update": "2026-12-28T07:15:14Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,24 +18,25 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-28T00:30:31Z",
-      "finished_at": "2026-12-28T00:34:10Z",
+      "started_at": "2026-12-28T07:11:09Z",
+      "finished_at": "2026-12-28T07:15:14Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
-      "sources_ok": 31,
-      "sources_failed": 1,
-      "new_articles": 58,
-      "skipped_stale": 907,
-      "skipped_irrelevant": 156,
+      "sources_ok": 30,
+      "sources_failed": 2,
+      "new_articles": 59,
+      "skipped_stale": 2277,
+      "skipped_irrelevant": 164,
       "invalid_urls": 0,
-      "duplicates_merged": 2,
+      "duplicates_merged": 1,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 58,
+      "archived_out": 59,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
+        "source:gnews-hubspot: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=HubSpot+announces+OR+HubSpot+launches+OR+HubSpot+AI&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     "ai_enabled": true,
@@ -43,6 +44,461 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "20b668cb2ae0e8ba",
+      "title": "Anthropic CEO Dario Amodei says he uses Claude to make company decisions—here is how he does it",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmo2NHM0UGV6LWtnWDNodzB2RnFiQUEyQ0xQcUFsTTNJWVhjZTFlR2RsZmZuMmFKcG83MmYyUm94NlRMZWFDc29KWld1NXY3eUZyeG5FdTBRT3EydENFcWJQWDl0d1R5WFdoSk5rN1B0QmVBR2k1Y0xjcFpwbmJ0VGFmN0Vaa0YtSUI5UjVqUGpFbC1zQ1dwOEM2cEx4azdKbVNPYXpXTUNTTUdxZXRnYTd0VEo4QmVBMmYwd2FFcTJiSEszSE5LNkhQeU9fVXQwZ1BEckV0WTR1QlNJTVNwVUZjZG83YXVySkxLTll5YXZ1OGtkT0xCaGMzQdIBgAJBVV95cUxNX1l3UzY5TEpza3pVY25MaFVTVXg0UUtjMEVTcV8tbFNPVTQ5X2pnZUNsSWpxNWxrZlRzOXFSQlVXMnlCUEJXdV81Q3ZBdzd2cVpBWF9iLVRRejdtSzZVY3I5Q0stYlBMSmlyQTZod0RZSFk0OGxudFRGWFpJSGgwdjFnZXd2Y0FXWDFtRHlTY3dqOTQ4dHo3QmlhZXRVdWlSN0JjTWpLdUdvenFGaWhETGNIdnNYNXNOVml4anhUYXJINGpqbFJSY3otSWRzaTB3a1pLX2tYblpQMlVtd1hoeFg4ZFd6ZU9RMGVuZzRvRTZ3R195ZldTVlN2NnhhczAx?oc=5",
+      "source": "Livemint",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-28T06:06:56Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "restricted",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "ecf1f586fa5e33ce",
+      "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+      "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+      "canonical_url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-28T06:02:48Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "India",
+      "region_reason": "The development directly concerns Indian government regulations, statements by Union Minister Ashwini Vaishnaw, MeitY consultation papers, and the Information Technology Act, 2000.",
+      "priority": "High",
+      "priority_score": 6,
+      "excerpt": "The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini Vaishnaw said, outlining its position on their responsibility for user safety. In an interview with Mint, Vaishnaw said the distinction between…",
+      "companies": [
+        "MeitY",
+        "CAIT"
+      ],
+      "topics": [
+        "AI Regulation",
+        "Safe Harbour",
+        "WhatsApp Interoperability",
+        "Legal Liability",
+        "India Tech Policy"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-28T07:11:45Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that Union Electronics and IT Minister Ashwini Vaishnaw stated the Centre views generative AI companies as service providers rather than intermediaries, impacting their potential eligibility for safe harbour protection under Section 79 of the Information Technology Act, 2000. Inc42 also reports that MeitY has released consultation papers on AI regulation and online safety open for feedback until January 31, 2027, which include proposals for messaging platform interoperability, child safety safeguards, and deepfake action. Additionally, CAIT secretary general Praveen Khandelwal has written to Vaishnaw requesting the establishment of a national AI Regulatory Board.",
+        "summary": "Inc42 reports on the Indian government's emerging regulatory stance classifying generative AI developers as service providers rather than intermediaries, shifting product safety responsibilities onto companies akin to physical product manufacturers. Vaishnaw indicated that platforms modifying content via algorithms or failing to meet strict conditions may lose safe harbour protection under Section 79 of the IT Act. The developments stem from new MeitY consultation papers covering AI accountability, deepfakes, and cross-platform messaging interoperability, with feedback open until January 31, 2027. Concurrently, industry bodies like CAIT are pushing for a dedicated national AI Regulatory Board to oversee compliance, digital impersonation standards, and mandatory safety assessments.",
+        "why_it_matters": "For B2B marketers operating in or targeting India, this regulatory shift increases compliance and liability risks associated with using generative AI tools for lead generation, content creation, and customer communication. If AI providers lose safe harbour protection and face stricter developer accountability, B2B brands deploying third-party AI models or automated agents must rigorously vet their tech stacks for safety and compliance. Furthermore, proposed messaging interoperability (such as cross-app communication for WhatsApp) could reshape conversational marketing and WhatsApp automation strategies by altering how businesses reach audiences across different applications.",
+        "applications": [
+          "Audit current generative AI tool vendors used for B2B content creation, lead scoring, and automated outreach to assess their legal and safety compliance under proposed Indian regulations.",
+          "Prepare feedback submissions on the MeitY consultation papers ahead of the January 31, 2027 deadline to address enterprise marketing use cases.",
+          "Review WhatsApp automation workflows and customer engagement frameworks in anticipation of potential cross-platform interoperability changes.",
+          "Incorporate strict data provenance, watermarking, and transparency checks for all AI-generated marketing assets and campaigns targeting the Indian market."
+        ],
+        "recommendations": [
+          "Explore legal and vendor risk assessments with enterprise procurement to evaluate AI vendor liabilities.",
+          "Utilize compliance management tool types to track evolving AI regulations and data localization mandates in India.",
+          "Test alternative conversational marketing workflows to ensure readiness if messaging platform interoperability rules are enacted.",
+          "Implement internal governance guidelines for AI usage in marketing campaigns to mitigate brand safety risks."
+        ],
+        "priority_reason": "Changes to AI legal classifications, safe harbour provisions, and developer accountability in India directly impact how B2B companies deploy marketing automation, generative AI, and messaging tools.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "056848d6c6281194",
+      "title": "Anthropic sparks privacy concerns over Claude's reported user-tracking device",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZmpMOWx1QUdLNHpLNmxEZ0JIN2dGbGQzU1hkWU0tZGlzRFNYcE1raFNKLXEtMTNhZnJKZ0ljc0xWX0FTbTVXX0tBVEhiTFY2XzNzejc1dFpidkVjNDhLRkR3VTN1VFhtTkJNRUM2d3NsM0dBd3dkcGtVdHczMGVTdlF3aUt2U0lHbmc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZmpMOWx1QUdLNHpLNmxEZ0JIN2dGbGQzU1hkWU0tZGlzRFNYcE1raFNKLXEtMTNhZnJKZ0ljc0xWX0FTbTVXX0tBVEhiTFY2XzNzejc1dFpidkVjNDhLRkR3VTN1VFhtTkJNRUM2d3NsM0dBd3dkcGtVdHczMGVTdlF3aUt2U0lHbmc?oc=5",
+      "source": "AOL.com",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-28T05:56:00Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "2cf5c96099fae88f",
+      "title": "Former BARC India Head of Validation and Analytics Vijay Subramanian no more",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUTRzZEFMOHRMYWN4RGVvWUN2TW9jWWpmdFpyZkNQTGlaOU8tMkhZdUh2eV9Pakh6cHJrY0NGa295WVBGRVJneEMyUE9OQXFWa2tIbDdwLXFkUFU4eDJFTjZjUkFtUlRSWEtLazlzWGhSV0w4SmItSFhfMGo5Z2ZCMUdxTVNsSHdwbGQwNkV5SU1SbmIzbjU2R25BZ09FbUxGN3p3d3JDazJBVEtmd0hFd1NFTEd5RUpJM3psZEZyT0l6ZFI0VV8yS09WdlhnOEdycjM4?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUTRzZEFMOHRMYWN4RGVvWUN2TW9jWWpmdFpyZkNQTGlaOU8tMkhZdUh2eV9Pakh6cHJrY0NGa295WVBGRVJneEMyUE9OQXFWa2tIbDdwLXFkUFU4eDJFTjZjUkFtUlRSWEtLazlzWGhSV0w4SmItSFhfMGo5Z2ZCMUdxTVNsSHdwbGQwNkV5SU1SbmIzbjU2R25BZ09FbUxGN3p3d3JDazJBVEtmd0hFd1NFTEd5RUpJM3psZEZyT0l6ZFI0VV8yS09WdlhnOEdycjM4?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-exchange4media",
+      "via": "Google News: exchange4media",
+      "credibility": "aggregator",
+      "published_at": "2026-12-28T05:48:30Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "India",
+      "region_reason": "Headline references India-specific context (india).",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "analytics"
+      ],
+      "also_covered_by": [],
+      "url_check": "restricted",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "a5bb320af33d7eb4",
+      "title": "Agents, fintech, content: test your business creativity with Edition 263 of our weekly quiz!",
+      "url": "https://yourstory.com/2026/12/agents-fintech-content-creativity-quiz-entrepreneur-education",
+      "canonical_url": "https://yourstory.com/2026/12/agents-fintech-content-creativity-quiz-entrepreneur-education",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-28T05:36:05Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "India",
+      "region_reason": "The article focuses on Indian startups, founders, regional language distribution, and domestic financial inclusion initiatives.",
+      "priority": "Medium",
+      "priority_score": 9,
+      "excerpt": "Lateral Sparks, the weekly quiz from YourStory, tests your domain knowledge, business acumen, and lateral thinking skills (see the previous edition here ). In this 263rd edition of the quiz, we present issues tackled by real-life entrepreneurs in their startup journeys. What would you do if you…",
+      "companies": [
+        "Curium",
+        "QUIPU",
+        "Pratilipi",
+        "Oolka",
+        "Zishta",
+        "Suta",
+        "Boond Fragrances",
+        "Aavaran"
+      ],
+      "topics": [
+        "Generative Engine Optimisation",
+        "Agentic AI",
+        "Regional Content",
+        "Fintech AI"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-28T07:11:55Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports in its weekly quiz, Edition 263, on various startup solutions involving AI, fintech, and content creation. Curium, founded by Ameet Deshpande, Vishvak Murahari and Karthik Narasimhan, helps brands improve visibility in AI-generated recommendations through generative engine optimisation (GEO). QUIPU, founded by Naren Meadem, builds long-term enterprise memory systems for complex engineering workflows. Pratilipi operates an Indian-language content platform hosting over 21 million stories across 12 languages, while fintech startup Oolka, founded by Utkrishta Kumar, has onboarded over 15 million users for its AI-powered personal finance agent, Dhruva.",
+        "summary": "YourStory's weekly quiz highlights real-world entrepreneurial challenges and solutions across generative engine optimisation, enterprise agent memory, regional language scaling, and AI-driven personal finance. Curium addresses brand discovery in AI-driven search models, whereas QUIPU tackles persistent learning gaps in agentic AI. Additionally, Pratilipi demonstrates scale in regional Indian-language storytelling, and Oolka leverages AI to offer personalised financial guidance. These examples showcase emerging startup approaches to modern visibility, automation, and content distribution.",
+        "why_it_matters": "For B2B marketers, the rise of generative engine optimisation (GEO) via platforms like Curium signals a fundamental shift away from traditional SEO towards influencing AI-generated product recommendations. Agentic AI memory management impacts how marketing automation and lead qualification agents retain context and improve efficiency over time. Furthermore, the growth of regional language platforms like Pratilipi underlines the commercial necessity of localized, multi-language engagement strategies in diverse markets like India.",
+        "applications": [
+          "Optimising B2B brand content for visibility within AI-generated recommendation platforms and large language models (GEO)",
+          "Deploying AI agents with persistent enterprise memory to maintain consistent customer interaction history across marketing and sales operations",
+          "Expanding multi-lingual lead generation and content campaigns across regional Indian languages to tap into under-served audiences",
+          "Integrating AI-driven financial agents or personalized advisory tools into B2B fintech marketing funnels for contextual user decision-making"
+        ],
+        "recommendations": [
+          "Explore generative engine optimisation strategies to audit and improve your brand visibility in AI search outputs; look into AI visibility tools; benefit will be capturing non-traditional search traffic; consider resource allocation for prompt-based content creation.",
+          "Evaluate marketing automation platforms for advanced agent memory retention capabilities; test CRM-integrated long-term memory solutions; benefit will be reduced context loss during multi-touch lead nurturing; consider data privacy and security compliance.",
+          "Test regional language content campaigns using localisation workflows; use multi-lingual content platforms or AI translation tools; benefit will be higher engagement in Tier-2 and Tier-3 markets; ensure native human review for accuracy.",
+          "Audit current lead generation workflows for AI integration opportunities; test conversational AI applications with deep user profiling; benefit will be higher conversion rates through tailored value propositions; consider initial integration complexity with existing tech stacks."
+        ],
+        "priority_reason": "It offers useful background on emerging trends like generative engine optimisation and agentic memory that will influence B2B marketing tactics.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "adee37d8bf830168",
+      "title": "Anthropic disables hidden Claude Desktop 'umber-finch' device check",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbEUzZHFNdXRxTEFkTGdNdXFjaE5ndXdGZ0VrTmh3RnFKM3lZZ1pEZERSUExCeXVyREtrdTNBLUZYZV8yRk1ieV92anR4YU9VVXZ4VWlmLXFKbVdqbU5FVWVmSFNRbFQzRHR2aW1nMFkxZ2w1YlZZZ0FwdlphUkhQc2FQWFdqZGI5dHdmcFFfQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbEUzZHFNdXRxTEFkTGdNdXFjaE5ndXdGZ0VrTmh3RnFKM3lZZ1pEZERSUExCeXVyREtrdTNBLUZYZV8yRk1ieV92anR4YU9VVXZ4VWlmLXFKbVdqbU5FVWVmSFNRbFQzRHR2aW1nMFkxZ2w1YlZZZ0FwdlphUkhQc2FQWFdqZGI5dHdmcFFfQQ?oc=5",
+      "source": "MLQ.ai",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-28T05:05:08Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "a5337b7e691479fb",
+      "title": "License to kill for AI? Anthropic engineer says Claude should be allowed to kill in some cases",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeXNWVmh4V25mNkV2WkxKalFwV0lwNVliaFB3UHJzZVVtLWlGbUVxTUtUX051TW1ZVkk2d18zeXBySEJJVjk0X2FKY3dqcUFmazl1d0dqMEkwVHFVNEM5TWxoNEVFMDRtQW51Sm5VMEFSdVZrdWR5aXZSLTBMTXloUDVHYkRSeGp1cWlsZjFNSEM0QkktbHhtQVdueGh5WGZoZnFES3NNNXNOLVNFZVBOUTdBN0dfY3Njd1VhbXQ2Y2w2MHRfTVNkRHE3VGV3d3BFWUVHWGxhZF9JeWVlbi1XMEs5VTlkb0pqVHUtR3BieGwyd9IB9wFBVV95cUxNa1hLanFMV2x2SW45TFg2OFNGd2JfT2pjZUkwaXU5alp1QktZSXdjbk02WjRkMDM0eC1FTWQ2SkRockh6dHdLdk1YN1dBVVo2NWpXQ0xmMlVRNFZwNDA4TGlEbkU0V0YzYUFrY01QRE1NRlMyNThxdXJKMFFFaVJBNm5DZFNNdGRmNkNoM1NxUi14aUZZTzg4b2xZY25QX3V1ajEybGFZZGVKZ1dhWEM0WThNOUFEb3hQY01MQnJ4U1RUNlFicTNyZ2hIRVRpTy02czNnaTZXVFZqT25RX0NvcVRSdUNSZXVMTUlNTlM1S293Vk5UVjIw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeXNWVmh4V25mNkV2WkxKalFwV0lwNVliaFB3UHJzZVVtLWlGbUVxTUtUX051TW1ZVkk2d18zeXBySEJJVjk0X2FKY3dqcUFmazl1d0dqMEkwVHFVNEM5TWxoNEVFMDRtQW51Sm5VMEFSdVZrdWR5aXZSLTBMTXloUDVHYkRSeGp1cWlsZjFNSEM0QkktbHhtQVdueGh5WGZoZnFES3NNNXNOLVNFZVBOUTdBN0dfY3Njd1VhbXQ2Y2w2MHRfTVNkRHE3VGV3d3BFWUVHWGxhZF9JeWVlbi1XMEs5VTlkb0pqVHUtR3BieGwyd9IB9wFBVV95cUxNa1hLanFMV2x2SW45TFg2OFNGd2JfT2pjZUkwaXU5alp1QktZSXdjbk02WjRkMDM0eC1FTWQ2SkRockh6dHdLdk1YN1dBVVo2NWpXQ0xmMlVRNFZwNDA4TGlEbkU0V0YzYUFrY01QRE1NRlMyNThxdXJKMFFFaVJBNm5DZFNNdGRmNkNoM1NxUi14aUZZTzg4b2xZY25QX3V1ajEybGFZZGVKZ1dhWEM0WThNOUFEb3hQY01MQnJ4U1RUNlFicTNyZ2hIRVRpTy02czNnaTZXVFZqT25RX0NvcVRSdUNSZXVMTUlNTlM1S293Vk5UVjIw?oc=5",
+      "source": "India Today",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-28T05:02:43Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "1ea8ce93c7c22643",
+      "title": "Anthropic caught secretly checking 130 PC details on Claude Desktop and now turns it off",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1lNWkhuNjJENm0yb29IRU5qTzBPWFlKZlFQUDBPRFgwempQMzNQck5LZ2x1dFhnSjVlZFhwdkNTSWZsNUhHQnNkNEhfUG9zcGlYaG1mOGljYWZ0WndlUVdYWkFnZ2w2TTlDa1FpUG95alp3QVFCU0dUTHFLSDNHUEVsWFMwSkt3by1jejlfOW1YSjcweklpNGRpa0hPc3QzVExtVU83bklPOFRPWWhFbW9BZlVTYkUtcThWaXFzeG83UzBQT3JpeVlCTWdab1NENC1OLWZaZHNXZVRKRHM3NHB3ejZfTmtYNDFj0gHwAUFVX3lxTE4wMmhaUzE2Um9jX1hQQm5zSzFUOUpvODZyUkhIdTZkS1ZqMmQ5aHU5b0VCc3ZVMWZsTVJ5M3hLY0szYmZaUzlhMmJjNThlSzQ3YkhJWGJDbEg5cDhUVU9wR3BWc21kNnBXSlJHZ0VLTXg4QUp2aHdjSWoydU9saXJ4VlU1M0ZjUE1lSDZHX1ZSRzFKTGtheEdaUGcxalpXWV9ZYWZoWXkxMWhfLVVXU3ZQSDJJX2p4MGhpbnJmNElfM0xtNHY3VFd5ekVQa3pCeFU4M2FnVXJJaDNuQWNDamdFb011NXozd29XTmpNZC1WLQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1lNWkhuNjJENm0yb29IRU5qTzBPWFlKZlFQUDBPRFgwempQMzNQck5LZ2x1dFhnSjVlZFhwdkNTSWZsNUhHQnNkNEhfUG9zcGlYaG1mOGljYWZ0WndlUVdYWkFnZ2w2TTlDa1FpUG95alp3QVFCU0dUTHFLSDNHUEVsWFMwSkt3by1jejlfOW1YSjcweklpNGRpa0hPc3QzVExtVU83bklPOFRPWWhFbW9BZlVTYkUtcThWaXFzeG83UzBQT3JpeVlCTWdab1NENC1OLWZaZHNXZVRKRHM3NHB3ejZfTmtYNDFj0gHwAUFVX3lxTE4wMmhaUzE2Um9jX1hQQm5zSzFUOUpvODZyUkhIdTZkS1ZqMmQ5aHU5b0VCc3ZVMWZsTVJ5M3hLY0szYmZaUzlhMmJjNThlSzQ3YkhJWGJDbEg5cDhUVU9wR3BWc21kNnBXSlJHZ0VLTXg4QUp2aHdjSWoydU9saXJ4VlU1M0ZjUE1lSDZHX1ZSRzFKTGtheEdaUGcxalpXWV9ZYWZoWXkxMWhfLVVXU3ZQSDJJX2p4MGhpbnJmNElfM0xtNHY3VFd5ekVQa3pCeFU4M2FnVXJJaDNuQWNDamdFb011NXozd29XTmpNZC1WLQ?oc=5",
+      "source": "India Today",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-28T04:55:29Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "c17fb79cbf7ae063",
+      "title": "Ant Group blocks Anthropic, Japan snowstorm disrupts tourists: 5 weekend reads",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONHhQZXV3VUlnNnVHZTY5YTFRSnJ4Ym45bEJjWEV4UHhINERpUnlLQm11RzFsTUtJbXVjSkVOUnRKZFZ2a0lBN1BOSS1Ja2ZLU3c0d05GRG9zb01ndWJObkpFckZwTkZyMUNPSjA2Y0VTeU03QTBtQ2MwU01TX0VNQWFVOE5IeWR0NDJ3SlR4S29WYm50d0ZfQmhKNlF2Vl9vdU5HZ0VkYVVNU1pnRWlEYUhieHktMDJYSXpva3IwVnNja19Fa1BrSERHX0NDMlVP0gHQAUFVX3lxTE9EQmswOFU1d3VWbFVuejV3TUJ4N0JrS3JyVUJtdURaUGd2Y2xCRE52UEZzRlZLNkY5eVRHTEo5MTZnaUxCSzhBeFpaMlhNYlNHTDRXczFvb0x5NllWbUF2YTNnckhJTE94dzNPc1NZaVRfbmZVRGg2SnIwaFBHdkNpV1NxcW56YWI2YVQtVEVMbFhRY2dUaHBVWUVsbi1BOUFaU05MdDNsbWFLcUJqelV1NEhsNi1HWGFiRnFpS0xVV2U4eW5ra295ODItTFJsZzg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONHhQZXV3VUlnNnVHZTY5YTFRSnJ4Ym45bEJjWEV4UHhINERpUnlLQm11RzFsTUtJbXVjSkVOUnRKZFZ2a0lBN1BOSS1Ja2ZLU3c0d05GRG9zb01ndWJObkpFckZwTkZyMUNPSjA2Y0VTeU03QTBtQ2MwU01TX0VNQWFVOE5IeWR0NDJ3SlR4S29WYm50d0ZfQmhKNlF2Vl9vdU5HZ0VkYVVNU1pnRWlEYUhieHktMDJYSXpva3IwVnNja19Fa1BrSERHX0NDMlVP0gHQAUFVX3lxTE9EQmswOFU1d3VWbFVuejV3TUJ4N0JrS3JyVUJtdURaUGd2Y2xCRE52UEZzRlZLNkY5eVRHTEo5MTZnaUxCSzhBeFpaMlhNYlNHTDRXczFvb0x5NllWbUF2YTNnckhJTE94dzNPc1NZaVRfbmZVRGg2SnIwaFBHdkNpV1NxcW56YWI2YVQtVEVMbFhRY2dUaHBVWUVsbi1BOUFaU05MdDNsbWFLcUJqelV1NEhsNi1HWGFiRnFpS0xVV2U4eW5ra295ODItTFJsZzg?oc=5",
+      "source": "South China Morning Post",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-28T04:15:06Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "05324e702a362d2b",
+      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+      "url": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
+      "canonical_url": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
+      "source": "Economic Times Tech",
+      "source_id": "et-tech",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-28T02:14:40Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The policy update applies globally to users of Google DeepMind's Gemini models without regional restriction.",
+      "priority": "Low",
+      "priority_score": 13,
+      "excerpt": "Google DeepMind, an AI lab under Google, also said in a blog post that it will be updating its Generative AI Prohibited Use Policy to make it even more explicit that using their models to reduce the security of widely used encyrption software is prohibited. It did not specify any action against…",
+      "companies": [
+        "Google",
+        "Google DeepMind"
+      ],
+      "topics": [
+        "AI Safety",
+        "Generative AI",
+        "Policy Updates",
+        "Cybersecurity"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-28T07:11:22Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Economic Times Tech reports that Google DeepMind announced updates to its Generative AI Prohibited Use Policy via a blog post. The update explicitly prohibits using their models to reduce the security of widely used encryption software. The report notes that Google did not specify any actions to be taken against users who violate this policy.",
+        "summary": "Google DeepMind has updated its Generative AI Prohibited Use Policy to explicitly ban the use of its models for weakening widely used encryption software. While this is a policy-level safeguard rather than a technical feature, it highlights the growing regulatory and security scrutiny surrounding generative AI capabilities. However, the absence of stated enforcement mechanisms leaves questions open regarding how strictly this policy will be monitored or penalized. For B2B organizations building on or utilizing Gemini, this serves as a compliance guideline rather than an immediate technical constraint.",
+        "why_it_matters": "As AI models become more tightly integrated into software development and data security operations, policy changes by major providers like Google establish industry precedents for acceptable use. B2B marketers and technical teams must ensure that any custom applications, security analyses, or data handling workflows built on Gemini align with these updated prohibited use guidelines to avoid sudden access revocation or compliance breaches.",
+        "applications": [
+          "Audit internal and vendor-facing generative AI use cases to ensure they do not intersect with restricted security or cryptography tasks.",
+          "Review and update corporate AI usage policies to reflect Google DeepMind's expanded prohibited use guidelines.",
+          "Brief development and technical integration teams on acceptable boundaries when deploying Google models for software development support."
+        ],
+        "recommendations": [
+          "Explore internal AI governance frameworks; tool type: Governance and Compliance Software; benefit: Ensures alignment with provider policies; implementation consideration: Requires cross-functional review with legal and engineering teams.",
+          "Test current prompt monitoring workflows; tool type: LLM Security and Guardrail Tools; benefit: Prevents unintentional policy violations by end-users; implementation consideration: Must be updated as platforms change their terms.",
+          "Review third-party vendor contracts involving Gemini integrations; tool type: Contract Management Systems; benefit: Identifies liability if underlying model policies are breached; implementation consideration: Involves legal oversight."
+        ],
+        "priority_reason": "It represents a policy update rather than a direct platform, pricing, or marketing operations change.",
+        "needs_validation": true,
+        "validation_note": "Verify the full Google DeepMind blog post to check for any specific enforcement timelines or additional technical limitations mentioned beyond the excerpt."
+      }
+    },
+    {
+      "id": "53ac9b3feeb5ebf0",
+      "title": "AI has made building cheap. So why are startups still failing?",
+      "url": "https://yourstory.com/2026/12/ai-startups-product-market-fit-customer-timing-venture-capital",
+      "canonical_url": "https://yourstory.com/2026/12/ai-startups-product-market-fit-customer-timing-venture-capital",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-28T02:00:00Z",
+      "collected_at": "2026-12-28T07:11:09Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The article explicitly discusses Indian government startup recognition numbers and Commerce Ministry filings in Parliament.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "For close to 20 years, the hardest part of tech was simply getting something to work. If you wanted to put a prototype in front of a customer, you needed a team of engineers, months of build time, and a fair amount of capital before anyone saw anything. AI has knocked that barrier down. A small…",
+      "companies": [
+        "YourStory",
+        "CB Insights",
+        "ICONIQ Capital",
+        "HyKr Venture Studio"
+      ],
+      "topics": [
+        "product-market fit",
+        "unit economics",
+        "startup failures",
+        "inference costs",
+        "go-to-market strategy"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-28T07:12:06Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that while artificial intelligence has made building prototypes and automating workflows faster and cheaper, startup failure rates remain high because founders are building the wrong things without proving demand. According to CB Insights data cited in the text, over 40% of venture-backed startups fail due to a lack of product-market fit, bad unit economics, or wrong timing, while Commerce Ministry filings in India show 6,789 recognised startups have officially shut down, led by 875 closures in IT services. The author, Mr. Krishna Dunthoori, notes that AI-native products run gross margins around 50% due to inference costs, which is well below the traditional 75%+ SaaS benchmark.",
+        "summary": "YourStory features an analysis by Mr. Krishna Dunthoori arguing that AI has drastically reduced the cost of building software, which often misleads founders into mistaking a working prototype for genuine market demand. The text highlights that despite rapid development cycles, foundational commercial hurdles like trust, enterprise sales cycles, security reviews, and low gross margins caused by high LLM inference costs remain unsolved by code generation alone. Consequently, the author suggests the competitive advantage has shifted from rapid building to rapid learning and validating willingness to pay. Our interpretation indicates this directly impacts go-to-market strategies, forcing B2B marketers to focus heavily on early customer feedback loops and unit economics rather than sheer product output.",
+        "why_it_matters": "For B2B marketers, the commoditisation of software means feature parity happens overnight, rendering traditional product-led differentiation ineffective. High inference costs and thin gross margins mean customer acquisition strategies must account for unit economics early, avoiding unprofitable growth traps. Marketers must build robust systems for validating market demand and proving measurable ROI rather than relying solely on flashy product demos.",
+        "applications": [
+          "Design rigorous pre-launch validation campaigns to test real willingness to pay before committing budget to full product launches.",
+          "Incorporate customer acquisition cost (CAC) and usage-based inference overhead into your go-to-market pricing models.",
+          "Develop content and sales enablement collateral that directly addresses enterprise procurement, security reviews, and verifiable ROI.",
+          "Shorten marketing feedback loops by using AI tools to gather and analyse buyer objections faster rather than just creating campaign assets."
+        ],
+        "recommendations": [
+          "Explore customer interview and survey automation tools to validate demand before launching new B2B campaigns; expected benefit is reduced wasted ad spend; implementation consideration requires disciplined adherence to negative feedback.",
+          "Test pricing models that account for AI inference and delivery overhead; expected benefit is protection of gross margins; implementation consideration involves aligning sales teams on value-based pricing.",
+          "Audit current lead generation funnels to ensure they measure deep engagement and pipeline velocity rather than just demo requests; expected benefit is higher quality sales-marketing alignment; implementation consideration requires CRM tracking updates.",
+          "Implement structured pilot frameworks for enterprise prospects; expected benefit is shorter sales cycles and better conversion rates; implementation consideration involves defining strict success metrics with the product team."
+        ],
+        "priority_reason": "It offers strategic insights into market realities and unit economics for tech and B2B startups, though it does not announce an immediate platform or policy change.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
     {
       "id": "91b9ec8576c25ff8",
       "title": "Three Major AI Companies Release 40 Models Combined in 2026; U.S. Government Directive Halts Service, Safety Regulation Debate Reignites at Year-End",
@@ -3276,411 +3732,6 @@
       "companies": [],
       "topics": [
         "b2b"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "9babd84b6a3af639",
-      "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures - Nautilus",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRU5aeUU1cFlydFViMEk1SmhCc1R0bzJOdnRoX3AtSzVvajROaVdnWlF1VFRkR0xzMmdiRmV0WTF6RFFCNWxvUkpaOHpEaS1mWkEzV1gtZnYweEp4dENWeU1YVjE4ekZydXBVeGxILU5sRndud2tpck9MZ0lYMVpyLXBOSUR2RVBUemNqZWFPcmMxZFhJXzBINXEtMA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRU5aeUU1cFlydFViMEk1SmhCc1R0bzJOdnRoX3AtSzVvajROaVdnWlF1VFRkR0xzMmdiRmV0WTF6RFFCNWxvUkpaOHpEaS1mWkEzV1gtZnYweEp4dENWeU1YVjE4ekZydXBVeGxILU5sRndud2tpck9MZ0lYMVpyLXBOSUR2RVBUemNqZWFPcmMxZFhJXzBINXEtMA?oc=5",
-      "source": "Nautilus | Science Connected",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T20:01:36Z",
-      "collected_at": "2026-12-25T00:30:32Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "bf57a43fa655d4b6",
-      "title": "'No Model on Our Benchmark Has Been This Accurate,' Says DualEntry Co-Founder Benedict Dohmen of Anthropic's Claude. ANT Just Gained 80% in a Month and Hit a Record High",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVXNJWF9wVUNCVUZsZlVSNmVKRGtOV0VsbGlqVFRUdE9hU3EwRDQyTzZnblVjbzBKbE96S0ZlVF9uZVlWMzRGY0VCWXVHeGxiOW9GZUR1UmJvbUhQczBrLXNBVUg4bVR2b0ZudGlKZlRhS1loZGliempJQl9QTjZubnRSdnNwS05xMmVhaW9wcmxzNUtITDZKZUNyMF9ucTJzVzlzVWVZNVZIQkZkOHdaV2VhcGMtQ2JKN0dwQmtGbmdlMlpOdlZlSGhpdzQyWnQwM0huQUJ3QlFFeV9IM3A3Y2hkbG1sTUdLaVBQZzlSVkxmNXNrMFFGcURZWmN1MjlqMWFIaFMtd2hXWms1WmNFN2V4VG0yV0U?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVXNJWF9wVUNCVUZsZlVSNmVKRGtOV0VsbGlqVFRUdE9hU3EwRDQyTzZnblVjbzBKbE96S0ZlVF9uZVlWMzRGY0VCWXVHeGxiOW9GZUR1UmJvbUhQczBrLXNBVUg4bVR2b0ZudGlKZlRhS1loZGliempJQl9QTjZubnRSdnNwS05xMmVhaW9wcmxzNUtITDZKZUNyMF9ucTJzVzlzVWVZNVZIQkZkOHdaV2VhcGMtQ2JKN0dwQmtGbmdlMlpOdlZlSGhpdzQyWnQwM0huQUJ3QlFFeV9IM3A3Y2hkbG1sTUdLaVBQZzlSVkxmNXNrMFFGcURZWmN1MjlqMWFIaFMtd2hXWms1WmNFN2V4VG0yV0U?oc=5",
-      "source": "24/7 Wall St.",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T17:54:00Z",
-      "collected_at": "2026-12-25T06:42:53Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "restricted",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "b6ce266e974c2a64",
-      "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWGo2LVJCdXpKaUhGbUI0dnhIYkZXSlVMbU5VOUx1ZTd6YUZINVhEZ19YWGd4Q1lBVVZTRVRTd0RGVTdpS2FyZTZ6bVRNLWpmR3pZN1NLZEdTbTFKS0IxSU9FYVNlaElRZHVxS21NZWJBcnFiZ1NISU9ENXJuSlJUZlNIVFgzOWJheTZ5RmdvalJQWFFnUkNVUktWT29xR3lma3hBdklWd1d3S2RUTUtYamtjUzcwWUFEUlR3SnNXZ3F5c0xNNTdmM0hHNmZIZw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWGo2LVJCdXpKaUhGbUI0dnhIYkZXSlVMbU5VOUx1ZTd6YUZINVhEZ19YWGd4Q1lBVVZTRVRTd0RGVTdpS2FyZTZ6bVRNLWpmR3pZN1NLZEdTbTFKS0IxSU9FYVNlaElRZHVxS21NZWJBcnFiZ1NISU9ENXJuSlJUZlNIVFgzOWJheTZ5RmdvalJQWFFnUkNVUktWT29xR3lma3hBdklWd1d3S2RUTUtYamtjUzcwWUFEUlR3SnNXZ3F5c0xNNTdmM0hHNmZIZw?oc=5",
-      "source": "Forbes",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T17:50:58Z",
-      "collected_at": "2026-12-25T08:30:36Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "4d42dff14121852e",
-      "title": "Claude Code's desktop pivot, Gray Swan's $300k test and the \"nerfed model\" myth",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGVQZW5jNjhHbW5TQTcxWWNOSkNuZFM2QkVFSk00eEJydm9zenM5Y0pGRXR4ZWpWOFZEYUxxc25fODdjdUp1MDZhd2R5WlI5RDBjTFJmTExoZjlpLWt2OGlyWFJUVGlnTGh5bFN0aFlxWmFCcExVdzdIbkpkUWo4ZXRYdnBpMy1JSzhQc21rbGwwS3BBdlRIckUwa2dlWG5pSHNrbUxtSnZ1eGQ3QUE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGVQZW5jNjhHbW5TQTcxWWNOSkNuZFM2QkVFSk00eEJydm9zenM5Y0pGRXR4ZWpWOFZEYUxxc25fODdjdUp1MDZhd2R5WlI5RDBjTFJmTExoZjlpLWt2OGlyWFJUVGlnTGh5bFN0aFlxWmFCcExVdzdIbkpkUWo4ZXRYdnBpMy1JSzhQc21rbGwwS3BBdlRIckUwa2dlWG5pSHNrbUxtSnZ1eGQ3QUE?oc=5",
-      "source": "Dealroom",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T17:32:54Z",
-      "collected_at": "2026-12-25T08:30:36Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "fb8f26f08df1d5c2",
-      "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQelRyNjZ2SDk1SXhSRFJnUXBPM3dKR0FYS3RteGpvOC16NzZQV3E5cmpRcG5WalBCdWhTbkhtcTZQcURBTnY5ZHNTa2JlRDU1NXE2OEdnTnY1SV9tbGJmVFV0aXlILWVCZno2Vk90QVVQM3h0N29kdUpCVWdBaVl0dmdOYnZjQkdjSmJQNVh6N3RMTEZXOER1ZEtXbzRXVkhBdVlpT010SjJDSnRRMm9vU3hlTWtQTkRBZWRFbFZvUHBZV25xZUZDTDBxaTZvVFpCancybGRVOGNQazJSa2xiZDc1d1ZNWVJLeDc4ZE5saFpCT0pZRlZFTFhIZ09QMjd3?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQelRyNjZ2SDk1SXhSRFJnUXBPM3dKR0FYS3RteGpvOC16NzZQV3E5cmpRcG5WalBCdWhTbkhtcTZQcURBTnY5ZHNTa2JlRDU1NXE2OEdnTnY1SV9tbGJmVFV0aXlILWVCZno2Vk90QVVQM3h0N29kdUpCVWdBaVl0dmdOYnZjQkdjSmJQNVh6N3RMTEZXOER1ZEtXbzRXVkhBdVlpT010SjJDSnRRMm9vU3hlTWtQTkRBZWRFbFZvUHBZV25xZUZDTDBxaTZvVFpCancybGRVOGNQazJSa2xiZDc1d1ZNWVJLeDc4ZE5saFpCT0pZRlZFTFhIZ09QMjd3?oc=5",
-      "source": "TradingView",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T16:24:41Z",
-      "collected_at": "2026-12-25T08:30:36Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "gemini",
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [
-        {
-          "source": "Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
-          "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High"
-        }
-      ],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "2018f0593f9e033e",
-      "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
-      "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
-      "canonical_url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-24T15:28:40Z",
-      "collected_at": "2026-12-25T00:30:32Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The development focuses specifically on regulatory proposals by MeitY and the Indian fintech ecosystem involving NPCI, Cashfree, and Razorpay.",
-      "priority": "High",
-      "priority_score": 11,
-      "excerpt": "The Ministry of Electronics and Information Technology (MeitY) has flagged potential liability gaps around AI agents that can initiate payments, share personal data and exercise consent on behalf of users, as the government explores a regulatory framework for the technology. In a consultation paper…",
-      "companies": [
-        "MeitY",
-        "Cashfree",
-        "Razorpay",
-        "NPCI",
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ],
-      "topics": [
-        "AI agents",
-        "Agentic commerce",
-        "MeitY regulation",
-        "Payments and data privacy",
-        "Compliance"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-25T00:31:02Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that the Ministry of Electronics and Information Technology (MeitY) in India has released a consultation paper addressing potential liability gaps and regulatory frameworks for AI agents capable of initiating payments, sharing personal data, and exercising user consent. The paper proposes safeguards including verifiable agent identities, restricted permissions, action logs, and human-in-the-loop approvals, whilst seeking stakeholder views on assigning accountability across developers, providers, integrators, and deployers. Additionally, companies such as Cashfree and Razorpay are developing agentic commerce infrastructure, and the NPCI is examining protocols for authorising digital agents within the UPI ecosystem. Stakeholder comments have been invited until January 31, 2027.",
-        "summary": "MeitY has initiated a consultation process to explore regulatory frameworks and liability assignment for autonomous AI agents that handle financial transactions, data sharing, and user consent on behalf of individuals. The ministry's paper addresses emerging risks in agentic commerce—such as unauthorised transactions, data privacy, and third-party manipulation—as Indian fintech firms launch infrastructure for AI-driven purchasing assistants. Proposed measures focus on technical safeguards like action logs, verifiable identities, and mandatory human approval for consequential actions, while assigning accountability based on an actor's degree of control and technical capability. This development signals forthcoming compliance obligations for businesses deploying third-party AI models or integrating agentic workflows into their commercial operations.",
-        "why_it_matters": "As B2B enterprises and fintechs increasingly build agentic commerce capabilities into their marketing and sales stacks, forthcoming regulatory frameworks will dictate how automated systems handle customer data, consent, and transactions. B2B marketers deploying AI agents for lead generation, qualification, or automated purchasing must monitor these regulatory shifts to ensure compliance with emerging liability, data sharing, and identity verification requirements in the Indian market. Failure to align automated workflows with mandated safeguards—such as auditable action logs and clear human-approval gates—could expose businesses to significant legal and financial liabilities.",
-        "applications": [
-          "Audit existing and planned AI-driven sales and customer service agents to ensure they incorporate explicit human-approval steps for consequential actions like data sharing or financial commitments.",
-          "Implement verifiable digital identities and granular, revocable permission frameworks for any AI agents interacting with customer data or third-party platforms.",
-          "Maintain comprehensive action logs of all automated AI interactions and decisions to prepare for potential compliance auditing and accountability tracing.",
-          "Evaluate internal risk exposure if fine-tuning or repurposing third-party AI models for B2B marketing automation, keeping potential provider-level obligations in mind."
-        ],
-        "recommendations": [
-          "Explore and test identity management and authorization tools designed for automated digital agents within the UPI and broader Indian fintech ecosystem; likely benefit is seamless, compliant transactional capability; implementation consideration requires alignment with upcoming MeitY guidelines.",
-          "Review legal and technical contracts with third-party AI model providers to clarify liability and accountability sharing across the AI value chain; likely benefit is risk mitigation; implementation consideration involves cross-functional consultation with legal and IT teams.",
-          "Participate in the MeitY consultation process before the January 31, 2027 deadline to understand expected compliance burdens and protect operational interests in agentic workflows; likely benefit is early influence and preparedness; implementation consideration requires drafting formal stakeholder feedback.",
-          "Audit current marketing analytics and customer data platforms to ensure personal data sharing practices comply with existing and proposed consent frameworks for autonomous agents; likely benefit is avoidance of regulatory penalties; implementation consideration includes updating privacy policies and consent capture mechanisms."
-        ],
-        "priority_reason": "It introduces significant regulatory changes and compliance liabilities for businesses deploying autonomous AI agents for payments and data sharing in India.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "030bc2c4c896d301",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "canonical_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "source": "TechCrunch",
-      "source_id": "techcrunch-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-24T15:00:00Z",
-      "collected_at": "2026-12-24T15:49:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The announcement covers a productivity app integration with global AI models without specific geographic restriction.",
-      "priority": "Low",
-      "priority_score": 11,
-      "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "companies": [
-        "TechCrunch",
-        "Things",
-        "ChatGPT",
-        "Claude"
-      ],
-      "topics": [
-        "AI Integration",
-        "Productivity Apps",
-        "Workflow Automation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-24T15:49:55Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "TechCrunch reports that the popular to-do app Things now integrates with ChatGPT and Claude. The integration allows users to ask their preferred AI assistant to create to-dos, organise projects, and manage schedules within the application.",
-        "summary": "The productivity app Things has introduced integrations with leading AI models ChatGPT and Claude, enabling users to manage tasks, projects, and schedules through conversational AI prompts. Based on the provided excerpt, this development bridges external generative AI interfaces directly with local task management workflows. It suggests a growing trend of productivity tools adopting AI assistant capabilities to streamline daily organisation. Marketers and operations professionals tracking ecosystem developments should note this as another step towards conversational task execution.",
-        "why_it_matters": "As everyday productivity and task management tools integrate conversational AI like ChatGPT and Claude, the boundaries between task management and workflow automation continue to blur. For marketing operations teams, this points towards a future where managing complex multi-channel campaigns, content calendars, and lead generation tasks could be orchestrated via natural language prompts across disparate platforms. Monitoring how users adopt AI-driven task creation helps anticipate how CRM and project management vendors will build similar native capabilities.",
-        "applications": [
-          "Explore using conversational AI prompts to draft and structure campaign execution to-dos inside supported task environments",
-          "Test how well external AI assistants can interface with project management workflows to assign lead generation tasks",
-          "Evaluate standard operating procedures to see where natural language task creation could reduce manual administrative overhead for marketing operations teams"
-        ],
-        "recommendations": [
-          "Explore native AI integration capabilities within your existing CRM and project management tool stacks; likely benefit is reduced manual data entry and faster sprint planning; implementation consideration requires reviewing data privacy and API token limits",
-          "Test conversational task generation for routine email campaign or WhatsApp workflow checklists; likely benefit is streamlined campaign deployment; implementation consideration includes ensuring team prompt standardisation",
-          "Monitor user adoption trends of AI-driven task management apps to anticipate future MarTech feature requirements; likely benefit is better alignment with modern productivity habits; implementation consideration involves cross-functional tool compatibility checks"
-        ],
-        "priority_reason": "It is a consumer/productivity software feature update that does not immediately change B2B marketing operations or channel execution.",
-        "needs_validation": true,
-        "validation_note": "Verify the exact technical mechanism of the integration (e.g. plugins, API extensions, or native features) and whether it supports team collaboration environments or only individual use."
-      }
-    },
-    {
-      "id": "e664d42a0df4dc69",
-      "title": "Jim Cramer Called Anthropic 'One of the Top Stocks You Consider for Your Kids.' Today It's Climbing 3% and Is Up 80% in a Month",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaGg5cGRoMWZjSlRfeXBZSjB3OVpQamNKNTQ2bGNaaEpIOXdtUmJEd2NlUEdrdnN1RkdSRllDVkpMaERlU0RmQlJtYkg4enlZM0pmWGVWNTF6MXl5eVVaZjJLb2YwMXVzRkFOeER2NFVCVzlqcjNOSEhnRXlkNVdtdmVuS3poMjJQOVNYeTg5eE5xVXRwT0FUTEhvdkRCaXpjYm11X09nYnlhdi1JSWZNZGc0UlZLWVcwUjRrZXBYMlRWRzQxSHM3djNEbDBoS19hTFVTVUxnMExNeFVIa1BuRW4zeWhMamFDcXhua0ZITktZVmE2MjF5NA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaGg5cGRoMWZjSlRfeXBZSjB3OVpQamNKNTQ2bGNaaEpIOXdtUmJEd2NlUEdrdnN1RkdSRllDVkpMaERlU0RmQlJtYkg4enlZM0pmWGVWNTF6MXl5eVVaZjJLb2YwMXVzRkFOeER2NFVCVzlqcjNOSEhnRXlkNVdtdmVuS3poMjJQOVNYeTg5eE5xVXRwT0FUTEhvdkRCaXpjYm11X09nYnlhdi1JSWZNZGc0UlZLWVcwUjRrZXBYMlRWRzQxSHM3djNEbDBoS19hTFVTVUxnMExNeFVIa1BuRW4zeWhMamFDcXhua0ZITktZVmE2MjF5NA?oc=5",
-      "source": "24/7 Wall St.",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T14:52:00Z",
-      "collected_at": "2026-12-24T15:49:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "076025d5e02fd0c9",
-      "title": "Claude's cryptography notes claim more than they prove, experts say",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTzdnZjBQQlNkeEtXSTVyVjRfUVU0cHg1UElfZ0czTTdOQWJIVVVwVDR6aXQ5cXZRSVZEWGQ5cWM5X3NvS1cydVZZY2MwcVdhWHhCTFl6MVhfdlRNX2VPcnZFZUpDX1d1YWt4ZjF5NEJ5YktkbUdHZmQ4TnZFZnJJMTczZ28?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTzdnZjBQQlNkeEtXSTVyVjRfUVU0cHg1UElfZ0czTTdOQWJIVVVwVDR6aXQ5cXZRSVZEWGQ5cWM5X3NvS1cydVZZY2MwcVdhWHhCTFl6MVhfdlRNX2VPcnZFZUpDX1d1YWt4ZjF5NEJ5YktkbUdHZmQ4TnZFZnJJMTczZ28?oc=5",
-      "source": "The Next Web",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T14:45:19Z",
-      "collected_at": "2026-12-24T15:49:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "a57344c7784ba7ac",
-      "title": "Anthropic updates Claude's seven hard constraints and adds rules for working with other AI agents",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeDk0VDVBUGZyUTN0U0wzbURyVTBkcjNtQ09GeWI0bTh1X3NQTFJqYWhMc1pEZVNWbmdKNU1lcU5TVVMya3o1aFdvbUd0UkZOM1pXcnlvYndjWXViaG1MN3ZJZnZzMnNHOGk2LW5DZFZxRUw4ZlFScEMyaFNJVWlrcHBkVEtBZw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeDk0VDVBUGZyUTN0U0wzbURyVTBkcjNtQ09GeWI0bTh1X3NQTFJqYWhMc1pEZVNWbmdKNU1lcU5TVVMya3o1aFdvbUd0UkZOM1pXcnlvYndjWXViaG1MN3ZJZnZzMnNHOGk2LW5DZFZxRUw4ZlFScEMyaFNJVWlrcHBkVEtBZw?oc=5",
-      "source": "Crypto Briefing",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T14:37:58Z",
-      "collected_at": "2026-12-25T08:30:36Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude",
-        "ai agents"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "597d6e71731a59d4",
-      "title": "Anthropic Just Released 2 New Versions of Claude. Here's Which One You Should Actually Use",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUlRWnNMb1JpdUhFNWwydkpsSDFVQktiTHRmd1JBX2xfSjVXczdNUE1JMXZCNnpxTHI3UkFpNG4wOXRsaXgta2hzTFNOX2NaT1VpS3pIcHhRQVRQYzlleHVjTnZtSDhSTEdKYnhrV2lwVHlnVDBkLS1pTVZ5eEpham9KTUNIZTFfMmRXSGQxSkpJZnE3bGZOUEZYYzFyR3pXbGpSaUxpRF93aXJNWEhXQUFVOFI1WDBMVDhHcW9PNE5NMkFWRlZR?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUlRWnNMb1JpdUhFNWwydkpsSDFVQktiTHRmd1JBX2xfSjVXczdNUE1JMXZCNnpxTHI3UkFpNG4wOXRsaXgta2hzTFNOX2NaT1VpS3pIcHhRQVRQYzlleHVjTnZtSDhSTEdKYnhrV2lwVHlnVDBkLS1pTVZ5eEpham9KTUNIZTFfMmRXSGQxSkpJZnE3bGZOUEZYYzFyR3pXbGpSaUxpRF93aXJNWEhXQUFVOFI1WDBMVDhHcW9PNE5NMkFWRlZR?oc=5",
-      "source": "Inc.com",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-24T14:01:05Z",
-      "collected_at": "2026-12-24T15:49:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
       ],
       "also_covered_by": [],
       "url_check": "valid",
