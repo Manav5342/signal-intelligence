@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-28T19:24:14Z",
-    "last_successful_update": "2026-12-28T19:24:14Z",
+    "generated_at": "2026-12-29T00:34:34Z",
+    "last_successful_update": "2026-12-29T00:34:34Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,24 +18,27 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-28T19:18:38Z",
-      "finished_at": "2026-12-28T19:24:14Z",
+      "started_at": "2026-12-29T00:30:47Z",
+      "finished_at": "2026-12-29T00:34:34Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
-      "sources_ok": 31,
-      "sources_failed": 1,
-      "new_articles": 60,
-      "skipped_stale": 2314,
-      "skipped_irrelevant": 174,
+      "sources_ok": 28,
+      "sources_failed": 4,
+      "new_articles": 43,
+      "skipped_stale": 2267,
+      "skipped_irrelevant": 184,
       "invalid_urls": 0,
       "duplicates_merged": 0,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 60,
+      "archived_out": 43,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
+        "source:gnews-anthropic: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Anthropic+Claude&hl=en-US&gl=US&ceid=US:en",
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
+        "source:wati-blog: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
+        "source:gnews-hubspot: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=HubSpot+announces+OR+HubSpot+launches+OR+HubSpot+AI&hl=en-US&gl=US&ceid=US:en"
       ]
     },
     "ai_enabled": true,
@@ -43,6 +46,148 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "0b23b08d87a7efd1",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "canonical_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-28T21:27:00Z",
+      "collected_at": "2026-12-29T00:30:47Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The article discusses general frontier artificial intelligence research without specific geographical market focus.",
+      "priority": "Low",
+      "priority_score": 8,
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "companies": [
+        "TechCrunch",
+        "Perplexity",
+        "OpenAI"
+      ],
+      "topics": [
+        "AI models",
+        "AI safety",
+        "Research",
+        "Benchmarking"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-29T00:30:56Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "TechCrunch reports that Perplexity offers a way to accurately measure the capabilities of frontier AI models using a word-guessing game. However, the publisher notes that implementing this method is not as simple as it sounds and highlights that researchers see some blind spots.",
+        "summary": "TechCrunch reports that a word-guessing game could potentially be used to measure the capabilities of frontier artificial intelligence models and act as a control mechanism. The article suggests that while this approach offers a way to put a speed limit on AI research, researchers have identified potential blind spots in how it works. Our interpretation is that this development reflects ongoing industry efforts to find reliable benchmarking and safety guardrails for rapidly evolving large language models. B2B marketers should monitor how these control frameworks might eventually influence enterprise AI deployment and vendor safety standards.",
+        "why_it_matters": "As AI models become more integrated into B2B marketing tech stacks, understanding how the industry plans to measure and control model capabilities is critical for compliance and risk management. If new governance or measurement standards emerge, they could influence which AI vendors and tools enterprises trust for customer-facing automation and data analysis. Marketers must stay informed about how AI safety research might alter the capabilities and availability of commercial platforms.",
+        "applications": [
+          "Review enterprise risk policies regarding the adoption of unverified frontier AI models in marketing workflows",
+          "Monitor safety and capability benchmarks when evaluating new generative AI tools for content generation and campaign automation",
+          "Assess potential vendor reliability by checking how third-party AI models are tested and controlled"
+        ],
+        "recommendations": [
+          "Explore AI governance frameworks to understand how capability measurements impact enterprise compliance; relevant tool types include AI auditing and risk management platforms; likely benefit is reduced operational risk; implementation considerations require cross-functional alignment with IT and legal teams.",
+          "Test the robustness of current content generation prompts against known model limitations; relevant tool types include LLM testing suites; likely benefit is more predictable output quality; implementation considerations require dedicated testing time before deployment."
+        ],
+        "priority_reason": "The feed excerpt provides high-level commentary on AI research concepts rather than an immediate actionable platform or policy change for marketers.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article to understand the mechanics of the word-guessing game, the specific arguments made by OpenAI and researchers, and any direct marketing implications."
+      }
+    },
+    {
+      "id": "85c63f7564c7efc9",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "canonical_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "source": "TechCrunch",
+      "source_id": "techcrunch-ai",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-28T20:33:01Z",
+      "collected_at": "2026-12-29T00:30:47Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The article discusses global foundational AI providers like OpenAI and Anthropic and general startup strategy without a specific regional focus.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "topics": [
+        "AI Strategy",
+        "Startup Competition",
+        "MarTech",
+        "Foundational Models"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-29T00:31:11Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "TechCrunch reports that as OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives have shared five lessons for AI startup founders aiming to stay competitive in 2027. The provided text is a short feed excerpt and does not detail the specific lessons, features, or companies involved beyond OpenAI and Anthropic.",
+        "summary": "TechCrunch outlines that major foundation model providers like OpenAI and Anthropic are expanding into new markets, creating strategic challenges for smaller AI startups. Industry experts, including a venture capitalist and two tech executives, have outlined five lessons to help founders maintain a competitive edge. Since the feed text is only an excerpt, the precise nature of these lessons and platform updates remains unspecified in the provided source material.",
+        "why_it_matters": "When foundational AI providers expand their product scopes, B2B marketers and tech founders relying on thin wrapper technologies risk having their core utility absorbed by platform updates. This shift forces businesses to continuously evaluate their software stack, ensure proprietary data value, and avoid over-reliance on single-vendor capabilities that might be commoditised overnight.",
+        "applications": [
+          "Audit current marketing technology stacks to identify and mitigate over-reliance on AI features that may be replicated by foundational model updates.",
+          "Strengthen proprietary data collection and workflows to ensure your B2B lead generation and segmentation remain defensible against platform-level feature rollouts.",
+          "Refine messaging to focus on unique workflow integrations, custom business logic, and measurable ROI rather than generic AI capabilities."
+        ],
+        "recommendations": [
+          "Explore proprietary workflow wrappers; relevant tool types include custom CRM integrations and specialized vertical automation platforms; likely benefit is increased defensibility; implementation considerations require heavy focus on proprietary data moats.",
+          "Test platform independence; relevant tool types include multi-model LLM routers; likely benefit is risk mitigation against sudden pricing or capability shifts from a single vendor; implementation considerations involve managing latency and API reliability across providers.",
+          "Review vendor roadmaps; relevant tool types include competitive intelligence trackers; likely benefit is early visibility into potential feature cannibalisation; implementation considerations necessitate agile product and marketing alignment."
+        ],
+        "priority_reason": "It offers strategic lessons for navigating market expansion by major AI players, though the specific details require reading the full article.",
+        "needs_validation": true,
+        "validation_note": "Read the full TechCrunch article to identify the specific five lessons shared by the venture capitalist and tech executives for AI founders."
+      }
+    },
+    {
+      "id": "c94f0a488fafe7bd",
+      "title": "2027 Construction Executive Outlook: Rachel Bach, Director, Demand Generation, John Deere Construction & Forestry",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ2lsTHlyOFJ1a2ZvTjNRT1J0a0xqaVItdG5hN3Zhb2RYNjRKdWs3RmdEYW9rWUxNVWhJNU9QSjUwNllmOFpaOUdWenN0X2lyZmVGZ0Vjd2o0cks4QjFSZGFiY1ZTZndhd3VpSTEyeHJua0R4emNMX3pjOUFTSzhzeXpzVE54VUVUZ1A0OC16bko0emU4SXE4aEpnTHA2SkhPcGotczNoVGNPX2xsbEFwUXVTWHNzOWI2RnczVWhyejBidjJlM0NFSjFTUFlLUmx4QmF4ODdud09xdUxoalZF?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ2lsTHlyOFJ1a2ZvTjNRT1J0a0xqaVItdG5hN3Zhb2RYNjRKdWs3RmdEYW9rWUxNVWhJNU9QSjUwNllmOFpaOUdWenN0X2lyZmVGZ0Vjd2o0cks4QjFSZGFiY1ZTZndhd3VpSTEyeHJua0R4emNMX3pjOUFTSzhzeXpzVE54VUVUZ1A0OC16bko0emU4SXE4aEpnTHA2SkhPcGotczNoVGNPX2xsbEFwUXVTWHNzOWI2RnczVWhyejBidjJlM0NFSjFTUFlLUmx4QmF4ODdud09xdUxoalZF?oc=5",
+      "source": "https://megaproject.com/",
+      "source_id": "gnews-b2b",
+      "via": "Google News: B2B marketing",
+      "credibility": "aggregator",
+      "published_at": "2026-12-28T20:15:28Z",
+      "collected_at": "2026-12-29T00:30:47Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "demand generation"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "a995996097052d5f",
       "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
@@ -3810,99 +3955,6 @@
         "priority_reason": "While it signals potential regulatory and structural changes for AI technology, it does not immediately alter day-to-day B2B marketing operations.",
         "needs_validation": true,
         "validation_note": "Verify the original article to see if specific research labs, regulatory bodies, or geographic regions are cited regarding pace-quitting."
-      }
-    },
-    {
-      "id": "86f9729133121c15",
-      "title": "Southwest Airlines CEO Solves Passenger's Chicago Midway Problem Minutes After A Cold Email",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekZvYmI5LTRYd1liOFZpQkJzMF9qYllvZlBhbVBwT25LX3pmS3IzRXpLcDNEMkEzY1FRNHRKMnhaZ0V3UEd2WDh4S0FZQW5XVC1ObDc4QkdiTEMtMlRBUXRUcjJITE91ZE54NEhCU1QwUFhmNjFnc0toanFmdXVKYV93Ynl0UVp0THhQSXlzUnRMTGNQaXB6MUNTYVFRdndSWW5VU1piU0xEdnJs?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekZvYmI5LTRYd1liOFZpQkJzMF9qYllvZlBhbVBwT25LX3pmS3IzRXpLcDNEMkEzY1FRNHRKMnhaZ0V3UEd2WDh4S0FZQW5XVC1ObDc4QkdiTEMtMlRBUXRUcjJITE91ZE54NEhCU1QwUFhmNjFnc0toanFmdXVKYV93Ynl0UVp0THhQSXlzUnRMTGNQaXB6MUNTYVFRdndSWW5VU1piU0xEdnJs?oc=5",
-      "source": "Simple Flying",
-      "source_id": "gnews-email",
-      "via": "Google News: Email deliverability",
-      "credibility": "aggregator",
-      "published_at": "2026-12-25T21:49:47Z",
-      "collected_at": "2026-12-26T00:30:37Z",
-      "category": "email",
-      "category_label": "Email Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "cold email"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "d3da0b16bcfe02ea",
-      "title": "Cryptographer says Anthropic’s Claude presented her Mithril design as its own",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaFBYVHo1ckw1bVhBVXBzQWtjSG8ybUFkMHhIMjJYLW55N09jZVM5M3VVVkdrOVZMX1dLNTM5WkFWSWVJOGFWalJ2blhMb0ZMMXhTa3hmRWc0UUxxbUJrbThZbVNHLWUtTDdYTVF5MUZ2WjhtbkVrTXpXbTlkajhIZQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaFBYVHo1ckw1bVhBVXBzQWtjSG8ybUFkMHhIMjJYLW55N09jZVM5M3VVVkdrOVZMX1dLNTM5WkFWSWVJOGFWalJ2blhMb0ZMMXhTa3hmRWc0UUxxbUJrbThZbVNHLWUtTDdYTVF5MUZ2WjhtbkVrTXpXbTlkajhIZQ?oc=5",
-      "source": "Crypto Briefing",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-25T20:48:37Z",
-      "collected_at": "2026-12-26T00:30:37Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "994b9c50f0bb5f62",
-      "title": "OpenAI vs. Anthropic: Which AI Model Offers Better Value?",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0VVRERYdEppdnFsQUZRU2s0VEpaTHlDNzZBWHJ5aXhzVzM0MkJ1c2U5enY0QVZQN3BQQkNnalA2UEZud0J6MDBrMFg1a1dKSG1lWm1QWXBPRW4wQjZyRXVtUlNyd2tJY0NvUEhuRWtNbkE1YzRVWWdfMUZUU1Y4NVYycHhvcW8wQnJZ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT0VVRERYdEppdnFsQUZRU2s0VEpaTHlDNzZBWHJ5aXhzVzM0MkJ1c2U5enY0QVZQN3BQQkNnalA2UEZud0J6MDBrMFg1a1dKSG1lWm1QWXBPRW4wQjZyRXVtUlNyd2tJY0NvUEhuRWtNbkE1YzRVWWdfMUZUU1Y4NVYycHhvcW8wQnJZ?oc=5",
-      "source": "Coinpaper",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-25T20:43:43Z",
-      "collected_at": "2026-12-26T00:30:37Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "openai",
-        "anthropic",
-        "ai model"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
       }
     }
   ]
