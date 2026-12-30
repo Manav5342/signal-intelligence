@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-30T00:33:43Z",
-    "last_successful_update": "2026-12-30T00:33:43Z",
+    "generated_at": "2026-12-30T07:04:58Z",
+    "last_successful_update": "2026-12-30T07:04:58Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,22 +18,22 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-30T00:30:29Z",
-      "finished_at": "2026-12-30T00:33:43Z",
+      "started_at": "2026-12-30T06:58:18Z",
+      "finished_at": "2026-12-30T07:04:58Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
-      "new_articles": 43,
-      "skipped_stale": 2419,
-      "skipped_irrelevant": 190,
+      "new_articles": 42,
+      "skipped_stale": 2422,
+      "skipped_irrelevant": 175,
       "invalid_urls": 0,
       "duplicates_merged": 1,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 43,
+      "archived_out": 42,
       "errors": [
         "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
       ]
@@ -43,6 +43,497 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "897ec80fce2f41fb",
+      "title": "Anthropic Rolls Back Claude Feature That Secretly Collected Computer Data",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDlORDhUNFlkQ0tpWG5QSTdHcFJOLTlFMlJnUEs5QkxLR2pnWVVxQmo4QXcyakFkZF9pTVowdExhLW9jQndVc1J3d1pES1RNVGxzdWozOW03U1lfWDdsdTB4RDJheTVXbU5CWHJBeGExWTdGbVRIZkN1bGxSMURtbDhDZG9QQ2g4ODNCX2tjTS13OWVCZTRVNUE4cnBSdjhRTG9FY1ZkcmZKQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDlORDhUNFlkQ0tpWG5QSTdHcFJOLTlFMlJnUEs5QkxLR2pnWVVxQmo4QXcyakFkZF9pTVowdExhLW9jQndVc1J3d1pES1RNVGxzdWozOW03U1lfWDdsdTB4RDJheTVXbU5CWHJBeGExWTdGbVRIZkN1bGxSMURtbDhDZG9QQ2g4ODNCX2tjTS13OWVCZTRVNUE4cnBSdjhRTG9FY1ZkcmZKQQ?oc=5",
+      "source": "PCMag Middle East",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-30T05:51:53Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "e1b55f099a53b383",
+      "title": "India’s Defence AI And The Missing Link",
+      "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+      "canonical_url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-30T05:30:48Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "India",
+      "region_reason": "The development focuses entirely on India's defence forces, homegrown Indian startups, and government funding initiatives within India.",
+      "priority": "Low",
+      "priority_score": 7,
+      "excerpt": "For a country’s defence forces, having access to more intelligence does not automatically translate to easier decision-making. A drone may capture images, a radar may detect unusual activity and an intelligence platform may hold relevant data, but piecing everything together is still an arduous…",
+      "companies": [
+        "Neuralix AI",
+        "Armory",
+        "ASTRM Intelligence Labs",
+        "VECROS"
+      ],
+      "topics": [
+        "Defence AI",
+        "Sovereign LLMs",
+        "Edge Computing",
+        "Interoperability",
+        "India Startups"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-30T06:58:37Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that India's defence AI startups are building sovereign AI models, military intelligence platforms, autonomous drones, and counter-drone systems to create an interconnected military ecosystem. Neuralix AI developed EKAM AI (a unified AI platform for the Indian Army) and PRATHAM (a sovereign LLM), backed by funding from the iDEX Aditi 2.0 challenge. Armory created SURGE, an AI-enabled threat detection and decision-support system deployed with the Ministry of Defence, while ASTRM Intelligence Labs raised $8.3 Mn in December to enable communication between disparate defence systems. Additionally, VECROS is developing edge-computing hardware and software to run AI directly on drones and robots without continuous internet connectivity.",
+        "summary": "Inc42 explores how India's defence sector is moving from standalone AI deployments to an interconnected ecosystem of sovereign models, edge computing, and cross-system communication. Homegrown startups like Neuralix AI, Armory, ASTRM Intelligence Labs, and VECROS are building foundational infrastructure such as air-gapped LLMs, counter-drone coordination platforms, and edge-processing hardware for the military. While these developments highlight technological progress, the primary hurdles remain rigorous security vetting, interoperability between different manufacturers, and ensuring critical decisions stay with human operators. (Interpretation: As deep-tech infrastructure matures for high-security sectors like defence, commercial B2B tech providers can learn valuable lessons in designing air-gapped, resource-efficient architectures and interoperable protocols for enterprise environments.)",
+        "why_it_matters": "While this article focuses on military technology rather than commercial B2B marketing, the underlying themes of sovereign AI models, edge computing, and cross-system interoperability offer strategic parallels for B2B marketers operating in highly regulated or secure industries. B2B enterprises dealing with strict data sovereignty mandates will increasingly demand local, air-gapped, or sovereign AI solutions rather than relying on generic global LLMs. Furthermore, the push for system interoperability mirrors the ongoing enterprise challenge of unifying disjointed CRM, marketing automation, and customer analytics stacks.",
+        "applications": [
+          "Evaluate enterprise software vendors for data sovereignty compliance, ensuring LLMs and customer data processing adhere to local regulatory frameworks.",
+          "Explore edge-computing or offline data processing capabilities for field sales and event marketing tools operating in low-connectivity regions.",
+          "Assess current CRM and marketing automation tech stacks for interoperability bottlenecks that prevent seamless data flow between disparate vendor platforms."
+        ],
+        "recommendations": [],
+        "priority_reason": "While a detailed feature on technology, it pertains strictly to the defence sector rather than commercial B2B marketing operations or sales tech.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "e9758dabc0668b4b",
+      "title": "Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT3FobE94YXQtcTg3eUJySmstM2dDbXFndUZHc0YyRXRZZnlQeDEyVjg1aVZhRjlnMUxUNFRoYmNwOVR5aG16dF9LREQ0TlRWZlpoZ05kSTVzWHc4bVBDWWJ4NzdHR2lpM2hPWlZZSnctWTg4YWpDYVZmdGl3WllPTHN5bU1jaV9YckZrQ01LRXYzRXdieEd2emtvaDBtOERBc1JmTWpwelc0RTVnVVc0UndLTy1oOHR1eVI2OV96cjdiaU53TmtEY0Nneml3WTZFUTA3UnFrVUs1V2VCbU9CMk4zWHFKQko2OVRVUmtwUzB1V0YtbkJfaWdlV1p3bnZCVDlVVFFfeHY?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT3FobE94YXQtcTg3eUJySmstM2dDbXFndUZHc0YyRXRZZnlQeDEyVjg1aVZhRjlnMUxUNFRoYmNwOVR5aG16dF9LREQ0TlRWZlpoZ05kSTVzWHc4bVBDWWJ4NzdHR2lpM2hPWlZZSnctWTg4YWpDYVZmdGl3WllPTHN5bU1jaV9YckZrQ01LRXYzRXdieEd2emtvaDBtOERBc1JmTWpwelc0RTVnVVc0UndLTy1oOHR1eVI2OV96cjdiaU53TmtEY0Nneml3WTZFUTA3UnFrVUs1V2VCbU9CMk4zWHFKQko2OVRVUmtwUzB1V0YtbkJfaWdlV1p3bnZCVDlVVFFfeHY?oc=5",
+      "source": "TradingView",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-30T05:08:00Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [
+        {
+          "source": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5",
+          "title": "Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government"
+        }
+      ],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "0675f2f36376867a",
+      "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
+      "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+      "canonical_url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-30T04:48:25Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on an Indian company (MoveInSync based in Bengaluru) filing an IPO with Indian regulatory authorities.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Bengaluru-based employee commute solutions provider MoveInSync has filed its DRHP for an IPO comprising a fresh issue of up to ₹320 Cr and an OFS of up to 2.86 Cr shares. The Nexus Venture Partners-backed company offers AI-enabled SaaS to help businesses plan routes, allocate vehicles, track…",
+      "companies": [
+        "MoveInSync",
+        "Nexus Venture Partners",
+        "Inventus Capital",
+        "Bessemer Venture Partners",
+        "Saama Capital",
+        "Qualcomm",
+        "NGFV India",
+        "Ambassador Tours and Travels"
+      ],
+      "topics": [
+        "IPO",
+        "B2B SaaS",
+        "Enterprise Mobility",
+        "Funding and Acquisitions"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-30T06:58:52Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that Bengaluru-based employee commute solutions provider MoveInSync has filed its draft red herring prospectus (DRHP) for an initial public offering (IPO) consisting of a fresh issue of up to ₹320 Cr and an offer for sale (OFS) of up to 2.86 Cr shares. The company, backed by investors including Nexus Venture Partners, Inventus Capital, Bessemer Venture Partners, Saama Capital, and Qualcomm, offers AI-enabled SaaS and managed transport services for enterprises. According to the report, MoveInSync's consolidated operating revenue grew 44.2% to ₹778.6 Cr in FY26, with a net profit of ₹22.4 Cr, and it served 459 enterprise customers as of September 2026.",
+        "summary": "Inc42 reports that employee commute and SaaS provider MoveInSync has filed its DRHP to launch an IPO comprising a ₹320 Cr fresh issue and a significant offer for sale by existing institutional investors and founders. The company operates through two main business lines—ION (software) and ONE (managed transport services)—and reported rapid revenue growth alongside expanding enterprise client numbers reaching 459 by September 2026. B2B marketing observers can interpret this public listing as a maturation indicator for Indian enterprise SaaS and mobility tech firms, highlighting how B2B solutions providers scale through a mix of software subscriptions and managed services. The filing also notes operational challenges such as customer concentration, with the top 10 clients accounting for 52% of H1 FY27 operating revenue.",
+        "why_it_matters": "For B2B marketing professionals operating in the region, MoveInSync's public listing underscores the increasing maturity and capital requirements of enterprise SaaS and tech-enabled service providers in India. As enterprise-focused vendors scale to IPO readiness, B2B marketers often observe shifts in go-to-market strategies, increased emphasis on account-based marketing to manage high-value client concentration, and greater investments in enterprise brand positioning.",
+        "applications": [
+          "Analyze enterprise SaaS sales cycles and account-based strategies used by high-growth Indian B2B companies targeting large corporations.",
+          "Evaluate customer concentration risks in B2B portfolio management and assess how enterprise software providers diversify revenue streams.",
+          "Study the integration of software (ION) and managed services (ONE) hybrid business models for B2B product marketing frameworks.",
+          "Track IPO prospectuses (DRHPs) as a primary data source for benchmarking B2B tech sector growth metrics, customer acquisition costs, and operating margins."
+        ],
+        "recommendations": [
+          "Explore enterprise B2B sector reports and DRHP filings to benchmark SaaS revenue growth metrics against market leaders.",
+          "Utilize market intelligence and CRM analytics tools to audit and monitor customer concentration risks within your own B2B client base.",
+          "Assess hybrid go-to-market strategies that combine software subscriptions with managed services to identify potential portfolio expansion avenues.",
+          "Review enterprise sales enablement materials to ensure messaging adapts effectively when moving up-market toward large corporate buyers."
+        ],
+        "priority_reason": "It offers useful background on enterprise SaaS scaling and market dynamics in India, though it does not directly alter day-to-day tactical marketing operations.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "ade82ed4713fc452",
+      "title": "Anthropic disables hidden Claude device-monitoring test after spyware accusations",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObEM4NTdmZTUxaEJvRU5uUXFUU0dfcExfeG42bll5SHV2ZjhJeUxrQWNfRFM1enJUdmtzOEhIaV9QMGU1cTlOTEg2VHB4Q1NHN1ZSbHBLbHFrdnVxMk5YdUMwYkVSWXg0NlVQa1J2TjIwV3JLQ2RVbTJ0LWNNNDl0OHRGbTVNSTM4amxQbUYyM0ozbDNDaXpVVHhLbEhMUm55aXVBWFVtdkMyTlF6VVY4R0o1R0xfUF9sY2hid2pMdGpocUlVZjh3eVp0N0hqbFhzczZVVlcyYXVuT2ZRRWsyVmtKYw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObEM4NTdmZTUxaEJvRU5uUXFUU0dfcExfeG42bll5SHV2ZjhJeUxrQWNfRFM1enJUdmtzOEhIaV9QMGU1cTlOTEg2VHB4Q1NHN1ZSbHBLbHFrdnVxMk5YdUMwYkVSWXg0NlVQa1J2TjIwV3JLQ2RVbTJ0LWNNNDl0OHRGbTVNSTM4amxQbUYyM0ozbDNDaXpVVHhLbEhMUm55aXVBWFVtdkMyTlF6VVY4R0o1R0xfUF9sY2hid2pMdGpocUlVZjh3eVp0N0hqbFhzczZVVlcyYXVuT2ZRRWsyVmtKYw?oc=5",
+      "source": "People Matters Global",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-30T04:44:45Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "1d7fa62474a9e980",
+      "title": "Even Healthcare ends OPD plan renewals, cites RBI guidelines",
+      "url": "https://yourstory.com/2026/12/even-healthcare-ends-opd-plan-renewals",
+      "canonical_url": "https://yourstory.com/2026/12/even-healthcare-ends-opd-plan-renewals",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-30T04:35:41Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "The development centres on an Indian healthcare startup responding directly to Reserve Bank of India (RBI) guidelines and UPI payment frameworks in India.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Bengaluru-based managed healthcare startup Even Healthcare has stopped renewing its outpatient department (OPD) insurance and Even Care plans from December 29, citing changes in Reserve Bank of India (RBI) guidelines that have affected its UPI-enabled cashless claims facility. In a letter to…",
+      "companies": [
+        "Even Healthcare",
+        "Khosla Ventures",
+        "YourStory"
+      ],
+      "topics": [
+        "Regulatory Compliance",
+        "Customer Retention",
+        "Payment Gateways",
+        "Product Lifecycle",
+        "Healthcare"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-30T06:59:14Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that Bengaluru-based managed healthcare startup Even Healthcare has stopped renewing its outpatient department (OPD) insurance and Even Care plans from December 29. Co-founder and CEO Mayank Banerjee stated in a letter to members that recent changes to Reserve Bank of India (RBI) guidelines affected their UPI-enabled cashless claims facility, making the product materially different. Eligible members can receive pro-rata refunds, retain policies until expiry, or transition to alternative offerings such as Even Infinite for Bengaluru members.",
+        "summary": "Even Healthcare has halted renewals for its OPD insurance and Even Care plans following regulatory changes by the Reserve Bank of India that impacted its UPI-enabled cashless claims system. The startup is offering affected members either a pro-rata refund or the option to run out their current policies, alongside a new hospital-led care programme called Even Infinite for Bengaluru members. This regulatory-driven pivot highlights how sudden external compliance shifts can force agile health-tech startups to alter their core product offerings and retention strategies. The company will continue to support hospitalisation insurance while shifting group policies to retail plans upon renewal.",
+        "why_it_matters": "For B2B marketers and growth teams in heavily regulated sectors like fintech and healthtech, this event underscores the operational fragility of relying on specific payment rails like UPI for core product mechanics. When regulatory changes disrupt a core value proposition, marketing operations must rapidly update messaging, handle customer retention scripts, and manage proactive communication campaigns to prevent churn. B2B firms must design resilient customer success workflows that can handle sudden product modifications without damaging brand trust.",
+        "applications": [
+          "Design automated email and WhatsApp retention campaigns to communicate policy changes, refund options, and alternative offerings to affected customers transparently.",
+          "Update CRM lead scoring and segmentation models to exclude discontinued product lines from ongoing upselling and cross-selling sequences.",
+          "Deploy customer feedback analytics to monitor sentiment shifts and support ticket volumes following regulatory product deprecations.",
+          "Align marketing and customer success communication frameworks to handle complex product transitions and migration paths securely."
+        ],
+        "recommendations": [
+          "Explore multi-channel communication tools (email and WhatsApp automation) to deliver urgent regulatory updates and policy change notices; benefit is ensuring timely customer outreach and compliance.",
+          "Test automated self-service refund workflows within CRM platforms; benefit is reducing operational friction and support team load during sudden product wind-downs.",
+          "Review payment gateway dependencies across recurring subscription models to identify potential vulnerabilities related to RBI or financial regulatory updates.",
+          "Audit current customer segmentation lists to isolate users of deprecated features, preventing irrelevant promotional campaigns from damaging user trust."
+        ],
+        "priority_reason": "While it directly impacts a specific Indian startup and its customers, it serves as a crucial case study for B2B marketers managing product deprecations driven by regulatory shifts.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "b86eae4e76c3a773",
+      "title": "Anthropic removes Claude device data test after privacy backlash",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlJiWkVCdWFRTXZOV2g2LVc1ckNoMmRTZEc1YW5KaTlhdlh1MDVIUmkwNVBhMDItNDlfcDE2Vk5MVXFxYThaRFhBLVFQWEhiT1RkeGtRcHRfdXlPNjhCZzZxQ3g5NGYwN0RMVnNYMmNlb2k1MXg5b3Q2NURoWXFjcGlfMlA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdlJiWkVCdWFRTXZOV2g2LVc1ckNoMmRTZEc1YW5KaTlhdlh1MDVIUmkwNVBhMDItNDlfcDE2Vk5MVXFxYThaRFhBLVFQWEhiT1RkeGtRcHRfdXlPNjhCZzZxQ3g5NGYwN0RMVnNYMmNlb2k1MXg5b3Q2NURoWXFjcGlfMlA?oc=5",
+      "source": "PRESS Insider",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-30T04:30:00Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "95a0925d6849c867",
+      "title": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHb3RLeEtQOWM2a3RuNmhIT0VkWDFlbHlBc0lXbG1EV2JFOGNrNGk0VWR0Z1cyRzZQcUJLcDBnaGxkSmhiUVdPNDhUUDhxbnQwdXZOakt0U0dBSlk3dzV3NmZOQ3pseUQ3ckhSRWdCT0xZZnNHY3hV?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHb3RLeEtQOWM2a3RuNmhIT0VkWDFlbHlBc0lXbG1EV2JFOGNrNGk0VWR0Z1cyRzZQcUJLcDBnaGxkSmhiUVdPNDhUUDhxbnQwdXZOakt0U0dBSlk3dzV3NmZOQ3pseUQ3ckhSRWdCT0xZZnNHY3hV?oc=5",
+      "source": "BeInCrypto",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2026-12-30T04:28:38Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "697ecd18440bc667",
+      "title": "JioStar Channels Acquisition News, Insights & Timeline",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMHFtNXlmZkM3UmNmNHRSUHZPNmlYOW90dlFhV1J2cDhIaE96WFlJWm5YUE9kM25IUkZURHpGZ2ZMYU1sc3h4NlVaU1BVbXB1WVJXTm0yNGJJMGFTcEJhOW1tVk1oVlJFQzZ6OHQ2M205OWdHaDN1dzAyUkNMTjd4SU0xdFhiemxKWnc?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMHFtNXlmZkM3UmNmNHRSUHZPNmlYOW90dlFhV1J2cDhIaE96WFlJWm5YUE9kM25IUkZURHpGZ2ZMYU1sc3h4NlVaU1BVbXB1WVJXTm0yNGJJMGFTcEJhOW1tVk1oVlJFQzZ6OHQ2M205OWdHaDN1dzAyUkNMTjd4SU0xdFhiemxKWnc?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-exchange4media",
+      "via": "Google News: exchange4media",
+      "credibility": "aggregator",
+      "published_at": "2026-12-30T03:50:37Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "Global",
+      "region_reason": "Indian publisher, but no India-specific market, regulatory or geographic focus was detected.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "acquisition"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "89739aa9285f16a0",
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeno chips: Report",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms",
+      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-report/articleshow/137157195.cms",
+      "source": "Economic Times Tech",
+      "source_id": "et-tech",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-30T03:20:48Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The development involves US-based technology companies Oracle and OpenAI and general enterprise infrastructure financing without specific focus on the Indian market.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "Oracle has arranged to borrow nearly $16 billion for the purchase of OpenAI's custom-designed data center chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday, citing people familiar with the matter.",
+      "companies": [
+        "Oracle",
+        "OpenAI"
+      ],
+      "topics": [
+        "Artificial Intelligence",
+        "Data Centers",
+        "Hardware",
+        "Enterprise Technology"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-30T06:59:25Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Economic Times Tech reports that Oracle has arranged to borrow nearly $16 billion to purchase OpenAI's custom-designed data center chips. According to the report, citing people familiar with the matter, this is the first such financing arrangement for the AI developer.",
+        "summary": "Oracle is reportedly securing up to $16 billion in debt financing to acquire custom data centre chips designed by OpenAI, marking a significant infrastructure financing deal for the AI developer. While the text is brief, this points to deep capital deployment into specialised hardware infrastructure by major technology players. For marketing operations, such heavy investment in compute power typically precedes more advanced, resource-intensive AI features in enterprise software stacks. B2B marketers should monitor how these hardware acquisitions translate into enterprise-grade AI capabilities within their CRM and marketing automation platforms.",
+        "why_it_matters": "Massive capital expenditure on custom silicon infrastructure indicates that AI capabilities will continue to scale rapidly in enterprise tech stacks. B2B marketers relying on Oracle or OpenAI-powered tools should anticipate more demanding, compute-heavy AI features for predictive lead scoring, content generation, and CRM intelligence. Understanding hardware-backed infrastructure investments helps marketing operations teams align their long-term vendor stack strategies with underlying technological shifts.",
+        "applications": [
+          "Assess current CRM and marketing automation vendor roadmaps to see how upcoming infrastructure investments may introduce advanced AI analytics.",
+          "Evaluate future resource requirements for running complex, generative AI-driven email and WhatsApp personalisation workflows at scale.",
+          "Factor enterprise vendor infrastructure stability and high-end hardware backing into procurement and vendor selection processes."
+        ],
+        "recommendations": [
+          "Explore vendor updates from major CRM and cloud providers; benefit will be early visibility into enterprise-grade AI feature rollouts; consider infrastructure reliability and data security implications.",
+          "Test current generative AI tools for latency and processing limits; benefit will be identifying bottlenecks before scaling high-volume automated campaigns; monitor API response times.",
+          "Audit existing marketing technology dependencies on underlying cloud and hardware providers; benefit will be risk mitigation against potential ecosystem cost shifts; check enterprise service level agreements."
+        ],
+        "priority_reason": "It highlights major capital allocation in AI infrastructure that will eventually influence enterprise software capabilities, though it does not require immediate operational changes today.",
+        "needs_validation": true,
+        "validation_note": "Verify the full details of the financing arrangement, chip specifications, and delivery timelines from the original Economic Times or The Information report."
+      }
+    },
+    {
+      "id": "24d7c0a798ecf4c3",
+      "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+      "url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
+      "canonical_url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-30T02:30:51Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "The developments directly concern Indian startups, regulatory frameworks, stock exchanges, and local market operations.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Another Startup Bites The Dust It is the end of the road for Minus Zero. Five years after setting out to build an indigenous self-driving stack, the startup is now shutting shop. Despite public-street trials, automaker tie-ups, and a lean AI bet, it appears to have run out of runway. So, what went…",
+      "companies": [
+        "Minus Zero",
+        "FarEye",
+        "SEBI",
+        "CoinDCX",
+        "Delta Exchange India",
+        "PhysicsWallah",
+        "SmartSchool",
+        "Info Edge"
+      ],
+      "topics": [
+        "startup closures",
+        "IPO filings",
+        "cybersecurity",
+        "fintech",
+        "deeptech"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-30T06:59:42Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that autonomous driving startup Minus Zero is shutting down after five years due to the high costs of Level 4 autonomy, undefined commercial math, and models too tightly tuned to Indian roads to pivot overseas. Additionally, logistics SaaS startup FarEye has filed its draft red herring prospectus with SEBI for an IPO consisting entirely of an offer for sale of up to 4.82 Cr equity shares. The report also covers updates regarding cryptocurrency regulations, PhysicsWallah acquiring a stake in SmartSchool, cybersecurity incidents at Jeevansathi and Zwayam, and Perfios deploying AI across various fintech processes.",
+        "summary": "Inc42 outlines multiple developments across the Indian startup and tech ecosystem, highlighting both operational failures and public market milestones. Minus Zero's closure underscores the difficulties deeptech startups face when commercial viability and unit economics are ignored in favour of prolonged research. Conversely, logistics SaaS provider FarEye is moving towards an IPO after filing its DRHP with SEBI, showcasing improved financial metrics including a narrowed net loss. Other updates include regulatory stances on cryptocurrencies, M&A activity in the edtech sector, and cybersecurity disclosures by Info Edge subsidiaries and Bandhan Bank.",
+        "why_it_matters": "For B2B marketers operating in India, these ecosystem shifts highlight the growing emphasis on rigorous unit economics and clear commercial roadmaps over vanity metrics or prolonged cash burns. Understanding the financial health and public market trajectories of SaaS players like FarEye helps marketers benchmark vendor stability and ecosystem maturity. Furthermore, cybersecurity incidents at platforms like Jeevansathi remind B2B marketers of the critical need to vet third-party vendors and safeguard customer data handling practices.",
+        "applications": [
+          "Audit current B2B SaaS and martech vendor stacks to assess their long-term financial stability and runway.",
+          "Review data privacy and security protocols when collaborating with Indian platform partners and vendors.",
+          "Align campaign messaging closer to demonstrated unit economics and immediate ROI rather than experimental tech promises.",
+          "Track logistics and supply chain tech advancements as platforms like FarEye approach public markets."
+        ],
+        "recommendations": [
+          "Explore vendor financial health metrics before entering long-term enterprise software contracts; tool types: financial intelligence platforms; benefit: mitigate vendor churn risk; consideration: access to private market data.",
+          "Test compliance and data security frameworks across CRM and marketing automation feeds; tool types: security audit tools; benefit: prevent data breaches; consideration: internal IT alignment.",
+          "Review customer acquisition costs against lifetime value models in light of tighter investor scrutiny on unit economics; tool types: marketing analytics platforms; benefit: ensure sustainable growth; consideration: attribution accuracy.",
+          "Monitor Indian SaaS IPO pipelines to spot well-capitalised regional partners; tool types: market intelligence databases; benefit: strategic alignment with stable vendors; consideration: market volatility."
+        ],
+        "priority_reason": "The roundup provides useful context on Indian tech market stability, SaaS IPO pipelines, and structural shifts relevant to B2B vendor ecosystems.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
     {
       "id": "941d26c31b84c051",
       "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details",
@@ -1770,6 +2261,36 @@
         "priority_reason": "The shift toward agentic commerce fundamentally alters customer acquisition channels, product discovery mechanisms, and advertising strategies for B2B marketers operating in digital commerce.",
         "needs_validation": false,
         "validation_note": ""
+      }
+    },
+    {
+      "id": "e45f1d9938abb734",
+      "title": "Meta Onboards Adobe, Hootsuite, HubSpot, Others For Muse SMB Offering",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYm56VnBVNzZfUzlGb2g5VTdiaDhOTTh0QmlmeDFZOGhMRjVkcy1iRUZvWVVxVUE4Z3hjbTh3cmxMd2g3S3FPd0xTNVV6dWFDRWhGeFhjUmwtVzBEWWJYNDRZZjRwbHJJamc3VlZMQUQ1bEVKOGtPU2VaajJxSFR0N1hiMzh3OVVWVjlMU0NsUkxrNkF0LXBLTWRVSy1lTVR5bjR6Vm56WWFCRVk5RUdCUHltcHZfZTdoSWZLbXBB?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYm56VnBVNzZfUzlGb2g5VTdiaDhOTTh0QmlmeDFZOGhMRjVkcy1iRUZvWVVxVUE4Z3hjbTh3cmxMd2g3S3FPd0xTNVV6dWFDRWhGeFhjUmwtVzBEWWJYNDRZZjRwbHJJamc3VlZMQUQ1bEVKOGtPU2VaajJxSFR0N1hiMzh3OVVWVjlMU0NsUkxrNkF0LXBLTWRVSy1lTVR5bjR6Vm56WWFCRVk5RUdCUHltcHZfZTdoSWZLbXBB?oc=5",
+      "source": "MediaPost",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2026-12-29T03:01:21Z",
+      "collected_at": "2026-12-30T06:58:18Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -3768,455 +4289,6 @@
       "credibility": "aggregator",
       "published_at": "2026-12-28T05:02:43Z",
       "collected_at": "2026-12-28T07:11:09Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "1ea8ce93c7c22643",
-      "title": "Anthropic caught secretly checking 130 PC details on Claude Desktop and now turns it off",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1lNWkhuNjJENm0yb29IRU5qTzBPWFlKZlFQUDBPRFgwempQMzNQck5LZ2x1dFhnSjVlZFhwdkNTSWZsNUhHQnNkNEhfUG9zcGlYaG1mOGljYWZ0WndlUVdYWkFnZ2w2TTlDa1FpUG95alp3QVFCU0dUTHFLSDNHUEVsWFMwSkt3by1jejlfOW1YSjcweklpNGRpa0hPc3QzVExtVU83bklPOFRPWWhFbW9BZlVTYkUtcThWaXFzeG83UzBQT3JpeVlCTWdab1NENC1OLWZaZHNXZVRKRHM3NHB3ejZfTmtYNDFj0gHwAUFVX3lxTE4wMmhaUzE2Um9jX1hQQm5zSzFUOUpvODZyUkhIdTZkS1ZqMmQ5aHU5b0VCc3ZVMWZsTVJ5M3hLY0szYmZaUzlhMmJjNThlSzQ3YkhJWGJDbEg5cDhUVU9wR3BWc21kNnBXSlJHZ0VLTXg4QUp2aHdjSWoydU9saXJ4VlU1M0ZjUE1lSDZHX1ZSRzFKTGtheEdaUGcxalpXWV9ZYWZoWXkxMWhfLVVXU3ZQSDJJX2p4MGhpbnJmNElfM0xtNHY3VFd5ekVQa3pCeFU4M2FnVXJJaDNuQWNDamdFb011NXozd29XTmpNZC1WLQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1lNWkhuNjJENm0yb29IRU5qTzBPWFlKZlFQUDBPRFgwempQMzNQck5LZ2x1dFhnSjVlZFhwdkNTSWZsNUhHQnNkNEhfUG9zcGlYaG1mOGljYWZ0WndlUVdYWkFnZ2w2TTlDa1FpUG95alp3QVFCU0dUTHFLSDNHUEVsWFMwSkt3by1jejlfOW1YSjcweklpNGRpa0hPc3QzVExtVU83bklPOFRPWWhFbW9BZlVTYkUtcThWaXFzeG83UzBQT3JpeVlCTWdab1NENC1OLWZaZHNXZVRKRHM3NHB3ejZfTmtYNDFj0gHwAUFVX3lxTE4wMmhaUzE2Um9jX1hQQm5zSzFUOUpvODZyUkhIdTZkS1ZqMmQ5aHU5b0VCc3ZVMWZsTVJ5M3hLY0szYmZaUzlhMmJjNThlSzQ3YkhJWGJDbEg5cDhUVU9wR3BWc21kNnBXSlJHZ0VLTXg4QUp2aHdjSWoydU9saXJ4VlU1M0ZjUE1lSDZHX1ZSRzFKTGtheEdaUGcxalpXWV9ZYWZoWXkxMWhfLVVXU3ZQSDJJX2p4MGhpbnJmNElfM0xtNHY3VFd5ekVQa3pCeFU4M2FnVXJJaDNuQWNDamdFb011NXozd29XTmpNZC1WLQ?oc=5",
-      "source": "India Today",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T04:55:29Z",
-      "collected_at": "2026-12-28T07:11:09Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "c17fb79cbf7ae063",
-      "title": "Ant Group blocks Anthropic, Japan snowstorm disrupts tourists: 5 weekend reads",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONHhQZXV3VUlnNnVHZTY5YTFRSnJ4Ym45bEJjWEV4UHhINERpUnlLQm11RzFsTUtJbXVjSkVOUnRKZFZ2a0lBN1BOSS1Ja2ZLU3c0d05GRG9zb01ndWJObkpFckZwTkZyMUNPSjA2Y0VTeU03QTBtQ2MwU01TX0VNQWFVOE5IeWR0NDJ3SlR4S29WYm50d0ZfQmhKNlF2Vl9vdU5HZ0VkYVVNU1pnRWlEYUhieHktMDJYSXpva3IwVnNja19Fa1BrSERHX0NDMlVP0gHQAUFVX3lxTE9EQmswOFU1d3VWbFVuejV3TUJ4N0JrS3JyVUJtdURaUGd2Y2xCRE52UEZzRlZLNkY5eVRHTEo5MTZnaUxCSzhBeFpaMlhNYlNHTDRXczFvb0x5NllWbUF2YTNnckhJTE94dzNPc1NZaVRfbmZVRGg2SnIwaFBHdkNpV1NxcW56YWI2YVQtVEVMbFhRY2dUaHBVWUVsbi1BOUFaU05MdDNsbWFLcUJqelV1NEhsNi1HWGFiRnFpS0xVV2U4eW5ra295ODItTFJsZzg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONHhQZXV3VUlnNnVHZTY5YTFRSnJ4Ym45bEJjWEV4UHhINERpUnlLQm11RzFsTUtJbXVjSkVOUnRKZFZ2a0lBN1BOSS1Ja2ZLU3c0d05GRG9zb01ndWJObkpFckZwTkZyMUNPSjA2Y0VTeU03QTBtQ2MwU01TX0VNQWFVOE5IeWR0NDJ3SlR4S29WYm50d0ZfQmhKNlF2Vl9vdU5HZ0VkYVVNU1pnRWlEYUhieHktMDJYSXpva3IwVnNja19Fa1BrSERHX0NDMlVP0gHQAUFVX3lxTE9EQmswOFU1d3VWbFVuejV3TUJ4N0JrS3JyVUJtdURaUGd2Y2xCRE52UEZzRlZLNkY5eVRHTEo5MTZnaUxCSzhBeFpaMlhNYlNHTDRXczFvb0x5NllWbUF2YTNnckhJTE94dzNPc1NZaVRfbmZVRGg2SnIwaFBHdkNpV1NxcW56YWI2YVQtVEVMbFhRY2dUaHBVWUVsbi1BOUFaU05MdDNsbWFLcUJqelV1NEhsNi1HWGFiRnFpS0xVV2U4eW5ra295ODItTFJsZzg?oc=5",
-      "source": "South China Morning Post",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T04:15:06Z",
-      "collected_at": "2026-12-28T07:11:09Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "1115dd2e7bbd3e74",
-      "title": "Anthropic shuts off Claude Desktop’s Umber Finch module after employee calls it a test",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xam1ub1dBei1RcEFadVg3QmRxeVdrZ0p5ZFZXOWVrOFBlX3FMWnNuUHpweVBlVEYzVmc3S2F1UWVkSFg4MnBrNmY2UHhTd1ZRZ2tYaFZuZTNYWGVIUlNfa3VWTzRVOFhoOFRZd2E4V0JHVzFoZmo4d3l1OXI?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xam1ub1dBei1RcEFadVg3QmRxeVdrZ0p5ZFZXOWVrOFBlX3FMWnNuUHpweVBlVEYzVmc3S2F1UWVkSFg4MnBrNmY2UHhTd1ZRZ2tYaFZuZTNYWGVIUlNfa3VWTzRVOFhoOFRZd2E4V0JHVzFoZmo4d3l1OXI?oc=5",
-      "source": "Crypto Briefing",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T04:03:51Z",
-      "collected_at": "2026-12-28T08:30:40Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "69e2b6cebd16c65c",
-      "title": "Anthropic Admits Running a Device Check Inside Claude Desktop",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXNldlh2X1RnbUc5WE5oNkpXOHB0bFd3Q2tmSlh3SnY3aG45Nk9kZ0l2aDU3V0xGNDAxOFZGVG5PNkIzSkxkeS1zc1RHUzhlNW84bjhObDBnMnJmVFFiUDZhUHVFVkxFLTNyZ1RBNTVaQ2dvamhyS285ckJzdThpSE1OZmo3YmtuM1U3djllc3dRbXc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXNldlh2X1RnbUc5WE5oNkpXOHB0bFd3Q2tmSlh3SnY3aG45Nk9kZ0l2aDU3V0xGNDAxOFZGVG5PNkIzSkxkeS1zc1RHUzhlNW84bjhObDBnMnJmVFFiUDZhUHVFVkxFLTNyZ1RBNTVaQ2dvamhyS285ckJzdThpSE1OZmo3YmtuM1U3djllc3dRbXc?oc=5",
-      "source": "Startup Fortune",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T02:36:00Z",
-      "collected_at": "2026-12-28T08:30:40Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "05324e702a362d2b",
-      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-      "url": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
-      "canonical_url": "https://economictimes.indiatimes.com/tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/articleshow/137094851.cms",
-      "source": "Economic Times Tech",
-      "source_id": "et-tech",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-28T02:14:40Z",
-      "collected_at": "2026-12-28T07:11:09Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The policy update applies globally to users of Google DeepMind's Gemini models without regional restriction.",
-      "priority": "Low",
-      "priority_score": 13,
-      "excerpt": "Google DeepMind, an AI lab under Google, also said in a blog post that it will be updating its Generative AI Prohibited Use Policy to make it even more explicit that using their models to reduce the security of widely used encyrption software is prohibited. It did not specify any action against…",
-      "companies": [
-        "Google",
-        "Google DeepMind"
-      ],
-      "topics": [
-        "AI Safety",
-        "Generative AI",
-        "Policy Updates",
-        "Cybersecurity"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-28T07:11:22Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "Economic Times Tech reports that Google DeepMind announced updates to its Generative AI Prohibited Use Policy via a blog post. The update explicitly prohibits using their models to reduce the security of widely used encryption software. The report notes that Google did not specify any actions to be taken against users who violate this policy.",
-        "summary": "Google DeepMind has updated its Generative AI Prohibited Use Policy to explicitly ban the use of its models for weakening widely used encryption software. While this is a policy-level safeguard rather than a technical feature, it highlights the growing regulatory and security scrutiny surrounding generative AI capabilities. However, the absence of stated enforcement mechanisms leaves questions open regarding how strictly this policy will be monitored or penalized. For B2B organizations building on or utilizing Gemini, this serves as a compliance guideline rather than an immediate technical constraint.",
-        "why_it_matters": "As AI models become more tightly integrated into software development and data security operations, policy changes by major providers like Google establish industry precedents for acceptable use. B2B marketers and technical teams must ensure that any custom applications, security analyses, or data handling workflows built on Gemini align with these updated prohibited use guidelines to avoid sudden access revocation or compliance breaches.",
-        "applications": [
-          "Audit internal and vendor-facing generative AI use cases to ensure they do not intersect with restricted security or cryptography tasks.",
-          "Review and update corporate AI usage policies to reflect Google DeepMind's expanded prohibited use guidelines.",
-          "Brief development and technical integration teams on acceptable boundaries when deploying Google models for software development support."
-        ],
-        "recommendations": [
-          "Explore internal AI governance frameworks; tool type: Governance and Compliance Software; benefit: Ensures alignment with provider policies; implementation consideration: Requires cross-functional review with legal and engineering teams.",
-          "Test current prompt monitoring workflows; tool type: LLM Security and Guardrail Tools; benefit: Prevents unintentional policy violations by end-users; implementation consideration: Must be updated as platforms change their terms.",
-          "Review third-party vendor contracts involving Gemini integrations; tool type: Contract Management Systems; benefit: Identifies liability if underlying model policies are breached; implementation consideration: Involves legal oversight."
-        ],
-        "priority_reason": "It represents a policy update rather than a direct platform, pricing, or marketing operations change.",
-        "needs_validation": true,
-        "validation_note": "Verify the full Google DeepMind blog post to check for any specific enforcement timelines or additional technical limitations mentioned beyond the excerpt."
-      }
-    },
-    {
-      "id": "53ac9b3feeb5ebf0",
-      "title": "AI has made building cheap. So why are startups still failing?",
-      "url": "https://yourstory.com/2026/12/ai-startups-product-market-fit-customer-timing-venture-capital",
-      "canonical_url": "https://yourstory.com/2026/12/ai-startups-product-market-fit-customer-timing-venture-capital",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-28T02:00:00Z",
-      "collected_at": "2026-12-28T07:11:09Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "The article explicitly discusses Indian government startup recognition numbers and Commerce Ministry filings in Parliament.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "For close to 20 years, the hardest part of tech was simply getting something to work. If you wanted to put a prototype in front of a customer, you needed a team of engineers, months of build time, and a fair amount of capital before anyone saw anything. AI has knocked that barrier down. A small…",
-      "companies": [
-        "YourStory",
-        "CB Insights",
-        "ICONIQ Capital",
-        "HyKr Venture Studio"
-      ],
-      "topics": [
-        "product-market fit",
-        "unit economics",
-        "startup failures",
-        "inference costs",
-        "go-to-market strategy"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-28T07:12:06Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that while artificial intelligence has made building prototypes and automating workflows faster and cheaper, startup failure rates remain high because founders are building the wrong things without proving demand. According to CB Insights data cited in the text, over 40% of venture-backed startups fail due to a lack of product-market fit, bad unit economics, or wrong timing, while Commerce Ministry filings in India show 6,789 recognised startups have officially shut down, led by 875 closures in IT services. The author, Mr. Krishna Dunthoori, notes that AI-native products run gross margins around 50% due to inference costs, which is well below the traditional 75%+ SaaS benchmark.",
-        "summary": "YourStory features an analysis by Mr. Krishna Dunthoori arguing that AI has drastically reduced the cost of building software, which often misleads founders into mistaking a working prototype for genuine market demand. The text highlights that despite rapid development cycles, foundational commercial hurdles like trust, enterprise sales cycles, security reviews, and low gross margins caused by high LLM inference costs remain unsolved by code generation alone. Consequently, the author suggests the competitive advantage has shifted from rapid building to rapid learning and validating willingness to pay. Our interpretation indicates this directly impacts go-to-market strategies, forcing B2B marketers to focus heavily on early customer feedback loops and unit economics rather than sheer product output.",
-        "why_it_matters": "For B2B marketers, the commoditisation of software means feature parity happens overnight, rendering traditional product-led differentiation ineffective. High inference costs and thin gross margins mean customer acquisition strategies must account for unit economics early, avoiding unprofitable growth traps. Marketers must build robust systems for validating market demand and proving measurable ROI rather than relying solely on flashy product demos.",
-        "applications": [
-          "Design rigorous pre-launch validation campaigns to test real willingness to pay before committing budget to full product launches.",
-          "Incorporate customer acquisition cost (CAC) and usage-based inference overhead into your go-to-market pricing models.",
-          "Develop content and sales enablement collateral that directly addresses enterprise procurement, security reviews, and verifiable ROI.",
-          "Shorten marketing feedback loops by using AI tools to gather and analyse buyer objections faster rather than just creating campaign assets."
-        ],
-        "recommendations": [
-          "Explore customer interview and survey automation tools to validate demand before launching new B2B campaigns; expected benefit is reduced wasted ad spend; implementation consideration requires disciplined adherence to negative feedback.",
-          "Test pricing models that account for AI inference and delivery overhead; expected benefit is protection of gross margins; implementation consideration involves aligning sales teams on value-based pricing.",
-          "Audit current lead generation funnels to ensure they measure deep engagement and pipeline velocity rather than just demo requests; expected benefit is higher quality sales-marketing alignment; implementation consideration requires CRM tracking updates.",
-          "Implement structured pilot frameworks for enterprise prospects; expected benefit is shorter sales cycles and better conversion rates; implementation consideration involves defining strict success metrics with the product team."
-        ],
-        "priority_reason": "It offers strategic insights into market realities and unit economics for tech and B2B startups, though it does not announce an immediate platform or policy change.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "91b9ec8576c25ff8",
-      "title": "Three Major AI Companies Release 40 Models Combined in 2026; U.S. Government Directive Halts Service, Safety Regulation Debate Reignites at Year-End",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96M1RDRGEtQl9hZk9obFlqVElDRXFYQXNBNTZiQ3hFcVhnX0FqZGhMRjU2LWdCZHJfWVljX1Jta05fTmxmTnRUZXpRUUVSUE51OE5jNEg0V25hcWRuU3Q0QW9hd2RXT2tIdTJFWTBLX2paRlNzOGc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96M1RDRGEtQl9hZk9obFlqVElDRXFYQXNBNTZiQ3hFcVhnX0FqZGhMRjU2LWdCZHJfWVljX1Jta05fTmxmTnRUZXpRUUVSUE51OE5jNEg0V25hcWRuU3Q0QW9hd2RXT2tIdTJFWTBLX2paRlNzOGc?oc=5",
-      "source": "BigGo Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-27T22:35:00Z",
-      "collected_at": "2026-12-28T00:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "926ab7277a505951",
-      "title": "Anthropic Stock Gets a New Claude Story to Watch",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmx6blRERGg3dkZIdjRkc01UQjM5WkI2UzM5OUhhNEhYUXNnNE1PR2ZhRnF4VzFlV044eUVhVFpkSmk4MGdUVGZoZ3BYM3R4M3dxb0pYdGl5VFhvSXZaNFRfMnJEckNKOG53VHRvSVZqOFVkeWdFbVl5N3FtVHhabldEcXRyQ0poaS1XaFFiM29GMlljajFv?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmx6blRERGg3dkZIdjRkc01UQjM5WkI2UzM5OUhhNEhYUXNnNE1PR2ZhRnF4VzFlV044eUVhVFpkSmk4MGdUVGZoZ3BYM3R4M3dxb0pYdGl5VFhvSXZaNFRfMnJEckNKOG53VHRvSVZqOFVkeWdFbVl5N3FtVHhabldEcXRyQ0poaS1XaFFiM29GMlljajFv?oc=5",
-      "source": "Barchart.com",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-27T21:51:20Z",
-      "collected_at": "2026-12-28T00:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "307a460a1031320a",
-      "title": "Claude Code creator Boris Cherny says he has not read every code change in a while",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUVaWF9zTktEa3dHNHItdjNyRzU4cU9IeHdjVEJhOEVac2dNWFlULXpvUXVWWUphbHNoRWpEdkFOODE5YXlMcDl3WXBzcDk4MW1nOG82SHQ3RTdYdnBHVUM1cm80NXo1Yjd0THctMUFnWjhvU1hCN0Njc1BlQ04xMEJtQ19oSU5aQmhnRl9CTmRGMlNfaVR5d09uU0s3NlQ2b3NyRnp2RUJ4dHo2aHc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdUVaWF9zTktEa3dHNHItdjNyRzU4cU9IeHdjVEJhOEVac2dNWFlULXpvUXVWWUphbHNoRWpEdkFOODE5YXlMcDl3WXBzcDk4MW1nOG82SHQ3RTdYdnBHVUM1cm80NXo1Yjd0THctMUFnWjhvU1hCN0Njc1BlQ04xMEJtQ19oSU5aQmhnRl9CTmRGMlNfaVR5d09uU0s3NlQ2b3NyRnp2RUJ4dHo2aHc?oc=5",
-      "source": "Arageek",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-27T21:26:12Z",
-      "collected_at": "2026-12-28T00:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "866f084439752b87",
-      "title": "Chinese AI Firms Bar Anthropic With 'No Claude' Licenses",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmsweUhuVEVxZHliX3FwMExBcXhfNXktOUkwM0h5RXFYbFhRYnE0bXo2RjR3b211Smw2NVVBcDl5VEs2emI1TmRFQlA4ODhwZk9ubHhjc28xUGhXNGRZWmhZTV9HM052VG5uRjUtMmNkeXZmU3JrdG5ObHBVVlpHMzVSd1FVNVJaOHRsR2tyLUg2ckVIeEFId1ZB?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmsweUhuVEVxZHliX3FwMExBcXhfNXktOUkwM0h5RXFYbFhRYnE0bXo2RjR3b211Smw2NVVBcDl5VEs2emI1TmRFQlA4ODhwZk9ubHhjc28xUGhXNGRZWmhZTV9HM052VG5uRjUtMmNkeXZmU3JrdG5ObHBVVlpHMzVSd1FVNVJaOHRsR2tyLUg2ckVIeEFId1ZB?oc=5",
-      "source": "Seoul Economic Daily",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-27T20:45:22Z",
-      "collected_at": "2026-12-28T00:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "ee7dbe58634772cf",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "canonical_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "source": "TechCrunch",
-      "source_id": "techcrunch-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-27T19:32:22Z",
-      "collected_at": "2026-12-28T00:30:31Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The development involves Google's global Gemini model and applies universally rather than specifically to the Indian market.",
-      "priority": "Low",
-      "priority_score": 10,
-      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "companies": [
-        "Google",
-        "TechCrunch"
-      ],
-      "topics": [
-        "AI safety",
-        "cryptography",
-        "Gemini",
-        "AI governance"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-28T00:31:01Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "TechCrunch reports that Google is adding guardrails to prevent Gemini from weakening cryptography. The publisher notes that restricting AI model capabilities in the name of safety can be a fraught decision for tech companies.",
-        "summary": "TechCrunch reports that Google is implementing guardrails to ensure its Gemini AI model does not weaken cryptography. This development highlights the ongoing challenge technology companies face in balancing the utility of generative AI models with security and safety restraints. While the provided text is a brief excerpt, it indicates a policy and technical adjustment by Google regarding cryptographic outputs. B2B marketing operations teams must monitor how such safety guardrails might impact AI-assisted coding or security-related documentation workflows.",
-        "why_it_matters": "For B2B organisations leveraging AI for software development, technical content creation, or product integrations, changes to underlying LLM capabilities can alter how AI assists with security features. Marketers promoting technical B2B solutions must ensure that AI-generated materials or technical guides remain compliant with industry security standards. Understanding how platform providers restrict model outputs helps teams anticipate changes in AI-driven tool reliability.",
-        "applications": [
-          "Audit AI-generated technical content and documentation to ensure adherence to cryptographic standards.",
-          "Review internal standard operating procedures for utilizing Gemini in technical marketing or enablement collateral.",
-          "Monitor vendor updates regarding AI safety guardrails that might impact technical workflow automation.",
-          "Align marketing messaging with product engineering teams regarding secure AI implementation practices."
-        ],
-        "recommendations": [
-          "Explore how Google's updated guardrails affect AI-assisted technical writing tools, with the likely benefit of improved safety, considering implementation constraints on creative output.",
-          "Test current Gemini prompts related to data security to verify that output quality remains unaffected by the new guardrails.",
-          "Consult with IT and engineering stakeholders to understand the broader implications of AI cryptographic restrictions on company tech stacks.",
-          "Review all existing AI governance policies to account for platform-level model restrictions."
-        ],
-        "priority_reason": "The feed text is an excerpt with limited operational details for immediate B2B marketing action.",
-        "needs_validation": true,
-        "validation_note": "Read the full article on TechCrunch to understand the specific mechanisms of the guardrails, affected APIs, and implementation timelines."
-      }
-    },
-    {
-      "id": "258956c81345f769",
-      "title": "Anthropic Employee Says That Claude ‘Should Be Allowed To Kill In Some Circumstances’",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPblFmLTRyd3RpbUlYb1AycjNFV0V4TV9paGVLVmk0S01fcGtOeFo0d3pjemE1dXREZDhsSTBvT1NCOEprLUZ6VFZaY2RRek9RYkdXRkxlUkduVDRUN3FzYVZtbWNiVDEtTXJsc0VKUlBuN0tvN3ljcVJZaDRmWHlkcXpwaEZpNzZ3REFiaWROZm5LX2hFa20tbmF1d1BYZUpuaTBGTjFLVnA4OXN1cXpka0x1Zw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPblFmLTRyd3RpbUlYb1AycjNFV0V4TV9paGVLVmk0S01fcGtOeFo0d3pjemE1dXREZDhsSTBvT1NCOEprLUZ6VFZaY2RRek9RYkdXRkxlUkduVDRUN3FzYVZtbWNiVDEtTXJsc0VKUlBuN0tvN3ljcVJZaDRmWHlkcXpwaEZpNzZ3REFiaWROZm5LX2hFa20tbmF1d1BYZUpuaTBGTjFLVnA4OXN1cXpka0x1Zw?oc=5",
-      "source": "Kotaku",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-27T18:48:50Z",
-      "collected_at": "2026-12-28T00:30:31Z",
       "category": "ai",
       "category_label": "AI & Technology",
       "region": "Global",
