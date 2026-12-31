@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2026-12-31T00:35:29Z",
-    "last_successful_update": "2026-12-31T00:35:29Z",
+    "generated_at": "2026-12-31T07:05:34Z",
+    "last_successful_update": "2026-12-31T07:05:34Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,24 +18,28 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2026-12-31T00:30:29Z",
-      "finished_at": "2026-12-31T00:35:29Z",
+      "started_at": "2026-12-31T07:01:50Z",
+      "finished_at": "2026-12-31T07:05:34Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
-      "sources_ok": 31,
-      "sources_failed": 1,
-      "new_articles": 38,
-      "skipped_stale": 2425,
-      "skipped_irrelevant": 180,
+      "sources_ok": 27,
+      "sources_failed": 5,
+      "new_articles": 31,
+      "skipped_stale": 2204,
+      "skipped_irrelevant": 178,
       "invalid_urls": 0,
       "duplicates_merged": 0,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 38,
+      "archived_out": 31,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
+        "source:gnews-anthropic: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Anthropic+Claude&hl=en-US&gl=US&ceid=US:en",
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
+        "source:wati-blog: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
+        "source:gnews-whatsapp-global: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22WhatsApp+Business%22+OR+%22WhatsApp+Business+Platform%22+OR+%22Click-to-WhatsApp%22&hl=en-US&gl=US&ceid=US:en",
+        "source:gnews-whatsapp-india: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22WhatsApp+Business%22+OR+%22WhatsApp+marketing%22+India&hl=en-IN&gl=IN&ceid=IN:en"
       ]
     },
     "ai_enabled": true,
@@ -43,6 +47,409 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "04d96a9251e2953e",
+      "title": "Zoho Customer Records Copied After Hackers Breach Employee Accounts",
+      "url": "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/",
+      "canonical_url": "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-31T05:31:05Z",
+      "collected_at": "2026-12-31T07:01:50Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "The incident involves Zoho, an enterprise SaaS major with significant operations in India, and is discussed within the broader context of mounting cyber incidents affecting Indian businesses.",
+      "priority": "High",
+      "priority_score": 12,
+      "excerpt": "Enterprise SaaS major Zoho has disclosed a security incident involving the potential exposure of customer information after two of its employees fell victim to a social engineering attack. In a security notice, the company said the attackers compromised the employees’ work accounts. One of the…",
+      "companies": [
+        "Zoho",
+        "Info Edge",
+        "Jeevansathi",
+        "Zwayam"
+      ],
+      "topics": [
+        "Data Breach",
+        "Security",
+        "Phishing",
+        "Fraud Prevention",
+        "CRM"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-31T07:01:57Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that enterprise SaaS provider Zoho disclosed a security incident where hackers breached two employee work accounts via a social engineering attack. One compromised account was used to access and copy internal customer records, potentially exposing names, job titles, contact details, subscriptions, invoices, and past support interactions. Zoho stated that customer login credentials and application-stored business data remained unaffected and is directly notifying affected customers.",
+        "summary": "Inc42 reports that Zoho suffered a security breach after a social engineering attack compromised two employee accounts, allowing hackers to copy internal customer records. The exposed data includes contact information, subscription details, invoices, and previous sales interactions, though login credentials and data stored inside Zoho applications remain safe. Zoho has warned affected customers about potential targeted phishing and payment fraud stemming from the leaked commercial details. The incident highlights rising cyber risks for Indian businesses alongside recent breaches at Jeevansathi and Zwayam.",
+        "why_it_matters": "A breach of customer records and sales interaction history provides bad actors with precise enterprise intelligence to execute convincing, highly targeted spear-phishing and invoice fraud campaigns against B2B buyers. Since the stolen data includes subscription, billing, and communication details, fraudulent communications can closely mimic legitimate vendor interactions, putting finance and procurement teams at high risk. B2B marketers relying on Zoho must urgently reinforce payment verification protocols and educate customer-facing teams about sophisticated social engineering tactics.",
+        "applications": [
+          "Audit current accounts payable and payment instruction verification workflows to guard against invoice fraud stemming from compromised vendor records",
+          "Brief sales, billing, and customer support teams on verifying inbound communications that reference specific contract or subscription details",
+          "Implement strict multi-factor authentication and anti-social-engineering training for all employees with access to CRM and customer record systems",
+          "Communicate proactively with clients about payment safety protocols and remind them how legitimate billing communications will be handled"
+        ],
+        "recommendations": [
+          "Explore enhanced email authentication and internal phishing simulation tools to protect employee credentials",
+          "Review internal access control lists to ensure customer records systems are only accessible via least-privilege principles",
+          "Set up monitoring for domain spoofing and lookalike domains that attackers might use to impersonate Zoho or your brand",
+          "Establish clear protocols for verifying any changes to vendor or client bank account details via out-of-band communication channels"
+        ],
+        "priority_reason": "The direct compromise of customer records and subscription data exposes B2B clients to targeted invoice and payment fraud, requiring immediate operational vigilance and security reviews.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "1d2c7475d14be75b",
+      "title": "Why B2B Marketing Deserves A Seat At The Revenue Table",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc2RIOTRPaUQ0QWRKRWRKTlBaN1JpbHBlQzA0c1B1azNPX2xEeU1VeW82NFlBMndITmFyeTlFUndMZWVnblpjeTZpMEp4aG1hUnNodTNPdjl5Q2QzdkNrcHA3NXpIRzU0UXNjMW5Tb2J4TmxpU2FNYTRSZ0VwQmlvYU1pbUxRYkZGZUZBMU05QlRwTXR3bHczek1LcU9KSWZwdEhUbg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc2RIOTRPaUQ0QWRKRWRKTlBaN1JpbHBlQzA0c1B1azNPX2xEeU1VeW82NFlBMndITmFyeTlFUndMZWVnblpjeTZpMEp4aG1hUnNodTNPdjl5Q2QzdkNrcHA3NXpIRzU0UXNjMW5Tb2J4TmxpU2FNYTRSZ0VwQmlvYU1pbUxRYkZGZUZBMU05QlRwTXR3bHczek1LcU9KSWZwdEhUbg?oc=5",
+      "source": "BW Marketing World",
+      "source_id": "gnews-b2b",
+      "via": "Google News: B2B marketing",
+      "credibility": "aggregator",
+      "published_at": "2026-12-31T05:06:56Z",
+      "collected_at": "2026-12-31T07:01:50Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "The headline discusses a universal strategic concept for B2B marketing without geographic limitation.",
+      "priority": "Low",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "B2B Marketing",
+        "Revenue Operations",
+        "Sales and Marketing Alignment",
+        "Marketing Attribution"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-31T07:04:58Z",
+        "evidence": "headline_only",
+        "reported_facts": "BW Marketing World reports on why B2B marketing deserves a seat at the revenue table. No further details, body text, or specific data points were provided in the syndicated feed.",
+        "summary": "The article headline addresses the ongoing strategic debate regarding the integration and alignment of B2B marketing with revenue generation. Without body text, it is unclear whether this discusses attribution models, organizational restructuring, or sales-marketing alignment. The commentary likely touches upon how marketing teams prove direct pipeline contribution rather than just brand awareness. Further reading of the original piece is required to understand the specific arguments, frameworks, or case studies presented.",
+        "why_it_matters": "Demonstrating a direct link between marketing activities and revenue is crucial for securing budget and executive buy-in. For B2B marketing operations professionals, tying campaign performance and lead generation metrics directly to closed-won revenue remains a central challenge and priority.",
+        "applications": [
+          "Review current CRM attribution models to better connect lead generation campaigns to closed-won revenue.",
+          "Align marketing qualified lead (MQL) and sales qualified lead (SQL) definitions with sales leadership.",
+          "Incorporate pipeline and revenue metrics into monthly marketing dashboard reporting.",
+          "Evaluate sales and marketing alignment processes to identify friction points in the conversion funnel."
+        ],
+        "recommendations": [
+          "Explore multi-touch attribution tools to accurately credit email and automation campaigns for revenue generation, aiming to prove marketing ROI to executive stakeholders.",
+          "Test joint sales-marketing reviews using CRM reporting to ensure mutual accountability for pipeline creation and deal velocity.",
+          "Review lead scoring models in marketing automation platforms to ensure they reflect genuine buying intent that sales teams value.",
+          "Audit current reporting dashboards to transition metrics from vanity engagement numbers to pipeline contribution figures."
+        ],
+        "priority_reason": "The syndicated feed contains only a headline with no actionable details, data, or platform updates.",
+        "needs_validation": true,
+        "validation_note": "Read the full article on BW Marketing World to verify specific arguments, frameworks, or case studies mentioned regarding the revenue table."
+      }
+    },
+    {
+      "id": "70753d3ae156f4df",
+      "title": "#2026InReview: Hospitality brands face the ROI test as customer acquisition gets costlier",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOazdFYncwejlZYUJDOUh0UjFxNTBMQzhGeDFiY29lZmFqeWhJeUZaMFZmTGNQbnBiYV9ZNlhOalc1WWsxVHlRb3RCNDI1aEp5UWlCckFJZGZJSFdleDB0OGt0cnF5eHUxQ1Ffb0tiQkJaWmlPbkRqRjBBd1JYeklhSWxzR2p5Q21VaXpEcV94VlBVNUk0WWQ5TGk5SkZDVXNEMG5WZEJCOVpaYktKUmJuZ0tOTUE0SEhvNnNTNjZOSzEydkRodnZ4dk9zS201Z3VQc0NxbHlkV21GTVpBWVE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOazdFYncwejlZYUJDOUh0UjFxNTBMQzhGeDFiY29lZmFqeWhJeUZaMFZmTGNQbnBiYV9ZNlhOalc1WWsxVHlRb3RCNDI1aEp5UWlCckFJZGZJSFdleDB0OGt0cnF5eHUxQ1Ffb0tiQkJaWmlPbkRqRjBBd1JYeklhSWxzR2p5Q21VaXpEcV94VlBVNUk0WWQ5TGk5SkZDVXNEMG5WZEJCOVpaYktKUmJuZ0tOTUE0SEhvNnNTNjZOSzEydkRodnZ4dk9zS201Z3VQc0NxbHlkV21GTVpBWVE?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-exchange4media",
+      "via": "Google News: exchange4media",
+      "credibility": "aggregator",
+      "published_at": "2026-12-31T04:13:50Z",
+      "collected_at": "2026-12-31T07:01:50Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The publisher Exchange4Media is an Indian media platform covering the Indian advertising and marketing ecosystem.",
+      "priority": "Low",
+      "priority_score": 9,
+      "excerpt": "",
+      "companies": [
+        "Exchange4Media"
+      ],
+      "topics": [
+        "Hospitality",
+        "ROI",
+        "Customer Acquisition",
+        "Marketing Analytics"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-31T07:05:14Z",
+        "evidence": "headline_only",
+        "reported_facts": "Exchange4Media reports in a headline that hospitality brands face the ROI test as customer acquisition gets costlier in a 2026 review. No body text or further details were syndicated in the feed.",
+        "summary": "Exchange4Media published a headline highlighting that hospitality brands are encountering return on investment scrutiny as customer acquisition costs rise. Because only the headline is provided, specific data points, geographic focus, and strategic drivers remain unavailable. This development signals a broader industry challenge regarding marketing efficiency and campaign profitability. B2B marketers operating in or with the hospitality sector will need to monitor how rising acquisition costs impact spending decisions.",
+        "why_it_matters": "Rising customer acquisition costs in the hospitality sector directly affect marketing budgets, forcing a shift away from high-volume, low-margin lead generation toward retention and efficiency. B2B marketers targeting hospitality brands must adjust their value propositions to emphasize measurable ROI and cost-effective pipeline generation.",
+        "applications": [
+          "Audit existing hospitality client acquisition costs to identify inefficient channels and wasted ad spend",
+          "Revamp email nurture sequences to focus on customer lifetime value and retention rather than purely initial acquisition",
+          "Develop account-based marketing (ABM) campaigns specifically designed to demonstrate rapid, quantifiable ROI for hospitality buyers",
+          "Analyze CRM conversion rates across hospitality segments to pinpoint where budget is leaking during the sales cycle"
+        ],
+        "recommendations": [
+          "Explore advanced attribution modelling tools to accurately track multi-touch ROI for high-cost acquisition channels, likely benefiting campaign budget allocation, though requiring careful integration with CRM data",
+          "Test customer retention and loyalty automation flows to reduce reliance on expensive top-of-funnel acquisition, likely improving overall margin, with consideration given to existing tech stack compatibility",
+          "Review WhatsApp automation workflows for booking or client communication to lower operational costs per interaction, likely yielding better engagement, provided opt-in compliance is maintained",
+          "Audit marketing analytics dashboards to ensure cost-per-acquisition metrics are visible by segment and campaign, likely enabling faster course correction, though data cleanliness must first be verified"
+        ],
+        "priority_reason": "The item is a headline-only retrospective piece without specific data or actionable platform changes.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article to check for specific market data, geographic scope, and recommended strategies mentioned by Exchange4Media."
+      }
+    },
+    {
+      "id": "37b9a1a7d049088d",
+      "title": "Zoho hit by data breach, customer logins unaffected",
+      "url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+      "canonical_url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-31T04:00:18Z",
+      "collected_at": "2026-12-31T07:01:50Z",
+      "category": "martech",
+      "category_label": "Marketing Technology",
+      "region": "India",
+      "region_reason": "Zoho is headquartered in Chennai, India, and the incident directly impacts Indian operations and customers.",
+      "priority": "High",
+      "priority_score": 11,
+      "excerpt": "Zoho has disclosed a breach of customer data after two of its employees fell victim to a social engineering attack. In a security notice issued late on Wednesday, the Sridhar Vembu-founded software company said one of the compromised employee accounts was used to access and copy customer records…",
+      "companies": [
+        "Zoho",
+        "YourStory"
+      ],
+      "topics": [
+        "data breach",
+        "security",
+        "social engineering",
+        "CRM",
+        "vendor risk"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-31T07:02:16Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "YourStory reports that Zoho suffered a customer data breach after two of its employees became victims of a social engineering attack, allowing an unauthorized party to access and copy customer records. The compromised data may include names, email addresses, phone numbers, company details, billing records, contracts, and sales and support interaction histories. Zoho stated that customer login credentials, application data, bank accounts, and card details remained uncompromised, and the company has since blocked access and is notifying affected customers directly.",
+        "summary": "Software vendor Zoho disclosed a security breach resulting from a social engineering attack on two employee accounts, which led to the exfiltration of business and contact records. While core application data and login credentials were untouched, exposed details include customer names, billing histories, and communication logs. Zoho warned that malicious actors could exploit this information to impersonate company representatives for fraudulent payment requests. The ongoing investigation involves securing accounts, notifying relevant authorities, and alerting impacted users.",
+        "why_it_matters": "For B2B marketers and operations teams, vendor data breaches present severe secondary phishing and impersonation risks that can directly target clients and disrupt sales cycles. Because the stolen records include company details, names, and communication histories, threat actors can craft highly targeted social engineering campaigns against your customer base. This requires immediate vigilance in communication governance and proactive reassurance to clients who rely on Zoho ecosystem tools for their daily operations.",
+        "applications": [
+          "Alert internal finance and accounts receivable teams to scrutinize any payment requests or invoice modifications supposedly originating from Zoho partners or vendors.",
+          "Draft and deploy proactive communication to shared client accounts advising them of potential impersonation tactics linked to the Zoho incident.",
+          "Audit internal communication channels and sales development representative (SDR) workflows to ensure strict verification protocols for any third-party billing inquiries.",
+          "Review CRM data governance and access controls to mitigate vulnerabilities associated with third-party software integrations and vendor communication logs."
+        ],
+        "recommendations": [
+          "Explore enhanced security awareness training tool types to test and educate marketing and sales teams against sophisticated social engineering attacks; benefit: reduces employee vulnerability; implementation: mandatory recurring phishing simulations.",
+          "Test internal authorization workflows for vendor payment updates; benefit: prevents fraudulent invoice diversion; implementation: establish multi-person sign-off for banking changes.",
+          "Review current CRM security configurations and API access points; benefit: limits blast radius if a connected ecosystem tool is compromised; implementation: conduct quarterly permission audits.",
+          "Monitor official Zoho security advisory channels; benefit: ensures accurate and timely updates on the investigation scope; implementation: assign a dedicated security liaison from the marketing operations team."
+        ],
+        "priority_reason": "A major enterprise software provider experiencing a data breach involving contact and billing records directly impacts operational security and customer trust for B2B users.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "be72debba4f79557",
+      "title": "Honasa Consumer Acquisition News, Insights & Timeline",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmRpZjI5MExjV0daUUlkYTE1bTE3VGxQR3BxTndKZ2JwSy1ZMmVaU1loVkh6WVR1OEdMeVVYSUo3UFpqUzFOaVZrdnU5Z09sRkNPdW81cndLRlRORGxOYjR4a2RaU0lxNFNMRmt4YTFFRXhGdGM4eVU0TTM4Nkh6eEhUanhDejhK?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmRpZjI5MExjV0daUUlkYTE1bTE3VGxQR3BxTndKZ2JwSy1ZMmVaU1loVkh6WVR1OEdMeVVYSUo3UFpqUzFOaVZrdnU5Z09sRkNPdW81cndLRlRORGxOYjR4a2RaU0lxNFNMRmt4YTFFRXhGdGM4eVU0TTM4Nkh6eEhUanhDejhK?oc=5",
+      "source": "Exchange4Media",
+      "source_id": "gnews-exchange4media",
+      "via": "Google News: exchange4media",
+      "credibility": "aggregator",
+      "published_at": "2026-12-31T02:48:54Z",
+      "collected_at": "2026-12-31T07:01:50Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "Honasa Consumer is an Indian company operating primarily within the Indian market.",
+      "priority": "Low",
+      "priority_score": 8,
+      "excerpt": "",
+      "companies": [
+        "Honasa Consumer",
+        "Exchange4Media"
+      ],
+      "topics": [
+        "Acquisitions",
+        "D2C Brands",
+        "Corporate News",
+        "Market Insights"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-31T07:05:23Z",
+        "evidence": "headline_only",
+        "reported_facts": "Exchange4Media reports on news, insights, and a timeline regarding an acquisition involving Honasa Consumer. No further body text or specific transaction details were provided in the syndicated feed.",
+        "summary": "Exchange4Media has published coverage tracking the acquisition news, insights, and timeline related to Honasa Consumer. As the feed only contains the headline with no article body, specific details regarding the targets, valuation, or strategic intent of the acquisition remain unavailable at this stage. B2B marketing professionals tracking corporate developments in the consumer sector should review the full source article for granular data.",
+        "why_it_matters": "Corporate acquisitions involving major D2C and consumer brand houses like Honasa Consumer often signal shifts in market consolidation, tech stack consolidation, and media spend strategies. Understanding these M&A timelines helps B2B vendors, martech providers, and agency partners anticipate budgetary realignments and changes in client account structures.",
+        "applications": [
+          "Monitor Honasa Consumer's digital marketing and vendor ecosystem for potential changes in software or agency partnerships.",
+          "Cross-reference the reported acquisition timeline with marketing spend and campaign output changes.",
+          "Assess account-based marketing (ABM) lists to ensure target accounts tied to Honasa Consumer reflect current corporate structures."
+        ],
+        "recommendations": [
+          "Explore full-text coverage of the Exchange4Media report to identify specific acquisition targets and dates.",
+          "Utilize CRM and sales intelligence tools to track executive movements and corporate restructuring resulting from the acquisition.",
+          "Evaluate potential impacts on marketing operations and procurement cycles for accounts associated with the deal.",
+          "Review historical account data to gauge how previous acquisitions by this entity influenced third-party vendor usage."
+        ],
+        "priority_reason": "The feed text is headline-only with no concrete operational, platform, or policy details provided to act upon immediately.",
+        "needs_validation": true,
+        "validation_note": "Verify the full text of the original Exchange4Media article to determine which companies are being acquired and the specific timeline details."
+      }
+    },
+    {
+      "id": "36578d86ee8c7134",
+      "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
+      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
+      "source": "Economic Times Tech",
+      "source_id": "et-tech",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-31T02:09:00Z",
+      "collected_at": "2026-12-31T07:01:50Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The report concerns US-based artificial intelligence companies Alphabet and Anthropic, impacting the global AI ecosystem.",
+      "priority": "Medium",
+      "priority_score": 12,
+      "excerpt": "On Tuesday, Alphabet unit Google said in a blog post that an attacker on December 24 and 25 stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Experts said this was the first disclosed theft of AI technology from a major Silicon Valley firm.",
+      "companies": [
+        "Anthropic",
+        "Google",
+        "Alphabet"
+      ],
+      "topics": [
+        "artificial intelligence",
+        "cyber security",
+        "data breach",
+        "AI models"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-31T07:02:06Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Economic Times Tech reports that an unnamed source stated Anthropic experienced unsuccessful hacking attempts around the same time as a Google AI breach. Additionally, Alphabet's Google disclosed in a blog post that an attacker stole software code from two recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, on December 24 and 25. Experts noted this incident represents the first disclosed theft of AI technology from a major Silicon Valley firm.",
+        "summary": "Economic Times Tech reports that Anthropic faced unsuccessful hacking attempts concurrently with a security breach at Google, where attackers stole source code for its Gemini 4 Hydrogen and Gemini 4 Carbon AI models. This event marks the first publicly disclosed theft of proprietary AI technology from a major Silicon Valley enterprise. While the report focuses on security breaches at leading AI labs, it underscores the escalating cyber threats targeting core generative AI infrastructure. B2B marketers utilizing third-party AI tools and proprietary LLMs must take note of these growing vulnerabilities in the AI supply chain.",
+        "why_it_matters": "As major AI providers face targeted cyber attacks and code thefts, B2B marketers must evaluate the security posture of their martech and AI vendors. Compromises in foundational models could expose proprietary marketing data, custom prompts, and customer insights integrated via API. Ensuring robust data governance and vendor risk management is critical as reliance on generative AI deepens.",
+        "applications": [
+          "Audit current AI vendors and large language model providers for their security compliance and incident response protocols",
+          "Review internal data handling policies to ensure sensitive customer PII or proprietary campaign logic is not exposed to insecure third-party AI endpoints",
+          "Assess data privacy agreements with marketing automation platforms that incorporate proprietary AI models"
+        ],
+        "recommendations": [
+          "Explore vendor security certifications (such as SOC 2 Type II) to evaluate AI partner risk; expected benefit is reduced exposure to data breaches; implementation requires collaboration with IT security teams.",
+          "Test enterprise-grade, isolated AI instances rather than public consumer tiers; expected benefit is enhanced data privacy and code protection; implementation requires reviewing current API contracts and pricing.",
+          "Review data retention policies across all AI-driven marketing tools; expected benefit is minimization of stored corporate intelligence; implementation requires coordination between marketing operations and legal teams."
+        ],
+        "priority_reason": "While it highlights growing AI security risks relevant to enterprise tech stacks, it does not immediately change day-to-day campaign execution.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article to confirm specific details regarding Anthropic's reported hacking attempts and any implications for enterprise customers."
+      }
+    },
+    {
+      "id": "68220e24667e3d93",
+      "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms",
+      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms",
+      "source": "Economic Times Tech",
+      "source_id": "et-tech",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2026-12-31T01:53:22Z",
+      "collected_at": "2026-12-31T07:01:50Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The development concerns global AI companies and general artificial intelligence training methodologies without specific focus on India.",
+      "priority": "Low",
+      "priority_score": 8,
+      "excerpt": "\"Some microscopic number of Anthropic coding examples is irrelevant,\" compared with the roughly 130 trillion tokens that are used to train Grok, the SpaceX and Tesla CEO wrote on X, referring to a unit of measuring data in AI.",
+      "companies": [
+        "Anthropic",
+        "SpaceX",
+        "Tesla"
+      ],
+      "topics": [
+        "AI Training",
+        "Large Language Models",
+        "Grok",
+        "Data Governance"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-31T07:02:26Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Economic Times Tech reports that Elon Musk downplayed the use of Anthropic's AI to train Grok. Musk wrote on X that any Anthropic coding examples used represented a microscopic and irrelevant amount compared to the approximately 130 trillion tokens utilised to train Grok.",
+        "summary": "Economic Times Tech reports that Elon Musk has dismissed the significance of using Anthropic's AI models to train Grok. Writing on X, Musk stated that the volume of Anthropic coding examples was microscopic and practically irrelevant next to the 130 trillion tokens dedicated to training Grok. This commentary sheds light on the vast scale of data ingestion involved in training large language models like Grok, contrasting small subsets with total dataset volumes.",
+        "why_it_matters": "For B2B marketers leveraging generative AI tools and custom models, discussions around training data composition highlight ongoing debates regarding model provenance and data sourcing. Understanding the sheer scale of tokens required for frontier models contextualises how minor data inputs influence overall AI output quality and performance.",
+        "applications": [
+          "Audit proprietary datasets used to train or fine-tune custom B2B marketing models against total token volumes.",
+          "Evaluate third-party AI vendor transparency regarding training data sources and data ingestion ratios.",
+          "Monitor enterprise messaging around AI model training claims for brand and compliance assurance."
+        ],
+        "recommendations": [
+          "Explore data governance tool types to map your organisation's AI training data pipelines; benefit is improved compliance and risk management; implementation consideration requires cross-functional alignment with legal and engineering teams.",
+          "Test documentation processes for AI-driven lead scoring or content generation models; benefit is greater clarity on model provenance; implementation consideration involves standardising metadata tagging.",
+          "Review vendor contracts for AI-powered marketing automation tools regarding training data transparency; benefit is mitigation of intellectual property risks; implementation consideration entails legal review of terms of service."
+        ],
+        "priority_reason": "It is a qualitative commentary on AI model training scales rather than a platform or policy change affecting daily marketing operations.",
+        "needs_validation": true,
+        "validation_note": "Verify the full Economic Times Tech article to check for any broader context regarding copyright disputes or specific data scraping allegations."
+      }
+    },
     {
       "id": "f7c0d3e1ebd37ceb",
       "title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
@@ -224,21 +631,47 @@
       "category": "ai",
       "category_label": "AI & Technology",
       "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
+      "region_reason": "The report involves US-based global entities SpaceX and Anthropic.",
+      "priority": "Low",
       "priority_score": 10,
       "excerpt": "",
-      "companies": [],
+      "companies": [
+        "SpaceX",
+        "Anthropic",
+        "New York Times"
+      ],
       "topics": [
-        "anthropic",
-        "claude"
+        "AI",
+        "Artificial Intelligence",
+        "Model Training",
+        "Data Privacy"
       ],
       "also_covered_by": [],
       "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
+      "classification": "ai",
+      "ai_attempts": 1,
       "analysis": {
-        "status": "pending"
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2026-12-31T07:05:34Z",
+        "evidence": "headline_only",
+        "reported_facts": "Gizmodo reports that SpaceX secretly used Anthropic's AI to train Claude, according to the New York Times. The provided feed text contains only this headline, with no additional body text or details available.",
+        "summary": "Gizmodo reports that SpaceX secretly used Anthropic's AI to train Claude, citing the New York Times. As the feed text only provides the headline, exact details regarding the scope, timing, or nature of this training remain unverified. Any operational implications for B2B marketers are purely speculative at this stage until the full report is reviewed.",
+        "why_it_matters": "This development highlights potential enterprise data usage and AI model training dynamics among major technology players. For B2B marketers tracking AI adoption, it underscores growing sensitivities around how corporate data and proprietary systems interact with large language model providers.",
+        "applications": [
+          "Review current enterprise agreements and data privacy policies regarding AI model training and data usage.",
+          "Monitor enterprise LLM vendor updates for shifts in data harvesting and usage transparency.",
+          "Audit internal B2B generative AI workflows to ensure data compliance and brand security."
+        ],
+        "recommendations": [
+          "Explore enterprise data privacy addendums with AI vendors to protect proprietary marketing assets; benefit is mitigated data leakage risk; consider legal review timelines.",
+          "Test alternative enterprise-grade AI models with strict zero-data-retention guarantees; benefit is secure content generation; consider performance trade-offs.",
+          "Review internal AI tool permissions across marketing operations teams; benefit is tighter governance; consider user adoption friction."
+        ],
+        "priority_reason": "The headline lacks actionable details or platform changes that directly impact day-to-day B2B marketing execution.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article in the New York Times or Gizmodo to understand the specific context, methods, and implications of the reported AI training."
       }
     },
     {
@@ -472,6 +905,36 @@
       "companies": [],
       "topics": [
         "dmarc"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "ffd989885cc2ee40",
+      "title": "Top Business Awards US Names ProfitPath Growth Partners Best Cold Email Agency Nationwide for 2026 - The Florida Times-Union",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObGswQktORHJlRklid0JQU1Y2cUo3dWdOdVRUdGxuR184QlJ4Q2UzRG0yelhndWJnZlBnYU5vSi1kYzQ5QlQyb1VpUE9zNWptNVdFTk96RFdVbnB1VmZwQmYtR0w4c0Y5X1JjZUFrZUk1SjNiSjB5VVRDLWYtSjBfX2NFakNJU3U1V3RZaVdRUGg0Zm5NZlJqYWFMMmJMZGw1Z0ZrM3JfNXFhUGM2aVBMTC1zVzZQaUg1SDZkOGV5a05lSGtvazFVUWtCZlo0aHlNTlBxbmlGUUh2WXdnaE5FQjRTYU9XY0hLNTI5eA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObGswQktORHJlRklid0JQU1Y2cUo3dWdOdVRUdGxuR184QlJ4Q2UzRG0yelhndWJnZlBnYU5vSi1kYzQ5QlQyb1VpUE9zNWptNVdFTk96RFdVbnB1VmZwQmYtR0w4c0Y5X1JjZUFrZUk1SjNiSjB5VVRDLWYtSjBfX2NFakNJU3U1V3RZaVdRUGg0Zm5NZlJqYWFMMmJMZGw1Z0ZrM3JfNXFhUGM2aVBMTC1zVzZQaUg1SDZkOGV5a05lSGtvazFVUWtCZlo0aHlNTlBxbmlGUUh2WXdnaE5FQjRTYU9XY0hLNTI5eA?oc=5",
+      "source": "The Florida Times-Union",
+      "source_id": "gnews-email",
+      "via": "Google News: Email deliverability",
+      "credibility": "aggregator",
+      "published_at": "2026-12-30T16:04:39Z",
+      "collected_at": "2026-12-31T07:01:50Z",
+      "category": "email",
+      "category_label": "Email Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "cold email"
       ],
       "also_covered_by": [],
       "url_check": "valid",
@@ -4034,250 +4497,6 @@
         "priority_reason": "It offers strategic lessons for navigating market expansion by major AI players, though the specific details require reading the full article.",
         "needs_validation": true,
         "validation_note": "Read the full TechCrunch article to identify the specific five lessons shared by the venture capitalist and tech executives for AI founders."
-      }
-    },
-    {
-      "id": "c94f0a488fafe7bd",
-      "title": "2027 Construction Executive Outlook: Rachel Bach, Director, Demand Generation, John Deere Construction & Forestry",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ2lsTHlyOFJ1a2ZvTjNRT1J0a0xqaVItdG5hN3Zhb2RYNjRKdWs3RmdEYW9rWUxNVWhJNU9QSjUwNllmOFpaOUdWenN0X2lyZmVGZ0Vjd2o0cks4QjFSZGFiY1ZTZndhd3VpSTEyeHJua0R4emNMX3pjOUFTSzhzeXpzVE54VUVUZ1A0OC16bko0emU4SXE4aEpnTHA2SkhPcGotczNoVGNPX2xsbEFwUXVTWHNzOWI2RnczVWhyejBidjJlM0NFSjFTUFlLUmx4QmF4ODdud09xdUxoalZF?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ2lsTHlyOFJ1a2ZvTjNRT1J0a0xqaVItdG5hN3Zhb2RYNjRKdWs3RmdEYW9rWUxNVWhJNU9QSjUwNllmOFpaOUdWenN0X2lyZmVGZ0Vjd2o0cks4QjFSZGFiY1ZTZndhd3VpSTEyeHJua0R4emNMX3pjOUFTSzhzeXpzVE54VUVUZ1A0OC16bko0emU4SXE4aEpnTHA2SkhPcGotczNoVGNPX2xsbEFwUXVTWHNzOWI2RnczVWhyejBidjJlM0NFSjFTUFlLUmx4QmF4ODdud09xdUxoalZF?oc=5",
-      "source": "https://megaproject.com/",
-      "source_id": "gnews-b2b",
-      "via": "Google News: B2B marketing",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T20:15:28Z",
-      "collected_at": "2026-12-29T00:30:47Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "demand generation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "a995996097052d5f",
-      "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWs2UGpKS0FKbEpvWHBMR0NUMS1oczBhWnZranVjVzU0ZVRzWHZod0lYeExLbWJfaUcyT2dYLXp3d0NneEVzekJLa3FsNGk1X1RSMWtQYmJBQXYzSjF3cFhFQ2ZnLUxNaXYwYnMzcXNsUUk5SmQzWkNHNHBCOWhhSlFOZGdpVFdZd3FmV0pOcw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWs2UGpKS0FKbEpvWHBMR0NUMS1oczBhWnZranVjVzU0ZVRzWHZod0lYeExLbWJfaUcyT2dYLXp3d0NneEVzekJLa3FsNGk1X1RSMWtQYmJBQXYzSjF3cFhFQ2ZnLUxNaXYwYnMzcXNsUUk5SmQzWkNHNHBCOWhhSlFOZGdpVFdZd3FmV0pOcw?oc=5",
-      "source": "Android Authority",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T19:11:00Z",
-      "collected_at": "2026-12-28T19:18:38Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "dabf743d509acc2e",
-      "title": "‼️ Researchers Discover Anthropic’s Claude Desktop App Secretly Scans User Computers For Hardware and Security Information",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlR1SF9HQnZoQnpBcEZ1Wm5scExJV3U1U1FoM0RiV0piZUdJUVFuaFVyU0p1ck9nWHhSSm9vbEpmZGUyTldYLU1NM0hFcU9JSWJ1allMaklZVnliVE9XRjQwV1hubkY5TzdLNTJQV0ZfRk5YLTZSVVlpazIwSlprS2RvOFpBNnFhbVA4?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUlR1SF9HQnZoQnpBcEZ1Wm5scExJV3U1U1FoM0RiV0piZUdJUVFuaFVyU0p1ck9nWHhSSm9vbEpmZGUyTldYLU1NM0hFcU9JSWJ1allMaklZVnliVE9XRjQwV1hubkY5TzdLNTJQV0ZfRk5YLTZSVVlpazIwSlprS2RvOFpBNnFhbVA4?oc=5",
-      "source": "LinkedIn",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T19:00:07Z",
-      "collected_at": "2026-12-28T19:18:38Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "d865bdbcf9a67564",
-      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmJSR2pab0tiNm5hNUU2ZUNCRTRhRHJNc1dOdXFNVU11TVJFU0NGNFZ1WGJOQlZmb1ljWXdkNk1qTHg5cjRkZkU2QXRTS1Q3M0NOUVVMMEt1bWZBSXRHYTNsTUhqeDQ2Y0N4NWl5eloyTkNZaWR0Z2N0bjNEYXdYZWhRVQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmJSR2pab0tiNm5hNUU2ZUNCRTRhRHJNc1dOdXFNVU11TVJFU0NGNFZ1WGJOQlZmb1ljWXdkNk1qTHg5cjRkZkU2QXRTS1Q3M0NOUVVMMEt1bWZBSXRHYTNsTUhqeDQ2Y0N4NWl5eloyTkNZaWR0Z2N0bjNEYXdYZWhRVQ?oc=5",
-      "source": "Decrypt",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T18:56:30Z",
-      "collected_at": "2026-12-28T19:18:38Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "937c569df179b46c",
-      "title": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2M5RE5ZblhrS0FHekRLYjhvUEo5TlV1WUpsamMwT01OU21GaDFjd21PeHVvYkJsd1hGdkpTSWgycnJzLW1oSGd3aUludEtJLWxxWm5KbFU0VlI0WUdVN1A4WmN4VXItTzBOWG9HUHk1OW5ZWmxhSERMTExNdWw0TmJJM3V6cTREckZ5enotRzVnc2JWckpzLVlsMkNtR0pRUmR1d1hB?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2M5RE5ZblhrS0FHekRLYjhvUEo5TlV1WUpsamMwT01OU21GaDFjd21PeHVvYkJsd1hGdkpTSWgycnJzLW1oSGd3aUludEtJLWxxWm5KbFU0VlI0WUdVN1A4WmN4VXItTzBOWG9HUHk1OW5ZWmxhSERMTExNdWw0TmJJM3V6cTREckZ5enotRzVnc2JWckpzLVlsMkNtR0pRUmR1d1hB?oc=5",
-      "source": "Gizmodo",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T18:45:08Z",
-      "collected_at": "2026-12-28T19:18:38Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "beb5b2ca3d6d2d3f",
-      "title": "Anthropic Engineer Says Claude AI \"Should Be Allowed to Kill\" in Certain Circumstances",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeEg1T0V1QTlocXVRb2dyQlZiMkoySDEzTUNyeW05ZXhNa0phRkh5dEhTWm5sazFxb3pLbTdpMFBZSjNDV1ZvQ2hfaWtpajh2WkhHNDFXRkpsRnBHUVFEcERYc043Y0w4Mlc0aEF3bUNLYlA3VC1EX213c3ZhMkwzZkRsSnp2VUVtRkFubmhKeHdJVUVDWTVtU2JnNFpudHctc1VtMV90QVhfdG9wT25FYUtKVQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeEg1T0V1QTlocXVRb2dyQlZiMkoySDEzTUNyeW05ZXhNa0phRkh5dEhTWm5sazFxb3pLbTdpMFBZSjNDV1ZvQ2hfaWtpajh2WkhHNDFXRkpsRnBHUVFEcERYc043Y0w4Mlc0aEF3bUNLYlA3VC1EX213c3ZhMkwzZkRsSnp2VUVtRkFubmhKeHdJVUVDWTVtU2JnNFpudHctc1VtMV90QVhfdG9wT25FYUtKVQ?oc=5",
-      "source": "Gadget Review",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T18:29:40Z",
-      "collected_at": "2026-12-28T19:18:38Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "452763305b5ceb20",
-      "title": "Anthropic Just Got Caught Doing the 1 Thing No Company Should Ever Do",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmpHRnBndG9aUjNGMTJEQlZWS1p3QWhEOXg5OXlHSVJYelJRdzRyWFhVbmdNWm1VYkJudVp6dWkwNXFyRVhCcGJWWnVmRGVQeW5rdHhSbGFkbnNYSHJmeVZJZmtmRUhjMWtyTi1WT2lHei1zek55YTh2aWt2cWd2emwwY2hZNDFROV9nRW9NTHZWM3dVeFRxRmYxUmJrOGVHc3V0MlVZY1NWZHZsNlE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmpHRnBndG9aUjNGMTJEQlZWS1p3QWhEOXg5OXlHSVJYelJRdzRyWFhVbmdNWm1VYkJudVp6dWkwNXFyRVhCcGJWWnVmRGVQeW5rdHhSbGFkbnNYSHJmeVZJZmtmRUhjMWtyTi1WT2lHei1zek55YTh2aWt2cWd2emwwY2hZNDFROV9nRW9NTHZWM3dVeFRxRmYxUmJrOGVHc3V0MlVZY1NWZHZsNlE?oc=5",
-      "source": "Inc.com",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T18:13:26Z",
-      "collected_at": "2026-12-28T19:18:38Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "b375d699fd7afb9a",
-      "title": "Net New Customers Are the First Number AI Breaks: HubSpot Down 52%, Monday Down 86%, Cloudflare Up 110%",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdWJrX3FpRXhMRWJRX3kwM2w0N3J6Rm5iZUk2LTRhNWE4T2JIY3RLY2x6OEFVeXlJelFFd0ZwY08yaGpIQ0xUYk05RDJYQkU2blQ0dEUtYXJyaEZRVlpuXzlZQzF0Z2NSN2lwemM0eF9SMUZuZnE5d2J3eVlQd21SaGtSTzdLdU1vOW1Na3Nkd2ZKenJ4ZXhwS2FibjMxR3d5NmNPUjZZd2M0Uy1paHZVOFIzcldkLVNtM2VndEh3?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdWJrX3FpRXhMRWJRX3kwM2w0N3J6Rm5iZUk2LTRhNWE4T2JIY3RLY2x6OEFVeXlJelFFd0ZwY08yaGpIQ0xUYk05RDJYQkU2blQ0dEUtYXJyaEZRVlpuXzlZQzF0Z2NSN2lwemM0eF9SMUZuZnE5d2J3eVlQd21SaGtSTzdLdU1vOW1Na3Nkd2ZKenJ4ZXhwS2FibjMxR3d5NmNPUjZZd2M0Uy1paHZVOFIzcldkLVNtM2VndEh3?oc=5",
-      "source": "www.saastr.com",
-      "source_id": "gnews-hubspot",
-      "via": "Google News: HubSpot",
-      "credibility": "aggregator",
-      "published_at": "2026-12-28T15:30:20Z",
-      "collected_at": "2026-12-28T19:18:38Z",
-      "category": "analytics",
-      "category_label": "Marketing Analytics",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "hubspot"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
       }
     }
   ]
