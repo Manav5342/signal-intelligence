@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2027-01-01T07:30:36Z",
-    "last_successful_update": "2027-01-01T07:30:36Z",
+    "generated_at": "2027-01-01T08:34:26Z",
+    "last_successful_update": "2027-01-01T08:34:26Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,18 +18,18 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2027-01-01T07:27:06Z",
-      "finished_at": "2027-01-01T07:30:36Z",
+      "started_at": "2027-01-01T08:30:52Z",
+      "finished_at": "2027-01-01T08:34:26Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
       "new_articles": 33,
-      "skipped_stale": 2485,
-      "skipped_irrelevant": 171,
+      "skipped_stale": 2486,
+      "skipped_irrelevant": 170,
       "invalid_urls": 0,
-      "duplicates_merged": 0,
+      "duplicates_merged": 1,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
@@ -43,6 +43,123 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "4e98b2937b85e079",
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkhjWUtDN1Iyd3JhUjB4LXRVTVMzVWZFQU5rT3BLMkpzR1BUb1pLRjZROElRWVVhVU5NNllfUWhhMnRqdFF3aTJFTk1EbUhMcUdkV21UZFVoS2xEcDAyX2pmQ2szSDdyNmtfMjVsNmZBMkFmcTZpbFdJa1FMR3dDb0ttQjlxWHd4Ylp0NkpwNkpJOHNid3pldVBFNVg1ZzBsVVRzSTJrc3BzSVRE?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkhjWUtDN1Iyd3JhUjB4LXRVTVMzVWZFQU5rT3BLMkpzR1BUb1pLRjZROElRWVVhVU5NNllfUWhhMnRqdFF3aTJFTk1EbUhMcUdkV21UZFVoS2xEcDAyX2pmQ2szSDdyNmtfMjVsNmZBMkFmcTZpbFdJa1FMR3dDb0ttQjlxWHd4Ylp0NkpwNkpJOHNid3pldVBFNVg1ZzBsVVRzSTJrc3BzSVRE?oc=5",
+      "source": "The Decoder",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T08:01:11Z",
+      "collected_at": "2027-01-01T08:30:52Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The report concerns Anthropic and Sift, which operate globally without specific restriction to the Indian market.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [
+        "Anthropic",
+        "Sift"
+      ],
+      "topics": [
+        "data leak",
+        "artificial intelligence",
+        "vendor security",
+        "privacy"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T08:33:31Z",
+        "evidence": "headline_only",
+        "reported_facts": "The Decoder reports that Anthropic has disclosed a second Claude data leak involving fraud detection vendor Sift. The provided feed text contains only this headline, with no additional body text available.",
+        "summary": "According to The Decoder, Anthropic experienced a second data leak associated with Claude, this time involving the fraud detection vendor Sift. Because the feed text only contains the headline, specific details regarding the nature, scale, or exact timing of the leak are currently unavailable in the source text. This development highlights ongoing data security and vendor risk management challenges involving enterprise AI deployment.",
+        "why_it_matters": "Data leaks involving prominent AI providers and third-party vendors raise critical security concerns for B2B marketers who handle sensitive customer data, CRM records, and proprietary campaign assets within AI environments. Such incidents emphasize the need for rigorous vendor vetting and data governance when integrating AI tools into marketing operations and sales workflows.",
+        "applications": [
+          "Review current data-sharing policies and permissions for any third-party AI tools and integrated vendors connected to your CRM or marketing automation platforms.",
+          "Audit internal protocols regarding what customer and lead data is inputted into AI models like Claude.",
+          "Assess third-party vendor security practices and compliance standards before authorising data integrations.",
+          "Establish clear monitoring for data handling practices across all marketing technology stack components."
+        ],
+        "recommendations": [
+          "Explore enterprise data privacy addendums with your AI and software vendors to ensure proprietary marketing data is not used for model training; likely benefit is enhanced data protection and compliance; implementation considerations include legal review of vendor contracts.",
+          "Test limiting direct CRM data feeds into third-party AI systems by using anonymised or aggregated data sets; likely benefit is reduced exposure risk; implementation considerations include workflow friction.",
+          "Review current security settings and API key management across your martech stack; likely benefit is tighter access control; implementation considerations require coordination with IT and security teams.",
+          "Monitor official statements from AI providers regarding data security incidents; likely benefit is proactive risk mitigation; implementation considerations involve setting up alerts for vendor updates."
+        ],
+        "priority_reason": "While it highlights important enterprise security risks, the lack of operational details in the excerpt limits immediate tactical changes.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article on The Decoder to understand the exact scope, data types involved, and security implications of the Claude data leak linked to Sift."
+      }
+    },
+    {
+      "id": "f6248a3c82f8ccd7",
+      "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+      "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+      "canonical_url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2027-01-01T07:30:04Z",
+      "collected_at": "2027-01-01T08:30:52Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The article focuses exclusively on Indian SaaS startups, funding trends, and upcoming Indian data protection regulations.",
+      "priority": "Medium",
+      "priority_score": 9,
+      "excerpt": "It was a turbulent 2026 for Indian SaaS startups. According to Inc42’s Annual Indian Tech & Startup Trends Report, 2026 , homegrown enterprise tech ventures managed to raise just $520 Mn in 2026, down 60% from nearly $1.3 Bn in the previous year. The downward spiral was not just limited to funding…",
+      "companies": [
+        "Inc42",
+        "Rocketlane"
+      ],
+      "topics": [
+        "SaaS Funding",
+        "B2B Marketing",
+        "Compliance",
+        "Marketing Operations",
+        "Cybersecurity"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T08:31:01Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that SaaS and enterprise tech startup funding in India slumped 60% year-on-year to $520 Mn in 2026, with deal counts dropping 40% to 49 rounds. The publisher notes that part of this shift reflects a change in methodology since July 2025, when AI was tracked as a separate sector. Growth-stage startups captured over half of the sector's total funding at $282.6 Mn across 20 rounds, while seed-stage ventures raised $79.5 Mn across 18 rounds.",
+        "summary": "Indian enterprise tech and SaaS funding experienced a severe downturn in 2026, dropping to $520 Mn as investors reallocated capital, partially driven by a reclassification of AI startups into a separate tracking category. Despite the broader funding slump and drop in deal counts, capital remained heavily concentrated in growth-stage companies, which secured a median cheque size of $11.1 Mn. Looking ahead to 2027, investor sentiment heavily favours deeptech, leaving traditional SaaS founders to navigate a tight fundraising environment. However, emerging market demands—such as India's upcoming data protection rules, vertical compliance needs, and cybersecurity challenges—are expected to drive localized software opportunities. B2B marketers and tech vendors must adapt their go-to-market motions to align with these regulatory and specialised product shifts.",
+        "why_it_matters": "A contraction in venture funding for Indian SaaS means B2B tech vendors face tighter marketing budgets, increased pressure to prove immediate capital efficiency, and longer sales cycles. Marketing operations teams must extract more value from existing CRM, email, and WhatsApp automation pipelines rather than relying on heavy ad spend or aggressive customer acquisition. Concurrently, new regulatory compliance mandates and privacy rules in 2027 will require marketers to audit customer data flows across sales and support stacks, altering how lead data is collected and managed.",
+        "applications": [
+          "Audit existing CRM and email marketing data flows to ensure alignment with upcoming Indian data protection obligations taking effect in May 2027.",
+          "Reposition product messaging around specialized AI modules and compliance readiness to appeal to regulated buyers in banking, insurance, and healthcare.",
+          "Implement strict data governance and monitoring for marketing automation agents and multi-suite integrations to mitigate cybersecurity and data leakage risks.",
+          "Focus campaign analytics on demonstrating immediate, measurable revenue impact and capital efficiency to align with risk-averse enterprise buying behaviour."
+        ],
+        "recommendations": [
+          "Explore customer data platform (CDP) and data-tracing tools to map customer records across sales, billing, and support tools without replacing core systems; benefit is regulatory readiness ahead of May 2027.",
+          "Test compliance-focused vertical SaaS positioning in email nurture streams targeted at risk-averse sectors like BFSI and healthcare; benefit is higher conversion among buyers demanding regulatory alignment.",
+          "Review current marketing automation and AI agent permissions across CRM and messaging channels to ensure enterprise-grade security oversight; benefit is reduced exposure to AI-assisted cyber threats.",
+          "Reallocate campaign budgets away from top-of-funnel broad acquisition toward high-intent growth-stage account-based marketing (ABM); benefit is higher pipeline velocity during a constrained funding climate."
+        ],
+        "priority_reason": "While it does not introduce an immediate platform or tool change, the macroeconomic shift and regulatory focus will significantly impact Indian B2B tech marketing budgets and compliance strategies in 2027.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
     {
       "id": "c942d7f67dd3d05a",
       "title": "Anthropic head of engineering apologises, admits that Anthropic Claude has been sending users' chats to a",
@@ -409,6 +526,179 @@
       }
     },
     {
+      "id": "d5ba52f45273339d",
+      "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTUNDYk41NHF0cG00cWQ2ekVfUGpVak5TdkFWcEZxbVpYbmliSTZ1Nmlib3N6OTYyUDZPcW1jWnVGdE1DQVBrdllqa1FhWVlsSVoyZ1BrN0pLMXZuQzFxOFdaLUUzMGxsWk04Z1FOc0Zwd0JudDBMWGYySWRuVlZQMnhhWVFmdDE4R2ZNb3c0Y0xpQQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTUNDYk41NHF0cG00cWQ2ekVfUGpVak5TdkFWcEZxbVpYbmliSTZ1Nmlib3N6OTYyUDZPcW1jWnVGdE1DQVBrdllqa1FhWVlsSVoyZ1BrN0pLMXZuQzFxOFdaLUUzMGxsWk04Z1FOc0Zwd0JudDBMWGYySWRuVlZQMnhhWVFmdDE4R2ZNb3c0Y0xpQQ?oc=5",
+      "source": "Yahoo Tech",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T05:05:00Z",
+      "collected_at": "2027-01-01T08:30:52Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The report involves Anthropic and a global fraud vendor without geographic restriction to India.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [
+        "Anthropic",
+        "Sift"
+      ],
+      "topics": [
+        "Data Privacy",
+        "Artificial Intelligence",
+        "Vendor Management",
+        "Security"
+      ],
+      "also_covered_by": [
+        {
+          "source": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWd2elhRdk1kdko3amowb1d1OVRGNHp6Xzhhc2hkUmR2TFMyMy1yeGFmTnBFdTdIQURycWdta3ZudFNMVGJLVDBEMVFRMGNOa3RBcm83aXRUZ3pkSzNuNi1DSkVMUXR4YWxITXRmZ292MUJBU011Ml94MzhyWG0yQzdoVUxvNHoyaVZ0bldubzhLUVhLRWJuM3A0Nm95djRoWlB3dVRteklqOXR5YmlaT096UkE4eWQ1RjBZ?oc=5",
+          "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift"
+        }
+      ],
+      "url_check": "restricted",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T08:33:53Z",
+        "evidence": "headline_only",
+        "reported_facts": "Yahoo Tech reports that Anthropic stated it sent chat titles and other data to a fraud vendor named Sift. The provided feed text contains only this headline, with no body text or additional details available.",
+        "summary": "Yahoo Tech reports that Anthropic disclosed sending chat titles and other user data to fraud prevention vendor Sift. Because the feed text contains only a headline, no further specifics regarding the exact scope, volume, or timing of the data transfer are known. B2B marketers must interpret this cautiously until the full context is reviewed, particularly regarding user privacy and enterprise data handling practices. This development highlights the growing intersection between enterprise artificial intelligence platforms and third-party data vendors. Understanding how AI providers share metadata with security partners is critical for compliance.",
+        "why_it_matters": "Data privacy and security incidents involving AI platforms directly impact enterprise buyer trust and vendor evaluation processes. B2B marketers promoting AI-driven solutions must be prepared for increased scrutiny regarding data sharing and third-party integrations. Client concerns over how chat transcripts and metadata are handled can lengthen sales cycles and necessitate stricter compliance checks.",
+        "applications": [
+          "Review current data-sharing agreements and privacy policies for all enterprise AI tools used in marketing operations",
+          "Audit third-party vendor integrations within customer engagement platforms to ensure data transparency",
+          "Prepare sales enablement materials addressing data security and third-party vendor compliance for enterprise buyers",
+          "Assess internal data governance protocols for storing and transmitting sensitive prospect information via AI tools"
+        ],
+        "recommendations": [
+          "Explore enterprise data privacy controls within current martech stacks; relevant tool types include compliance and security audit software; likely benefit is reduced regulatory risk; implementation considerations include cross-functional alignment with legal and IT teams.",
+          "Test updated vendor security questionnaires during procurement; relevant tool types include vendor risk management platforms; likely benefit is faster identification of data leakage risks; implementation considerations involve standardising questionnaire criteria."
+        ],
+        "priority_reason": "Data governance and privacy incidents at major AI labs warrant tracking by marketers using AI tools, though immediate campaign impact depends on verification.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article on Yahoo Tech to understand what specific data was sent, why it was shared with Sift, and what impact this has on enterprise users."
+      }
+    },
+    {
+      "id": "3732446f59ead0d1",
+      "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWZaZUZqZWJwUHVwdXRKamZuZlc3MDNkVVdBWVFhdnYwTHVRWDFpdXV5NzY0a2drMUUwMndWYkxza2hiRFAzSmZZWWFJdXZyajV4RkZScWRxQ2stVXNTYy1iY3hMNnRud0N1Skl6M2hLeUFBZkd4RlVESkxxWEIwaGVkcGVDU3BCc1l5WDVDbkpMZjNQMG9lQWln?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWZaZUZqZWJwUHVwdXRKamZuZlc3MDNkVVdBWVFhdnYwTHVRWDFpdXV5NzY0a2drMUUwMndWYkxza2hiRFAzSmZZWWFJdXZyajV4RkZScWRxQ2stVXNTYy1iY3hMNnRud0N1Skl6M2hLeUFBZkd4RlVESkxxWEIwaGVkcGVDU3BCc1l5WDVDbkpMZjNQMG9lQWln?oc=5",
+      "source": "Yahoo Tech",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T04:53:00Z",
+      "collected_at": "2027-01-01T08:30:52Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The report concerns Anthropic, a global AI provider, without specific regional restriction to India.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [
+        "Anthropic",
+        "Yahoo Tech"
+      ],
+      "topics": [
+        "data privacy",
+        "artificial intelligence",
+        "vendor risk",
+        "security incident"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T08:34:07Z",
+        "evidence": "headline_only",
+        "reported_facts": "Yahoo Tech reports that Anthropic stated it unintentionally sent two years of user data to an outside firm. No additional details regarding the nature of the data, the identity of the outside firm, or the context of the incident are provided in the available text.",
+        "summary": "Yahoo Tech reports that AI company Anthropic inadvertently transmitted two years' worth of user data to an external firm. Because the feed text contains only a headline, the exact scope, scale, and potential fallout of this data exposure remain unclear. However, such incidents typically raise serious data privacy and compliance concerns for enterprise users and marketers utilizing third-party AI platforms.",
+        "why_it_matters": "For B2B marketers and operations teams leveraging AI tools for customer data processing, content generation, or lead management, this incident highlights the critical risks associated with data sharing and third-party vendor management. It reinforces the need for rigorous vendor due diligence and strict data privacy governance, especially when handling sensitive customer information or proprietary CRM data.",
+        "applications": [
+          "Audit all current third-party AI vendors and data-sharing agreements to ensure strict data privacy compliance",
+          "Review internal policies regarding the input of sensitive prospect or customer data into external AI tools",
+          "Establish clear communication protocols with legal and compliance teams to monitor AI-related data breaches"
+        ],
+        "recommendations": [
+          "Explore vendor security questionnaires and data processing agreements; relevant tool types include vendor risk management platforms; likely benefit is reduced compliance liability; implementation considerations require legal and IT collaboration.",
+          "Test internal data redaction protocols before feeding customer information into LLMs; relevant tool types include data loss prevention software; likely benefit is protection of PII; implementation considerations involve workflow friction for users.",
+          "Review enterprise-tier AI contracts for explicit data non-usage and privacy guarantees; relevant tool types include contract management systems; likely benefit is legally binding data protection; implementation considerations involve enterprise pricing tiers."
+        ],
+        "priority_reason": "Data security incidents involving major AI providers are important for risk management, though the operational impact depends on full disclosure of the facts.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article on Yahoo Tech to determine the exact nature of the data leaked, which users or enterprise tiers were affected, and Anthropic's remediation steps."
+      }
+    },
+    {
+      "id": "ffe24bc25b0a1661",
+      "title": "Anthropic's Indian-Origin Engineering Head Rahul Patil Apologises Over Claude Privacy. What Happened?",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeTdKQVVWZWZfUVVuMEdyNFdEOTlacGtxcFNaVUhlcTBhbDdrMnh6dWxtVnNXLXBZNEh5M3lyXzM3WGJVckZSUXlYT0NZOHN5OUl6UG1LNWdVUDdtQ3Q0cGUwTXpLTFRNOEo1ekV4NDhocnJXRTNSdVpEMWdHVjl5cTg4c281RExZenVOSDV6NkNQcVpoTzEwakk5a3ZvZlBSZXpWLWlYRlBzNmJKdDdTQTYxX0p3Q1NnVkhaNEpHTk1mb2xEUmdyVFFaWG5BYjZjem9JZ2dGcGRxUdIB4gFBVV95cUxOckM4ODZUM2Q4NVotMkVXWlNTY0FuS3drZjJMcmktbU5GUXlrV1k1d09QcmkzdWVaemQ1bUU2UlloNmIwS3EyT3BDRDA1NHh2eXZhMFBLSFpycmJKMUM0U0RnSmZtaFMyZXJHaER6V0hKVmtPREtyTkFWX2ZXUG5FeExqYml2bXBkclZvQUlPOU5FTVUwREw1UjlfQTlCZy1keGVGSXp4cG9GSEVRaEZMN09qTlJ4RDdGSmZlRDRRc3ZPcHRhUG4xUGVwUkV5Z1JoY3A4dnAxa2thSEt6aWZtcEtR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeTdKQVVWZWZfUVVuMEdyNFdEOTlacGtxcFNaVUhlcTBhbDdrMnh6dWxtVnNXLXBZNEh5M3lyXzM3WGJVckZSUXlYT0NZOHN5OUl6UG1LNWdVUDdtQ3Q0cGUwTXpLTFRNOEo1ekV4NDhocnJXRTNSdVpEMWdHVjl5cTg4c281RExZenVOSDV6NkNQcVpoTzEwakk5a3ZvZlBSZXpWLWlYRlBzNmJKdDdTQTYxX0p3Q1NnVkhaNEpHTk1mb2xEUmdyVFFaWG5BYjZjem9JZ2dGcGRxUdIB4gFBVV95cUxOckM4ODZUM2Q4NVotMkVXWlNTY0FuS3drZjJMcmktbU5GUXlrV1k1d09QcmkzdWVaemQ1bUU2UlloNmIwS3EyT3BDRDA1NHh2eXZhMFBLSFpycmJKMUM0U0RnSmZtaFMyZXJHaER6V0hKVmtPREtyTkFWX2ZXUG5FeExqYml2bXBkclZvQUlPOU5FTVUwREw1UjlfQTlCZy1keGVGSXp4cG9GSEVRaEZMN09qTlJ4RDdGSmZlRDRRc3ZPcHRhUG4xUGVwUkV5Z1JoY3A4dnAxa2thSEt6aWZtcEtR?oc=5",
+      "source": "NDTV",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T04:43:37Z",
+      "collected_at": "2027-01-01T08:30:52Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "While the executive is noted as Indian-origin, Anthropic and Claude operate globally, and privacy issues impact international users.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [
+        "Anthropic"
+      ],
+      "topics": [
+        "Claude",
+        "Data Privacy",
+        "AI Governance",
+        "Security"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T08:34:16Z",
+        "evidence": "headline_only",
+        "reported_facts": "NDTV reports that Anthropic's Indian-origin engineering head, Rahul Patil, apologised over Claude privacy, though the provided text is only a headline with no body details. Because no article text was syndicated, specific details regarding the nature of the privacy issue or the contents of the apology are entirely absent from the feed text.",
+        "summary": "NDTV reports that Rahul Patil, the Indian-origin engineering head at Anthropic, issued an apology regarding Claude privacy. As the feed contains only a headline, the precise context, user impact, and technical details of the privacy concern remain unknown. This development signals a potential privacy-related incident or user data handling concern involving the Claude AI assistant.",
+        "why_it_matters": "For B2B marketers leveraging generative AI tools like Claude for content creation, customer segmentation, or data analysis, privacy controversies directly impact compliance and data security trust. Marketers must monitor how AI vendors handle proprietary data, customer PII, and enterprise privacy safeguards, especially if regulatory or platform trust is shaken.",
+        "applications": [
+          "Review current corporate data governance and acceptable use policies regarding entering sensitive customer data into LLMs like Claude",
+          "Audit existing B2B marketing workflows that rely on AI to ensure no proprietary lead lists or confidential strategies are exposed",
+          "Monitor vendor updates from Anthropic regarding enterprise data privacy commitments and compliance frameworks"
+        ],
+        "recommendations": [
+          "Explore vendor privacy documentation; tool type: enterprise AI governance settings; likely benefit: clarity on data retention and training policies; implementation consideration: review terms of service updates regularly.",
+          "Test anonymisation protocols before feeding campaign data into external AI tools; tool type: data masking software; likely benefit: risk mitigation against accidental data leaks; implementation consideration: integrate checks into content creation pipelines.",
+          "Establish direct lines of communication with AI platform account teams; tool type: CRM and vendor management; likely benefit: early visibility into security incidents; implementation consideration: assign a designated security liaison within the marketing operations team."
+        ],
+        "priority_reason": "Data privacy issues involving major LLMs are critical for B2B marketers to track, though the lack of article details limits immediate tactical action.",
+        "needs_validation": true,
+        "validation_note": "Verify the original NDTV article to understand what specific privacy incident occurred, what Rahul Patil stated in his apology, and whether enterprise data security was affected."
+      }
+    },
+    {
       "id": "c81abfddea18292f",
       "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
       "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
@@ -470,6 +760,63 @@
         "priority_reason": "Provides valuable macroeconomic context and prospect intelligence for B2B marketers targeting the Indian startup ecosystem.",
         "needs_validation": false,
         "validation_note": ""
+      }
+    },
+    {
+      "id": "863346cc22b2cfde",
+      "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEhKdURQSVQwYzdqSVVtLWFuakp0UmVqRkR1cG0tNkZ3M0R6ejJKaExvbUVsZUE2dWlHS1lkOWU0dkxDMzdKTW1qeUhCQVlNZTVjUTIxVkRPOURQLThQRVFXWjlPdEVKaVExbjBxeWlWOTFZUW9UczJjeDVUaS1SeVhqOWNLY19pNGlnQnJnTkhsemFrV2NWQlZSekVzX0llODVFYkUtcHdCSHpYY3pWdjRSdnlPX1ljSGRnaG1vVHFQUQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEhKdURQSVQwYzdqSVVtLWFuakp0UmVqRkR1cG0tNkZ3M0R6ejJKaExvbUVsZUE2dWlHS1lkOWU0dkxDMzdKTW1qeUhCQVlNZTVjUTIxVkRPOURQLThQRVFXWjlPdEVKaVExbjBxeWlWOTFZUW9UczJjeDVUaS1SeVhqOWNLY19pNGlnQnJnTkhsemFrV2NWQlZSekVzX0llODVFYkUtcHdCSHpYY3pWdjRSdnlPX1ljSGRnaG1vVHFQUQ?oc=5",
+      "source": "Investing.com",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T04:22:00Z",
+      "collected_at": "2027-01-01T08:30:52Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The report concerns Anthropic and its Claude AI model, which are utilised globally rather than being specific to India.",
+      "priority": "High",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [
+        "Anthropic"
+      ],
+      "topics": [
+        "AI",
+        "Data Privacy",
+        "Security",
+        "Compliance"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T08:34:26Z",
+        "evidence": "headline_only",
+        "reported_facts": "Investing.com reports that Anthropic stated Claude 'unintentionally' sent user data to a third party. No further body text or details were provided in the syndicated feed.",
+        "summary": "According to the headline provided by Investing.com, AI developer Anthropic experienced an incident where its Claude model unintentionally transmitted user data to a third party. Because the syndicated feed contains only the headline, exact details regarding the nature of the data, the identity of the third party, and the scale of the exposure remain unknown. This summary relies strictly on the limited text available and requires verification from the original source.",
+        "why_it_matters": "For B2B marketers leveraging AI models and large language models for customer data processing, content generation, or CRM integrations, data privacy incidents carry severe compliance and trust implications. Unintended data leaks to third parties can breach data protection regulations such as GDPR, threaten proprietary business data, and undermine customer confidence in AI-driven workflows.",
+        "applications": [
+          "Audit current B2B workflows and prompts to identify if sensitive prospect or customer data is being fed into AI language models like Claude.",
+          "Review data processing agreements and enterprise privacy settings with AI vendors to ensure zero data retention and strict confidentiality.",
+          "Implement data-masking protocols to strip personally identifiable information (PII) and proprietary business metrics before inputting text into third-party LLMs.",
+          "Establish an internal protocol to rapidly assess and respond to AI vendor security disclosures and data leak notifications."
+        ],
+        "recommendations": [
+          "Explore enterprise-tier AI contracts and API agreements with explicit data privacy guarantees; expected benefit is legal recourse and strict data isolation.",
+          "Test automated redaction and data loss prevention (DLP) tool types to prevent sensitive B2B lead data from entering external prompts.",
+          "Implement a cross-functional review involving marketing operations and legal teams to assess current AI usage compliance.",
+          "Monitor official statements from Anthropic regarding the data leak incident to understand vulnerability vectors and necessary mitigation steps."
+        ],
+        "priority_reason": "Data security and privacy incidents involving major AI providers directly impact B2B marketers handling sensitive customer data and CRM information.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article on Investing.com or Anthropic's official communications to determine what specific user data was leaked, how many users were affected, and the cause of the third-party transmission."
       }
     },
     {
@@ -4704,217 +5051,6 @@
       "ai_attempts": 0,
       "analysis": {
         "status": "pending"
-      }
-    },
-    {
-      "id": "3812bc99402e6905",
-      "title": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
-      "source": "Forbes",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T16:33:16Z",
-      "collected_at": "2026-12-29T16:41:56Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "a72f981ae3ebe632",
-      "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjLWZqeV9iZmtXS0lnT2w5d2RkMXVzYUY2bVU0M2QxejVjSVRUbXNLNGE4ZFBvOFA2ckxlRm5YWWxHVVhZZkIwNkNJZ3cxVWFLT3dsT2twbw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjLWZqeV9iZmtXS0lnT2w5d2RkMXVzYUY2bVU0M2QxejVjSVRUbXNLNGE4ZFBvOFA2ckxlRm5YWWxHVVhZZkIwNkNJZ3cxVWFLT3dsT2twbw?oc=5",
-      "source": "The New Stack",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T16:32:08Z",
-      "collected_at": "2026-12-29T16:41:56Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "087dace6d5f39c30",
-      "title": "Anthropic staffer apologizes for Claude test that critics likened to spyware: 'That wasn't okay at all'",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHVGc0V0ckhrUHJfVW9OWnNRenpsQmFhM25KS3d1RnczamgtT3pYRTdyOXlNRC1OeEhKWE91bENmX1cxcUlCdmlINUlQVDQzM19XZ2NEU1dqckVBTGVCZXpnelo2RGRjdG5sN3hSYnllT1h1d0ZFbWl4Y0NsbjNLTGRKaEY5V1VGdFlObjFB?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHVGc0V0ckhrUHJfVW9OWnNRenpsQmFhM25KS3d1RnczamgtT3pYRTdyOXlNRC1OeEhKWE91bENmX1cxcUlCdmlINUlQVDQzM19XZ2NEU1dqckVBTGVCZXpnelo2RGRjdG5sN3hSYnllT1h1d0ZFbWl4Y0NsbjNLTGRKaEY5V1VGdFlObjFB?oc=5",
-      "source": "Business Insider",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T16:30:00Z",
-      "collected_at": "2026-12-29T16:41:56Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "fb79c4118545cd26",
-      "title": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGRVd1NnbHktZnNFak5oTjg4VXpDU1hJSVlPN2lWRW9Rb3dzNTRSdVplam5PVTFqaktsczV5REZBejlJeEVLY2x2d0JZRVMtTEVRc1Q3NjdCcVJETXVXbVFReHBUeENDVGgteUp0XzRiRjM3S3hBZ1R4N1ZtQmN5SHl5cmNVWDZhRXRGcjJ6dVRraEp5NHk5UkdwV0hiRE9CakQ5aGJRWmlkazg3UlV0S0VXRUpVQQ?oc=5",
-      "source": "Benzinga",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T16:18:27Z",
-      "collected_at": "2026-12-29T16:41:56Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "bc68050d9b804f0d",
-      "title": "Anthropic to delete user data collected in Claude Desktop fraud test after privacy backlash | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU0lMN0l5MndDSlRWX3BZY3JEUDRXenU4aEd1aW0xQ3c1VGdpbU9PMGdUZjI4TEJMaHFWUWM2d1VVZHFfVzhVR0dkNkNxUFhtMGROY0I5cWxNaE9TZmxodjhvRXZYZGZ4c3oybEdnV2VjVmJTRExoNmRtc0JweFpqT1o1RDUzQ1FUTG9rSTRQSWlGVS11bldaNnVRWmhJVzdqczBnZU1GWmxVTEpKYm9nU3QwaEhaX3drMUNQSXd1ODA5WmVQTUhseTdiY2dEbEIySXBKRUVMWk5HTzNLVGJCNHJwWU9tUDhxZnNkdHc1bkhmdkVw0gH6AUFVX3lxTE5TS2FockJDU0o2ZUZaMWxjbFY2VDhYQjNOTmJBTnV2eXBYT1VkOXZfXzAxVEpLMXZxVkVpWk4wUHR0V2tlTE9QalA5NV9MSmR1UFNxSWQzYXdjcmp0aVVxNExEV0hWRUJQNTh4LUhVSUYyaFplanRuQ203UzJCN3MxVGxDQXpoQWN2ZzItY2VlbkJKNDRjWEdpdlBxdDVXNW1pS29PaG9iclk3UEpaUjZLSGo0MjA2SW5kLUFrYWdtNU9fNE9iamxrdllFM1JsQlNYOHRka2NDSC1PLWJXRkpvZHdJZ3l1Y25fZnJKMmN0MFJpSmtFb1lXNUE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU0lMN0l5MndDSlRWX3BZY3JEUDRXenU4aEd1aW0xQ3c1VGdpbU9PMGdUZjI4TEJMaHFWUWM2d1VVZHFfVzhVR0dkNkNxUFhtMGROY0I5cWxNaE9TZmxodjhvRXZYZGZ4c3oybEdnV2VjVmJTRExoNmRtc0JweFpqT1o1RDUzQ1FUTG9rSTRQSWlGVS11bldaNnVRWmhJVzdqczBnZU1GWmxVTEpKYm9nU3QwaEhaX3drMUNQSXd1ODA5WmVQTUhseTdiY2dEbEIySXBKRUVMWk5HTzNLVGJCNHJwWU9tUDhxZnNkdHc1bkhmdkVw0gH6AUFVX3lxTE5TS2FockJDU0o2ZUZaMWxjbFY2VDhYQjNOTmJBTnV2eXBYT1VkOXZfXzAxVEpLMXZxVkVpWk4wUHR0V2tlTE9QalA5NV9MSmR1UFNxSWQzYXdjcmp0aVVxNExEV0hWRUJQNTh4LUhVSUYyaFplanRuQ203UzJCN3MxVGxDQXpoQWN2ZzItY2VlbkJKNDRjWEdpdlBxdDVXNW1pS29PaG9iclk3UEpaUjZLSGo0MjA2SW5kLUFrYWdtNU9fNE9iamxrdllFM1JsQlNYOHRka2NDSC1PLWJXRkpvZHdJZ3l1Y25fZnJKMmN0MFJpSmtFb1lXNUE?oc=5",
-      "source": "Hindustan Times",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T16:16:00Z",
-      "collected_at": "2026-12-29T16:41:56Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "6f15d55e036261e7",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "canonical_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
-      "source": "TechCrunch",
-      "source_id": "techcrunch-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-29T15:45:00Z",
-      "collected_at": "2026-12-29T16:41:56Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The predictions address macroeconomic trends in AI infrastructure and investment globally rather than a specific market in India.",
-      "priority": "Medium",
-      "priority_score": 6,
-      "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "companies": [
-        "TechCrunch"
-      ],
-      "topics": [
-        "Artificial Intelligence",
-        "Martech Economics",
-        "Infrastructure Consolidation",
-        "Pricing Strategy"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-29T16:42:50Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "TechCrunch reports that AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs' pricing power in 2027. The excerpt states that these shifts will reshape how AI companies compete and influence where investors place their next bets.",
-        "summary": "According to TechCrunch, industry predictions for 2027 point toward a divergence where using artificial intelligence becomes cheaper while building underlying infrastructure becomes pricier. This suggests that while API and software consumption costs may drop for end users, infrastructure consolidation and pricing pressure will heavily impact frontier labs. While the provided text is a brief excerpt, it clearly signals a maturing market dynamic affecting both AI builders and consumers.",
-        "why_it_matters": "For B2B marketers and operations professionals, decreasing costs for AI intelligence suggest that integrating advanced machine learning, predictive analytics, and automated content generation into existing tech stacks will become more affordable. Lower usage costs can reduce the financial barrier to adopting sophisticated lead generation, CRM enrichment, and automated campaign tools, altering software pricing models across the martech landscape.",
-        "applications": [
-          "Re-evaluating the budget allocation for AI-driven marketing tools and API consumption in anticipation of lower usage costs",
-          "Exploring advanced AI features for CRM data enrichment and lead scoring that were previously cost-prohibitive",
-          "Integrating cheaper intelligence into WhatsApp automation and email personalization workflows to scale hyper-segmented campaigns",
-          "Assessing martech vendor stability and pricing structures as infrastructure consolidation impacts the market"
-        ],
-        "recommendations": [
-          "Explore usage-based AI pricing models in current martech contracts to negotiate better rates as intelligence costs decline; tool types include CRM AI modules and LLM APIs; benefit is reduced operational expenditure; implementation requires reviewing vendor contract renewal dates.",
-          "Test advanced predictive analytics for lead generation and scoring; tool types include marketing analytics platforms; benefit is improved pipeline forecasting accuracy; implementation requires auditing current data hygiene.",
-          "Audit existing AI vendor dependencies to safeguard against market disruptions caused by infrastructure consolidation; tool types include vendor risk management frameworks; benefit is business continuity; implementation requires mapping critical marketing automation dependencies."
-        ],
-        "priority_reason": "Shifting AI costs and infrastructure consolidation will eventually impact martech pricing and capabilities, warranting strategic tracking by operations teams.",
-        "needs_validation": true,
-        "validation_note": "Verify the original TechCrunch article for specific expert quotes, anticipated price drop percentages, and details on which infrastructure segments will see the highest cost increases."
       }
     }
   ]
