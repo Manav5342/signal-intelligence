@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2027-01-01T08:34:26Z",
-    "last_successful_update": "2027-01-01T08:34:26Z",
+    "generated_at": "2027-01-01T16:55:43Z",
+    "last_successful_update": "2027-01-01T16:55:43Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,22 +18,22 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2027-01-01T08:30:52Z",
-      "finished_at": "2027-01-01T08:34:26Z",
+      "started_at": "2027-01-01T16:51:38Z",
+      "finished_at": "2027-01-01T16:55:43Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
-      "new_articles": 33,
-      "skipped_stale": 2486,
-      "skipped_irrelevant": 170,
+      "new_articles": 40,
+      "skipped_stale": 2480,
+      "skipped_irrelevant": 169,
       "invalid_urls": 0,
-      "duplicates_merged": 1,
+      "duplicates_merged": 0,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 33,
+      "archived_out": 40,
       "errors": [
         "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
       ]
@@ -43,6 +43,452 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "1d37f09a73e41f9d",
+      "title": "Hidden module in Claude Desktop raises privacy concerns after Anthropic confirms secretive test",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0ZPYzZtaFNUc1ZxX0daa0lLTlh3M0ctd3dCdzdYcExGNFhBT3hDQ0NIMTVELU5qVTh4WVg2aDBqTmZMdHVfNGFZMWYyRFEteUVDWjRsSnBXV1cyajdpcWtSOXp0cUIyVWtkSkRhaWhCSW43TjhzMS14RGdybEY3TmUxN3BWQ0ZjWENaRWpseTg3dw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0ZPYzZtaFNUc1ZxX0daa0lLTlh3M0ctd3dCdzdYcExGNFhBT3hDQ0NIMTVELU5qVTh4WVg2aDBqTmZMdHVfNGFZMWYyRFEteUVDWjRsSnBXV1cyajdpcWtSOXp0cUIyVWtkSkRhaWhCSW43TjhzMS14RGdybEY3TmUxN3BWQ0ZjWENaRWpseTg3dw?oc=5",
+      "source": "The Cool Down",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T16:39:00Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The development concerns Anthropic's Claude Desktop application globally without specific regional targeting.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [
+        "Anthropic"
+      ],
+      "topics": [
+        "AI Privacy",
+        "Data Governance",
+        "Claude Desktop",
+        "AI Security"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T16:55:34Z",
+        "evidence": "headline_only",
+        "reported_facts": "The Cool Down reports that a hidden module in Claude Desktop has raised privacy concerns after Anthropic confirmed a secretive test. No further details were provided in the syndicated feed text.",
+        "summary": "The Cool Down reports that Anthropic conducted a secretive test involving a hidden module within Claude Desktop, which has subsequently raised privacy concerns. Because the feed text contains only the headline, details regarding what the module does, how data was collected, or the scale of the test are currently unknown. B2B marketers utilizing AI desktop applications must monitor this situation to understand potential data governance implications.",
+        "why_it_matters": "As B2B marketing teams increasingly adopt desktop AI applications like Claude for content creation, data analysis, and campaign planning, underlying privacy and data handling practices become critical compliance considerations. Secretive testing of hidden modules can introduce unseen risks regarding proprietary campaign data, customer PII, and enterprise security compliance.",
+        "applications": [
+          "Review internal data governance policies regarding the use of unverified AI desktop modules and hidden features.",
+          "Audit current AI tool permissions and data-sharing agreements with vendors like Anthropic to ensure enterprise compliance.",
+          "Temporarily restrict the input of sensitive B2B prospect data or proprietary analytics into desktop AI clients until the nature of the test is clarified."
+        ],
+        "recommendations": [
+          "Explore enterprise-grade data privacy settings in AI tools; use enterprise tiers with strict zero-data-retention guarantees to mitigate unknown testing risks.",
+          "Test alternative web-based or API-driven AI integrations where data handling policies are more transparent and contractually bound.",
+          "Benefit: Protects proprietary marketing data and customer lists from inadvertent exposure during covert platform updates.",
+          "Implementation considerations: Consult with IT and legal teams to establish clear guidelines on which AI desktop applications are permitted for daily marketing operations."
+        ],
+        "priority_reason": "Privacy concerns involving major AI assistants are critical for operational security, though the lack of specific details limits immediate tactical changes.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article to understand what the hidden module in Claude Desktop actually did, what data was involved, and Anthropic's official response."
+      }
+    },
+    {
+      "id": "dc25f1dc373ba281",
+      "title": "Anthropic Shared Claude Chat Titles With Fraud Vendor for Over Two Years",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0RQTlE2Y2s0SHNsQW1DY2VPS2dkNFFqVW1zdXVjN2VMQzE2QmlDQURKMTlTQzBqLVFsTFlUWjdPS2ZUT3pEVjh5cF8yMndRY1FCMEtEZlNqcEdpNDlMNGJmY3VMRUpLV0ZhREhpOHZuQ3pNRHlzZHdWcXpoQU5odHNxX1duYzhoeGc5YzAxTkxHUksxdkpN?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0RQTlE2Y2s0SHNsQW1DY2VPS2dkNFFqVW1zdXVjN2VMQzE2QmlDQURKMTlTQzBqLVFsTFlUWjdPS2ZUT3pEVjh5cF8yMndRY1FCMEtEZlNqcEdpNDlMNGJmY3VMRUpLV0ZhREhpOHZuQ3pNRHlzZHdWcXpoQU5odHNxX1duYzhoeGc5YzAxTkxHUksxdkpN?oc=5",
+      "source": "Yahoo Tech",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T16:31:19Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "The report involves Anthropic and a fraud vendor without specific geographic restriction to India.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [
+        "Anthropic"
+      ],
+      "topics": [
+        "AI",
+        "Data Privacy",
+        "Vendor Management",
+        "Security"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T16:55:43Z",
+        "evidence": "headline_only",
+        "reported_facts": "Yahoo Tech reports that Anthropic shared Claude chat titles with a fraud vendor for over two years. No further body text or details were provided in the syndicated feed.",
+        "summary": "Yahoo Tech reports that Anthropic shared Claude chat titles with a fraud vendor for over two years. Because the feed text contains only a headline, the exact operational mechanics, scope of data shared, and regulatory context are currently unknown. B2B marketers must interpret this strictly as a data privacy and vendor governance development until further information is reviewed.",
+        "why_it_matters": "For B2B marketers utilizing AI tools and vendor platforms for lead generation or campaign workflows, this development highlights the critical importance of vendor data governance and privacy audits. Trust in AI platforms can impact enterprise adoption, particularly regarding how user prompts and metadata are handled by third-party partners.",
+        "applications": [
+          "Audit current enterprise AI tools and third-party vendor data-sharing agreements",
+          "Review internal guidelines regarding what types of sensitive B2B data or prospect information are inputted into AI chat interfaces",
+          "Assess data privacy policies of current marketing technology and CRM vendors to ensure compliance",
+          "Communicate transparently with internal stakeholders about data security measures when using AI technologies"
+        ],
+        "recommendations": [
+          "Explore enterprise-tier AI contracts with strict data privacy guarantees; relevant tool types include enterprise AI platforms; likely benefit is guaranteed non-use of user data for third-party sharing; implementation considerations include legal review of terms of service.",
+          "Test internal data redaction protocols before feeding customer interaction logs into AI models; relevant tool types include data masking software; likely benefit is risk reduction; implementation considerations include workflow friction.",
+          "Review third-party vendor risk management frameworks; relevant tool types include vendor risk assessment platforms; likely benefit is proactive compliance; implementation considerations require cross-functional security alignment."
+        ],
+        "priority_reason": "It highlights significant enterprise data privacy concerns regarding AI platforms, though direct marketing impact depends on specific tool usage.",
+        "needs_validation": true,
+        "validation_note": "Verify the full article to understand which fraud vendor was involved, the exact nature of the data shared, and any official response from Anthropic."
+      }
+    },
+    {
+      "id": "64877dacfa41afde",
+      "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+      "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+      "canonical_url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement",
+      "source": "Inc42",
+      "source_id": "inc42",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2027-01-01T15:36:39Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on Zepto, an Indian quick commerce company raising funds via SEBI filings in Indian Rupees.",
+      "priority": "Medium",
+      "priority_score": 8,
+      "excerpt": "Quick commerce major Zepto has raised ₹444.4 Cr (about $48 Mn) from 10 investors, including Glade Brook, Goodwater Capital, Avra Fund, General Catalyst, Nexus Venture Partners, and Lightspeed, in the first tranche of its pre-IPO placement. According to a public notice filed with SEBI, the company…",
+      "companies": [
+        "Zepto",
+        "Glade Brook",
+        "Goodwater Capital",
+        "Avra Fund",
+        "General Catalyst",
+        "Nexus Venture Partners",
+        "Lightspeed",
+        "Blinkit"
+      ],
+      "topics": [
+        "quick commerce",
+        "pre-ipo",
+        "funding",
+        "retail tech",
+        "market expansion"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T16:51:51Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "Inc42 reports that quick commerce major Zepto has raised ₹444.4 Cr ($48 Mn) in the first tranche of its pre-IPO placement from 10 investors including Glade Brook, Goodwater Capital, and General Catalyst. The company allotted 14.5 Cr CCPS at ₹30.63 apiece, which reduces its proposed IPO fresh issue component to ₹7,565.6 Cr. Zepto's consolidated operating revenue grew 103.6% to ₹22,623.6 Cr in FY26, while its net loss widened 25.7% to ₹5,905.2 Cr.",
+        "summary": "Quick commerce platform Zepto has secured ₹444.4 Cr in a pre-IPO placement led by Glade Brook, which will reduce the fresh issue component of its upcoming public offering. Despite doubling its operating revenue to over ₹22,600 Cr in FY26, the company's net losses widened to ₹5,905 Cr, though unit economics showed improvement with narrowed losses per order. The raised capital and eventual IPO proceeds are earmarked for dark store expansion, technology infrastructure, and marketing initiatives. (Interpretation: This funding round demonstrates continued investor backing ahead of public markets, prioritizing scale and rapid infrastructure deployment over immediate profitability.)",
+        "why_it_matters": "For B2B marketers operating in India's quick commerce and retail tech ecosystems, Zepto's aggressive expansion and massive ad/infrastructure investments signal ongoing opportunities for brand partnerships, retail media networks, and B2B SaaS solutions. As quick commerce platforms scale their dark store networks and seek marketing efficiency, vendors providing logistics automation, CRM, and performance analytics will find active enterprise budgets. However, widening net losses indicate that platforms will increasingly scrutinise marketing ROI and demand cost-effective customer acquisition strategies.",
+        "applications": [
+          "Pitching enterprise marketing automation and CRM solutions to high-growth quick commerce players scaling their operational footprint",
+          "Developing targeted B2B campaigns for retail media network advertising on quick commerce apps",
+          "Analysing unit economics and burn-per-order metrics to tailor ROI-focused pitches for fast-growing retail tech clients",
+          "Aligning sales outreach with Zepto's planned investments in technology, cloud infrastructure, and dark store expansion"
+        ],
+        "recommendations": [
+          "Explore high-value enterprise accounts in the quick commerce sector; tool types: CRM and marketing analytics platforms; benefit: capitalise on active technology spend; implementation consideration: align messaging around efficiency and cost reduction.",
+          "Test targeted retail media network campaigns on quick commerce platforms; tool types: retail media networks and programmatic ad tools; benefit: reach high-intent consumers directly; implementation consideration: track precise attribution and ROAS.",
+          "Audit existing B2B client portfolios for exposure to quick commerce supply chains; tool types: market intelligence and CRM reporting tools; benefit: identify expansion or risk mitigation areas; implementation consideration: segment accounts by funding status and burn rate."
+        ],
+        "priority_reason": "Provides vital market context on funding, financial health, and expansion plans of a major Indian quick commerce player relevant to B2B vendors.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "52b4c8f8f578bdb9",
+      "title": "Proposed Class Action Accuses Anthropic of Using “Umber Finch” in Claude Desktop to Quietly Inspect Users’ Computers",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXNSUXVncDI2QXZWejBzT0s5bDIwZFNvcEhaOVN0andlRVZGdVBGcEpkWDBVOUduT0lCR3ZzTUswa3pXUGFWZk56VWNpV3VIRXVyVTNvNTNrT2F3S3dhNkFSR2wtX0o1UnRGMnRfRng4YU5mUW1odzc5bks3d3hNVnVBUk92N19VTEpwTENuZFJvNXhaLTNTeQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXNSUXVncDI2QXZWejBzT0s5bDIwZFNvcEhaOVN0andlRVZGdVBGcEpkWDBVOUduT0lCR3ZzTUswa3pXUGFWZk56VWNpV3VIRXVyVTNvNTNrT2F3S3dhNkFSR2wtX0o1UnRGMnRfRng4YU5mUW1odzc5bks3d3hNVnVBUk92N19VTEpwTENuZFJvNXhaLTNTeQ?oc=5",
+      "source": "Yahoo",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T15:17:38Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "56239ada5135e16e",
+      "title": "Anthropic says it will cut unnecessary data collection after Claude privacy backlash",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91b244TGNZb2VJVWVsbFhxb044THZXRV9vMzFSR3pFeWdNVzNQTmtBeW9EYlNob2VucTZqTm1UUjJOa2N2ZGtLQWZ2aGk0NHhsX19aQTJlWk5lNzR3UlBnMk9sTUpzX2ExZjdVZ1VhUDh0QnlDUEpBekNOeEU4Zw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91b244TGNZb2VJVWVsbFhxb044THZXRV9vMzFSR3pFeWdNVzNQTmtBeW9EYlNob2VucTZqTm1UUjJOa2N2ZGtLQWZ2aGk0NHhsX19aQTJlWk5lNzR3UlBnMk9sTUpzX2ExZjdVZ1VhUDh0QnlDUEpBekNOeEU4Zw?oc=5",
+      "source": "Crypto Briefing",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T15:05:40Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bf6906b26cf34a0a",
+      "title": "Claude Sent Your Chat Titles to an Outside Company for Over 2 Years. What You Need to Do Now",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12Yy1vS0ZlYkMzTUUxX0xldkJjaW5YRnQwbWZQb0o4QzhjM2RWWlVhVkN0UlR4ZGYwVU8zUkozNndhalN4Qkoxc29laVRCTjFHVm1jNkhSVFlOTHM1VmJPWXE1a1g5cC1LbC1n?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12Yy1vS0ZlYkMzTUUxX0xldkJjaW5YRnQwbWZQb0o4QzhjM2RWWlVhVkN0UlR4ZGYwVU8zUkozNndhalN4Qkoxc29laVRCTjFHVm1jNkhSVFlOTHM1VmJPWXE1a1g5cC1LbC1n?oc=5",
+      "source": "All About Cookies",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T14:42:34Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "f8ebe6eb58dd9ff8",
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+      "source": "Reuters",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T14:07:09Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "85c44c7ac2822b6c",
+      "title": "Modo Modo Agency",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1xalVKSjZwMk9FcmMyV29GS1RWZ1ZXaWNxVzQ5bXhncExMQVdtb0xUQmRWSnNRczh1RHRsaA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1xalVKSjZwMk9FcmMyV29GS1RWZ1ZXaWNxVzQ5bXhncExMQVdtb0xUQmRWSnNRczh1RHRsaA?oc=5",
+      "source": "yespress.io",
+      "source_id": "gnews-b2b",
+      "via": "Google News: B2B marketing",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T11:36:58Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 4,
+      "excerpt": "",
+      "companies": [],
+      "topics": [],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "59ada633e91bc3e7",
+      "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
+      "url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+      "canonical_url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2027-01-01T09:45:21Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "India",
+      "region_reason": "The development focuses on Zepto, an Indian quick commerce company, raising funds in rupees within the Indian market.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "Quick commerce firm Zepto has raised Rs 444 crore from existing investors through a pre-initial public offering (IPO) placement, according to a public notice published in a local newspaper on January 1. The company allotted 145 million compulsorily convertible preference shares (CCPS) of face value…",
+      "companies": [
+        "Zepto",
+        "Glade Brook",
+        "Goodwater Capital",
+        "Avra Fund",
+        "General Catalyst",
+        "LGF Scale",
+        "ZPT Holdings",
+        "Nexus Venture Partners"
+      ],
+      "topics": [
+        "Quick Commerce",
+        "IPO",
+        "Retail Media",
+        "Funding",
+        "India Market"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T16:52:01Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that quick commerce firm Zepto has raised Rs 444 crore through a pre-IPO placement by allotting 145 million compulsorily convertible preference shares to existing investors. Glade Brook led the round with Rs 239 crore, with additional participation from Goodwater Capital, Avra Fund, General Catalyst, and other existing backers. Following this placement, Zepto will reduce its proposed fresh issue amount for its upcoming IPO by Rs 444 crore.",
+        "summary": "Quick commerce company Zepto secured Rs 444 crore in a pre-IPO placement from existing institutional investors, led by Glade Brook, to trim its upcoming public market fresh issue size. The funding follows a brief pause in IPO plans from July 2026 due to valuation gaps between private markets and domestic institutional expectations. Financial disclosures noted that Zepto's loss per order narrowed to Rs 59.4 by the March 2026 quarter, alongside total order growth reaching 640.18 million in FY26. While primarily a corporate finance and equity update, the capital injection sustains the platform's large-scale operational footprint and marketplace visibility.",
+        "why_it_matters": "For B2B marketers, advertising agencies, and retail media networks operating in India, Zepto's continued capitalization ensures that quick commerce advertising channels remain viable and heavily funded. Continued investment in quick commerce platforms directly impacts B2B2C brand partnerships, dark store inventory promotions, and immediate-delivery supply chain collaborations. Understanding the financial trajectory of major quick commerce players helps marketing teams forecast ad inventory availability and cooperative marketing budgets on these apps.",
+        "applications": [
+          "Evaluate quick commerce retail media and in-app banner advertising budgets on the Zepto platform",
+          "Plan B2B supply chain or merchant partnership models targeting quick commerce fulfillment networks",
+          "Incorporate quick commerce consumer behavior and order growth metrics into retail marketing analytics models",
+          "Align brand campaign calendars with the sustained operational scale of heavily funded delivery ecosystems in India"
+        ],
+        "recommendations": [],
+        "priority_reason": "It signals continued financial stability for a major Indian quick commerce channel relevant to B2B brand partnerships and retail media strategies.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
+    {
+      "id": "39854f2a1a9d026f",
+      "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
+      "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+      "canonical_url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+      "source": "YourStory",
+      "source_id": "yourstory",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2027-01-01T08:53:46Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "India",
+      "region_reason": "The statements were made by Indian Electronics and Information Technology Minister Ashwini Vaishnaw regarding digital life and policy frameworks in India.",
+      "priority": "Medium",
+      "priority_score": 6,
+      "excerpt": "Rapid advances in artificial intelligence could undermine cybersecurity systems built over several decades, forcing organisations to fundamentally redesign their information technology infrastructure and make substantial new investments, Electronics and Information Technology Minister Ashwini…",
+      "companies": [
+        "Google",
+        "Microsoft",
+        "Gemini"
+      ],
+      "topics": [
+        "Cybersecurity",
+        "Artificial Intelligence",
+        "IT Architecture",
+        "Government Policy",
+        "Data Security"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-01T16:52:10Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "YourStory reports that Electronics and Information Technology Minister Ashwini Vaishnaw has warned that rapid AI advancements could undermine decades-old cybersecurity systems, forcing organisations to fundamentally redesign their IT infrastructure and make substantial investments. Vaishnaw noted that even major tech companies face vulnerabilities, citing the theft of Google's Gemini code, and stated that some systems may need to go offline to be reworked. He also questioned why AI model developers are not taking primary responsibility for making their systems safe instead of relying on governments.",
+        "summary": "Electronics and Information Technology Minister Ashwini Vaishnaw warned in an interview that advanced artificial intelligence poses severe threats to existing cybersecurity architecture, noting that powerful AI can compromise security mechanisms developed over the past half-century. According to the report, organizations will face major investments and a complete overhaul of their IT systems, with some infrastructure potentially needing to go offline during the transition. Vaishnaw also criticised AI developers for shifting the burden of safety onto governments rather than engineering secure models from the outset. Additionally, the Indian government is developing a separate online safety framework to tackle social harms like deepfakes and fraud, distinct from this technical cybersecurity policy challenge.",
+        "why_it_matters": "For B2B marketers operating digital channels, CRM platforms, and customer data stacks, a foundational shift in IT and cybersecurity architecture could disrupt daily operations, marketing automation tools, and data flows. If organizations are forced to take systems offline or completely re-architect their technology stacks, marketing tech stack integrations, lead routing, and WhatsApp or email infrastructure may face unexpected downtime or stringent new security requirements. Furthermore, heightened scrutiny on software safety and data handling will likely cascade into stricter compliance and data governance expectations for all B2B marketing vendors.",
+        "applications": [
+          "Audit current marketing technology stacks and vendor integrations to assess their resilience against emerging AI-driven cyber threats.",
+          "Review data handling, lead capture, and CRM security protocols in anticipation of stricter organizational data governance and IT architecture overhauls.",
+          "Evaluate the security credentials and safety practices of third-party martech, email, and WhatsApp automation vendors.",
+          "Prepare contingency plans for potential marketing tech downtime or offline maintenance periods as internal IT systems are redesigned."
+        ],
+        "recommendations": [
+          "Explore vendor security certifications for all marketing automation tools to ensure compliance with emerging infrastructure standards.",
+          "Test backup communication channels and data storage protocols to mitigate the risk of sudden marketing platform disruptions.",
+          "Consult with internal IT and cybersecurity teams to align marketing data collection practices with upcoming infrastructure changes.",
+          "Monitor upcoming Indian government policy consultations regarding cybersecurity and online safety to anticipate regulatory impacts on digital marketing."
+        ],
+        "priority_reason": "While it highlights a major macroeconomic and IT infrastructure shift rather than immediate campaign tactics, the resulting security overhauls will impact martech stacks.",
+        "needs_validation": false,
+        "validation_note": ""
+      }
+    },
     {
       "id": "4e98b2937b85e079",
       "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
@@ -817,6 +1263,36 @@
         "priority_reason": "Data security and privacy incidents involving major AI providers directly impact B2B marketers handling sensitive customer data and CRM information.",
         "needs_validation": true,
         "validation_note": "Verify the full article on Investing.com or Anthropic's official communications to determine what specific user data was leaked, how many users were affected, and the cause of the third-party transmission."
+      }
+    },
+    {
+      "id": "2619b7b7a01e7e86",
+      "title": "Study Challenges “Myths” of B2B Marketing",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTDlMSllDaWNTZ3VySWFIWVVvZk43QjBMMVVKRnZCUktEbGR1aUw4dWZrVmZhRGdDWmhnS1JwQkZMd0xQU3c5Rno4RkpLUkRoN1ZhYTRDeElRM2U0QjY4RXY4dExJcjhqdTBzQ1l0TWpDdWlfV2h6VnFna1RxQjBYc3p1RQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTDlMSllDaWNTZ3VySWFIWVVvZk43QjBMMVVKRnZCUktEbGR1aUw4dWZrVmZhRGdDWmhnS1JwQkZMd0xQU3c5Rno4RkpLUkRoN1ZhYTRDeElRM2U0QjY4RXY4dExJcjhqdTBzQ1l0TWpDdWlfV2h6VnFna1RxQjBYc3p1RQ?oc=5",
+      "source": "Provoke Media",
+      "source_id": "gnews-b2b",
+      "via": "Google News: B2B marketing",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T03:24:40Z",
+      "collected_at": "2027-01-01T16:51:38Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "b2b"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -4596,461 +5072,6 @@
         "priority_reason": "It highlights major capital allocation in AI infrastructure that will eventually influence enterprise software capabilities, though it does not require immediate operational changes today.",
         "needs_validation": true,
         "validation_note": "Verify the full details of the financing arrangement, chip specifications, and delivery timelines from the original Economic Times or The Information report."
-      }
-    },
-    {
-      "id": "4b6754e6371a26bc",
-      "title": "Anthropic Claude \"Umber Finch\" Mobile Checks Revealed",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDVCRzhFN3hIYXVpOExxWGpVVWF0aHF2TEt1bkk0eXlBeFB3Wmx2dmpvNXJlX0t3dWxQeXJtU2ZpOXlyajAtdU9QOGViR29uYmI5Yk1GMXBBUTRWVFNNSGhjbG1xMzBQQUVOSmhtTWNLZENxdnRfdlV2SUlKT3YyZ0dWckplLVJJclFWa0p0NF9Wdw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDVCRzhFN3hIYXVpOExxWGpVVWF0aHF2TEt1bkk0eXlBeFB3Wmx2dmpvNXJlX0t3dWxQeXJtU2ZpOXlyajAtdU9QOGViR29uYmI5Yk1GMXBBUTRWVFNNSGhjbG1xMzBQQUVOSmhtTWNLZENxdnRfdlV2SUlKT3YyZ0dWckplLVJJclFWa0p0NF9Wdw?oc=5",
-      "source": "Briefs Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T02:37:00Z",
-      "collected_at": "2026-12-30T08:30:36Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "24d7c0a798ecf4c3",
-      "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
-      "url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
-      "canonical_url": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-30T02:30:51Z",
-      "collected_at": "2026-12-30T06:58:18Z",
-      "category": "martech",
-      "category_label": "Marketing Technology",
-      "region": "India",
-      "region_reason": "The developments directly concern Indian startups, regulatory frameworks, stock exchanges, and local market operations.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "Another Startup Bites The Dust It is the end of the road for Minus Zero. Five years after setting out to build an indigenous self-driving stack, the startup is now shutting shop. Despite public-street trials, automaker tie-ups, and a lean AI bet, it appears to have run out of runway. So, what went…",
-      "companies": [
-        "Minus Zero",
-        "FarEye",
-        "SEBI",
-        "CoinDCX",
-        "Delta Exchange India",
-        "PhysicsWallah",
-        "SmartSchool",
-        "Info Edge"
-      ],
-      "topics": [
-        "startup closures",
-        "IPO filings",
-        "cybersecurity",
-        "fintech",
-        "deeptech"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-30T06:59:42Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that autonomous driving startup Minus Zero is shutting down after five years due to the high costs of Level 4 autonomy, undefined commercial math, and models too tightly tuned to Indian roads to pivot overseas. Additionally, logistics SaaS startup FarEye has filed its draft red herring prospectus with SEBI for an IPO consisting entirely of an offer for sale of up to 4.82 Cr equity shares. The report also covers updates regarding cryptocurrency regulations, PhysicsWallah acquiring a stake in SmartSchool, cybersecurity incidents at Jeevansathi and Zwayam, and Perfios deploying AI across various fintech processes.",
-        "summary": "Inc42 outlines multiple developments across the Indian startup and tech ecosystem, highlighting both operational failures and public market milestones. Minus Zero's closure underscores the difficulties deeptech startups face when commercial viability and unit economics are ignored in favour of prolonged research. Conversely, logistics SaaS provider FarEye is moving towards an IPO after filing its DRHP with SEBI, showcasing improved financial metrics including a narrowed net loss. Other updates include regulatory stances on cryptocurrencies, M&A activity in the edtech sector, and cybersecurity disclosures by Info Edge subsidiaries and Bandhan Bank.",
-        "why_it_matters": "For B2B marketers operating in India, these ecosystem shifts highlight the growing emphasis on rigorous unit economics and clear commercial roadmaps over vanity metrics or prolonged cash burns. Understanding the financial health and public market trajectories of SaaS players like FarEye helps marketers benchmark vendor stability and ecosystem maturity. Furthermore, cybersecurity incidents at platforms like Jeevansathi remind B2B marketers of the critical need to vet third-party vendors and safeguard customer data handling practices.",
-        "applications": [
-          "Audit current B2B SaaS and martech vendor stacks to assess their long-term financial stability and runway.",
-          "Review data privacy and security protocols when collaborating with Indian platform partners and vendors.",
-          "Align campaign messaging closer to demonstrated unit economics and immediate ROI rather than experimental tech promises.",
-          "Track logistics and supply chain tech advancements as platforms like FarEye approach public markets."
-        ],
-        "recommendations": [
-          "Explore vendor financial health metrics before entering long-term enterprise software contracts; tool types: financial intelligence platforms; benefit: mitigate vendor churn risk; consideration: access to private market data.",
-          "Test compliance and data security frameworks across CRM and marketing automation feeds; tool types: security audit tools; benefit: prevent data breaches; consideration: internal IT alignment.",
-          "Review customer acquisition costs against lifetime value models in light of tighter investor scrutiny on unit economics; tool types: marketing analytics platforms; benefit: ensure sustainable growth; consideration: attribution accuracy.",
-          "Monitor Indian SaaS IPO pipelines to spot well-capitalised regional partners; tool types: market intelligence databases; benefit: strategic alignment with stable vendors; consideration: market volatility."
-        ],
-        "priority_reason": "The roundup provides useful context on Indian tech market stability, SaaS IPO pipelines, and structural shifts relevant to B2B vendor ecosystems.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "941d26c31b84c051",
-      "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
-      "source": "CyberSecurityNews",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T23:50:53Z",
-      "collected_at": "2026-12-30T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "d13dc9c03212d9e3",
-      "title": "Anthropic Removed Device-Check Code from Claude Desktop After December Test",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdE5RZ2VScXYyMTB2QlV4dFBwRWsyZmJDejJiM3dLaXE1aHV0bmZJeUMxcHN3UGhld3RHNDFJVUpWcFQ5a0hDelVNZzAyUXk0c3Q4czVEemdUY1I1NjdvRTJ2SVJyNG03V1JfZXg2bGVVUExiV3c0Q3lCcUFXMXBwdy1HeWVmSlo4QWdBQ2p0OElsdw?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdE5RZ2VScXYyMTB2QlV4dFBwRWsyZmJDejJiM3dLaXE1aHV0bmZJeUMxcHN3UGhld3RHNDFJVUpWcFQ5a0hDelVNZzAyUXk0c3Q4czVEemdUY1I1NjdvRTJ2SVJyNG03V1JfZXg2bGVVUExiV3c0Q3lCcUFXMXBwdy1HeWVmSlo4QWdBQ2p0OElsdw?oc=5",
-      "source": "Briefs Finance",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T23:37:00Z",
-      "collected_at": "2026-12-30T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "08ddfe91ee938ae7",
-      "title": "Anthropic shuts down Claude tracking tool after users cancel subscriptions",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbG1VTEpRWTU1Sm54dTRxbVFCVzBQQjg5cWtTWkQycDlCZk53b3VDcmtwU0RBanlSZldQRDBGVTBUZWNhQzFtS2FMUmV5ZjdBYWdxbHJoQUQ0Q1lOYjVIQ0QyXzdiQjZ6a2tMd0VZZnJINm9RZVltUUMzLVliWjJOTkJ4LWRLZUJReU9TTg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbG1VTEpRWTU1Sm54dTRxbVFCVzBQQjg5cWtTWkQycDlCZk53b3VDcmtwU0RBanlSZldQRDBGVTBUZWNhQzFtS2FMUmV5ZjdBYWdxbHJoQUQ0Q1lOYjVIQ0QyXzdiQjZ6a2tMd0VZZnJINm9RZVltUUMzLVliWjJOTkJ4LWRLZUJReU9TTg?oc=5",
-      "source": "Forbes Australia",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T23:21:00Z",
-      "collected_at": "2026-12-30T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "2474ccf9c103050a",
-      "title": "Anthropic’s New Data Policy for Opus Model Sparks Backlash",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONThXaVNlTFJjdFdwazBVREg5Z0J6c0ZIYUVMLTcwdVh1MzRFUlpTRkRsSmdqNldJUXI2YnJIdDJUb1dnRVdMQTcwRWhyTS1JejREeXNELVpmdWNxMzJJNE1qUGMzR043RUk2bmljdzJ1Y3JLekFlVERhc0xaWUtrUTA1Rk56dzRtMUdLVEdMTXpmazAzN3kzenRlTUVXbWVqSzhXLURNNVZCbVU?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONThXaVNlTFJjdFdwazBVREg5Z0J6c0ZIYUVMLTcwdVh1MzRFUlpTRkRsSmdqNldJUXI2YnJIdDJUb1dnRVdMQTcwRWhyTS1JejREeXNELVpmdWNxMzJJNE1qUGMzR043RUk2bmljdzJ1Y3JLekFlVERhc0xaWUtrUTA1Rk56dzRtMUdLVEdMTXpmazAzN3kzenRlTUVXbWVqSzhXLURNNVZCbVU?oc=5",
-      "source": "The Information",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T22:48:00Z",
-      "collected_at": "2026-12-30T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "7db9c1ded639fd28",
-      "title": "Is there an Umber Finch lawsuit? None filed yet; how to ask Anthropic if Claude scanned your computer",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHU5SnFwVXpUSFFZX3N4ZkYzZWVXb21fQjk3Qm5qZ1VLNnczZVN6dm1KS29mQ3ZsUHhaY2hCckwwSXhvejQwYTNsbjZ2R2ZVdTAyUGxzcWdwaW0tdl8tNFMyang3bDluZ0hpbW4tckdHdktmYWdDUWFkMEhCR1FzRGdjWGFKc05BVzBtY0h5WURJeVNtVnBSX1FTZVJaZTFQMElaTElRaDBPUkxLRGY3S3hGZU1HV2U4cnJ4d1d4MUs?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHU5SnFwVXpUSFFZX3N4ZkYzZWVXb21fQjk3Qm5qZ1VLNnczZVN6dm1KS29mQ3ZsUHhaY2hCckwwSXhvejQwYTNsbjZ2R2ZVdTAyUGxzcWdwaW0tdl8tNFMyang3bDluZ0hpbW4tckdHdktmYWdDUWFkMEhCR1FzRGdjWGFKc05BVzBtY0h5WURJeVNtVnBSX1FTZVJaZTFQMElaTElRaDBPUkxLRGY3S3hGZU1HV2U4cnJ4d1d4MUs?oc=5",
-      "source": "Nacionale",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T22:20:52Z",
-      "collected_at": "2026-12-30T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The report concerns Anthropic and a general AI privacy query without specific geographic limitation to India.",
-      "priority": "Low",
-      "priority_score": 13,
-      "excerpt": "",
-      "companies": [
-        "Anthropic"
-      ],
-      "topics": [
-        "Artificial Intelligence",
-        "Data Privacy",
-        "Claude",
-        "Legal"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T00:34:37Z",
-        "evidence": "headline_only",
-        "reported_facts": "Nacionale reports on whether there is an Umber Finch lawsuit, stating that none has been filed yet. The publisher also offers guidance on how to ask Anthropic if Claude scanned your computer.",
-        "summary": "Nacionale reports that no Umber Finch lawsuit has been filed yet, while providing guidance on how users can ask Anthropic whether Claude scanned their computer. Given that the feed text contains only a headline, the exact context surrounding Umber Finch, the nature of the potential scanning allegation, and the specific inquiry method for Anthropic remain unverified. B2B marketing professionals should treat this as a developing privacy-related query regarding AI tools until primary source details are reviewed.",
-        "why_it_matters": "Questions regarding AI data access, privacy, and scanning capabilities directly impact enterprise trust in AI vendors like Anthropic. B2B marketers utilizing AI models for content generation or data processing must monitor data governance policies and client concerns regarding unauthorized data scanning.",
-        "applications": [
-          "Review internal data privacy policies regarding the use of AI tools like Claude on company machines",
-          "Prepare communication templates to address client questions regarding AI data security and scanning allegations",
-          "Audit current AI deployment practices to ensure compliance with enterprise data handling standards"
-        ],
-        "recommendations": [
-          "Explore vendor trust centres and data privacy documentation to understand Anthropic's data access policies; relevant tool types include privacy management platforms; benefit is ensured data compliance; consider checking specific enterprise agreement clauses.",
-          "Monitor legal updates regarding Umber Finch and Anthropic; relevant tool types include legal news aggregators; benefit is early risk awareness; consider assessing potential impacts on AI adoption timelines.",
-          "Test internal workflows to ensure no unauthorized local file access occurs during AI usage; relevant tool types include endpoint security software; benefit is enhanced security posture; consider coordinating with IT security teams."
-        ],
-        "priority_reason": "The article is currently based on a headline only regarding an unfiled lawsuit and potential privacy queries, offering limited actionable operational details.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article to understand the context of the Umber Finch reference and the specific steps recommended for querying Anthropic about computer scanning."
-      }
-    },
-    {
-      "id": "f7961dd96de1f226",
-      "title": "Anthropic Disables System-Scanning Software on Claude Apps",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcDF3YWZQSHEzY2J0eXhtemw3M01FNXctN2JnNzI4dDFzR3dSaUFrNmJDVEJqU1RsTklyeXIwU0x6OEdRbGJSaUtCQVY4NnpFMW9LTG1TcGhSTHNVeVZRNnFsNEwyREtPQ3kwS0RSRVEtVEN5WE5yT1ZWNmxPMkRaa0VMNVlKNDQ5Ui0wemdaQkdfdG1BVm0tN1JacndZbXBOYVVOdkFnUVVqWFE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcDF3YWZQSHEzY2J0eXhtemw3M01FNXctN2JnNzI4dDFzR3dSaUFrNmJDVEJqU1RsTklyeXIwU0x6OEdRbGJSaUtCQVY4NnpFMW9LTG1TcGhSTHNVeVZRNnFsNEwyREtPQ3kwS0RSRVEtVEN5WE5yT1ZWNmxPMkRaa0VMNVlKNDQ5Ui0wemdaQkdfdG1BVm0tN1JacndZbXBOYVVOdkFnUVVqWFE?oc=5",
-      "source": "CNET",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T22:15:22Z",
-      "collected_at": "2026-12-30T08:30:36Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "8c7bf381c4e8ae3c",
-      "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
-      "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
-      "canonical_url": "https://searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156",
-      "source": "Search Engine Journal",
-      "source_id": "search-engine-journal",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-29T21:25:48Z",
-      "collected_at": "2026-12-30T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The security incident involves Google's core AI models and impacts global users and developers.",
-      "priority": "Low",
-      "priority_score": 8,
-      "excerpt": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities. The post Google Confirms Gemini Code Theft And Anti-Distillation Sampling appeared first on Search Engine Journal .",
-      "companies": [
-        "Google"
-      ],
-      "topics": [
-        "AI Security",
-        "Gemini",
-        "Data Theft",
-        "AI Models"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-30T00:30:49Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "Search Engine Journal reports that Google has confirmed the theft of AI model code. The publisher also notes that Google described measures it takes to prevent the unauthorized replication of its AI capabilities.",
-        "summary": "Search Engine Journal reports that Google has confirmed a security breach involving the theft of its AI model code. Alongside this confirmation, Google outlined measures it employs to prevent the unauthorized replication of its AI capabilities, specifically pointing to anti-distillation sampling. As artificial intelligence models become prime targets for intellectual property theft, major tech providers are increasing their defensive protocols. B2B marketers relying on integrated AI tools should note how security and replication prevention measures might impact ecosystem APIs and feature rollouts.",
-        "why_it_matters": "Security breaches and defensive measures around foundational AI models highlight the increasing value and vulnerability of proprietary AI infrastructure. For B2B marketing operations utilising LLMs and custom AI agents, heightened security could translate to stricter API limits, altered platform terms, or changes in how third-party tools interact with major AI ecosystems.",
-        "applications": [
-          "Audit current dependencies on Google AI models and underlying APIs within marketing automation stacks",
-          "Monitor enterprise vendor agreements for changes regarding data usage and AI model security compliance",
-          "Review internal protocols for handling proprietary customer data passed to third-party AI systems"
-        ],
-        "recommendations": [
-          "Explore enterprise-grade AI contracts with strict data privacy guarantees; Tool types: Legal and vendor management software; Benefit: Mitigates intellectual property and data leakage risks; Implementation consideration: Involve legal counsel to review updated vendor terms.",
-          "Test redundant AI API integrations to prevent workflow disruption; Tool types: Multi-model orchestration platforms; Benefit: Ensures business continuity if primary AI providers change access terms; Implementation consideration: Requires development resources to set up failover logic.",
-          "Audit internal marketing tech stacks for unauthorized or shadow AI usage; Tool types: SaaS discovery and governance tools; Benefit: Improves overall organizational security posture; Implementation consideration: Needs cross-functional alignment between IT and marketing operations."
-        ],
-        "priority_reason": "While significant for security, the short excerpt provides no immediate actionable platform changes for day-to-day B2B marketing operations.",
-        "needs_validation": true,
-        "validation_note": "Verify the full Search Engine Journal article to understand the exact nature of the code theft, the specific anti-distillation methods discussed, and any potential impacts on developer APIs."
-      }
-    },
-    {
-      "id": "4ef0f4bf18b524e5",
-      "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
-      "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/",
-      "canonical_url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-29T18:14:49Z",
-      "collected_at": "2026-12-30T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The startup is headquartered in Bengaluru, India, and targets the Indian market alongside global regions.",
-      "priority": "Medium",
-      "priority_score": 14,
-      "excerpt": "For manufacturers and exporters, compliance is rapidly evolving from a corporate governance priority to a business-critical requirement. As sustainability disclosures, carbon reporting and supply chain regulations become more stringent across global markets, the ability to meet these evolving…",
-      "companies": [
-        "Newtral",
-        "Maruti Suzuki",
-        "Toyota Kirloskar Group",
-        "OLX",
-        "Yara International",
-        "Fidelity Investments",
-        "Entity Data",
-        "Fractal Analytics"
-      ],
-      "topics": [
-        "AI compliance platform",
-        "Sustainability reporting",
-        "Scope 3 emissions",
-        "B2B enterprise marketing"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-30T00:30:40Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that Bengaluru-based startup Newtral, founded in 2022 by Avi Chudasma and Anurag Paul, has developed an AI-powered compliance platform called NOA for manufacturers and exporters. The platform uses an orchestration layer of frontier models like Gemini, Anthropic, and Mistral alongside proprietary open-source workflows to manage sustainability disclosures, carbon accounting, supplier assessments, and procurement workflows. Newtral has raised $600,000 in seed funding from Now Venture Studio and serves over 20 enterprise customers, including Godrej Group, Nykaa, and Metro Brands, with contract sizes ranging from $20,000 to $50,000.",
-        "summary": "Inc42 details how Bengaluru startup Newtral is addressing complex industrial compliance and sustainability reporting challenges through its AI platform, NOA. Co-founded by Avi Chudasma and Anurag Paul, the company consolidates fragmented compliance tasks—such as emissions reporting, supplier audits, and regulatory filings—into a single system that uses an orchestration layer of various frontier LLMs and proprietary document processing workflows. While initially focused on carbon accounting, the platform now manages broader operational compliance for over 20 enterprise clients across India, Europe, the Middle East, and Africa. The article notes that Newtral's growth is propelled by tightening global and domestic regulations like the EU's CBAM and India's BRSR, although the sector still faces structural challenges.",
-        "why_it_matters": "For B2B marketers operating in the manufacturing, supply chain, and enterprise sustainability sectors, the rise of platforms like Newtral highlights a massive shift toward operationalizing ESG data for market access. As enterprise buyers face stricter compliance mandates (such as Scope 3 emissions and cross-border carbon border adjustments), the messaging around B2B offerings must increasingly pivot to demonstrate clear regulatory alignment, risk mitigation, and audit readiness. Marketing teams targeting large industrial accounts must align their value propositions with how cleanly their products integrate into consolidated enterprise compliance and procurement systems.",
-        "applications": [
-          "Refining B2B value propositions to highlight how marketing automation or CRM data integrates with broader enterprise sustainability and compliance workflows.",
-          "Targeting enterprise procurement and sustainability buyers with content focused on reducing supply chain friction and achieving audit readiness.",
-          "Aligning account-based marketing (ABM) campaigns with regulatory deadlines such as India's BRSR or the EU's CBAM for manufacturing and export clients.",
-          "Leveraging customer success data around compliance ROI to create case studies for enterprise software sales cycles."
-        ],
-        "recommendations": [
-          "Explore how your CRM or marketing automation platforms capture and report on supply chain data to support enterprise compliance requirements.",
-          "Test content strategies that address Scope 3 emissions and regulatory hurdles when marketing to manufacturing and export sectors.",
-          "Evaluate enterprise-grade data security and privacy guardrails in your martech stack to assure enterprise buyers that proprietary business data remains protected.",
-          "Collaborate with sales teams to identify key regulatory pain points in target accounts and incorporate them into lead generation messaging."
-        ],
-        "priority_reason": "It offers useful context on how AI compliance platforms are impacting the B2B enterprise manufacturing and supply chain sectors.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "bd9ed4a35f9e9b45",
-      "title": "Anthropic Stock Near $159; Claude Desktop’s Hidden ‘Umber Finch’ Test Pulled",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdmFBdDl6VzQzTVExaF95UjlHdU16QWo1WnA3ZDF0REQxdmI3WFgxNFExczF0YUR1ZXk3TzRmNWd5TVlpMVZlYWRIWllwUXVWY1p4QXFKVFFEaGlCLWljYlR6cVA4T1FXRnF3aEpodnB0d0tFWDhqcF92ZnBzMFVyMjZlZEpSajFqd1VNaURzWjRQT1VpcWM0WGFlUnhrQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdmFBdDl6VzQzTVExaF95UjlHdU16QWo1WnA3ZDF0REQxdmI3WFgxNFExczF0YUR1ZXk3TzRmNWd5TVlpMVZlYWRIWllwUXVWY1p4QXFKVFFEaGlCLWljYlR6cVA4T1FXRnF3aEpodnB0d0tFWDhqcF92ZnBzMFVyMjZlZEpSajFqd1VNaURzWjRQT1VpcWM0WGFlUnhrQQ?oc=5",
-      "source": "FinanceFeeds",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-29T16:33:42Z",
-      "collected_at": "2026-12-29T16:41:56Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic",
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
       }
     }
   ]
