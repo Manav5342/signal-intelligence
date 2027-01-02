@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2027-01-02T08:34:46Z",
-    "last_successful_update": "2027-01-02T08:34:46Z",
+    "generated_at": "2027-01-02T15:44:17Z",
+    "last_successful_update": "2027-01-02T15:44:17Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,24 +18,27 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2027-01-02T08:30:31Z",
-      "finished_at": "2027-01-02T08:34:46Z",
+      "started_at": "2027-01-02T15:38:03Z",
+      "finished_at": "2027-01-02T15:44:17Z",
       "status": "partial",
-      "trigger": "workflow_dispatch",
+      "trigger": "schedule",
       "sources_total": 32,
-      "sources_ok": 31,
-      "sources_failed": 1,
-      "new_articles": 41,
-      "skipped_stale": 2348,
-      "skipped_irrelevant": 167,
+      "sources_ok": 28,
+      "sources_failed": 4,
+      "new_articles": 49,
+      "skipped_stale": 2071,
+      "skipped_irrelevant": 70,
       "invalid_urls": 0,
       "duplicates_merged": 3,
       "ai_processed": 20,
       "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 41,
+      "archived_out": 49,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
+        "source:wati-blog: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Wati+WhatsApp&hl=en-IN&gl=IN&ceid=IN:en",
+        "source:gnews-whatsapp-india: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22WhatsApp+Business%22+OR+%22WhatsApp+marketing%22+India&hl=en-IN&gl=IN&ceid=IN:en",
+        "source:gnews-exchange4media: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aexchange4media.com+marketing&hl=en-IN&gl=IN&ceid=IN:en"
       ]
     },
     "ai_enabled": true,
@@ -43,6 +46,290 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "812ab35525f93dbb",
+      "title": "Anthropic admits Claude sent chat titles to Sift since June 2024",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOelduNFByUWRqQnFNRUdQNi1aOVhKN0lOOUFYZXRBVGlTMUV2b01ua2RvaVJvTW5OdmxUT2NQVE4yNVFWNGZMZHY1NmJ2X3FXcTk0ZnpNQWRqV3Frc3I2Nng3NGMyaWJMNmhjY1l0eWxkZVg4LVpqdWd3cWxORFRCc3ZLQVQ2S0ZfT2cxY1R4WC1iR2xNZ2dRZGhCeU5tVG8?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOelduNFByUWRqQnFNRUdQNi1aOVhKN0lOOUFYZXRBVGlTMUV2b01ua2RvaVJvTW5OdmxUT2NQVE4yNVFWNGZMZHY1NmJ2X3FXcTk0ZnpNQWRqV3Frc3I2Nng3NGMyaWJMNmhjY1l0eWxkZVg4LVpqdWd3cWxORFRCc3ZLQVQ2S0ZfT2cxY1R4WC1iR2xNZ2dRZGhCeU5tVG8?oc=5",
+      "source": "Dealroom",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T15:13:39Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "001eb18f35418d97",
+      "title": "Anthropic issues apology after Claude chat and location leak to outsider: ‘Shouldn’t have sent it’",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTHlROW8tajA4Y1h6WU02bWtjMHJ2UDNpNmhXbjMwNEY1clNqR0k2dE03YXc2T1YxM1U5OTU5STJpaHl3dHkxM3VDTFRrQ285U2QxTVRQNTVDM0pSdzFqNFF5WkVJVi03Tl95V2JYcjN2bnJ6V29qUVp5Qk85UmlRWjlvQndBOWJyYl9ETGNUcm1ab1E2dXRqR3FhWUV2dkRMMS1SeEh1ZWZoTjF0V2RZZGVHQTJ1bDBZUjhHbHVTN2RYbFUtRzVnOEZrY0ktT0s5OTZFcHl4RzhtVHlJd1lPb1V0VHI2VjhkLWRv0gHwAUFVX3lxTE5qVHAtb2VFNXMxelBXVHQ3YnEyS0I2WERJS2NOdXZkRkc5WWFYbTVtQUV4cTdCSjFVV1ZDYXMyZ0hzb2JfemR2NmV5bENObkRDSHFqV0thc0lHX2s0VDJWTVlJNXRWV2pST2lIWVBfYzlDVUJuNmR3b014WXN4N2ZyN2hMcWJGc2szdnVIZGRuQ190Sm5WUUxwd1dhUlkyYjg1UzZOZFNTSTczazItM1NGS0Jqcl8xbllHUERtVmp3OG9jUWN4cGhQamp6RFlsRVF6a3FzMU9yaXByT2ZoX1ptamxGN2FtRUJNd2J0aUlsZA?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTHlROW8tajA4Y1h6WU02bWtjMHJ2UDNpNmhXbjMwNEY1clNqR0k2dE03YXc2T1YxM1U5OTU5STJpaHl3dHkxM3VDTFRrQ285U2QxTVRQNTVDM0pSdzFqNFF5WkVJVi03Tl95V2JYcjN2bnJ6V29qUVp5Qk85UmlRWjlvQndBOWJyYl9ETGNUcm1ab1E2dXRqR3FhWUV2dkRMMS1SeEh1ZWZoTjF0V2RZZGVHQTJ1bDBZUjhHbHVTN2RYbFUtRzVnOEZrY0ktT0s5OTZFcHl4RzhtVHlJd1lPb1V0VHI2VjhkLWRv0gHwAUFVX3lxTE5qVHAtb2VFNXMxelBXVHQ3YnEyS0I2WERJS2NOdXZkRkc5WWFYbTVtQUV4cTdCSjFVV1ZDYXMyZ0hzb2JfemR2NmV5bENObkRDSHFqV0thc0lHX2s0VDJWTVlJNXRWV2pST2lIWVBfYzlDVUJuNmR3b014WXN4N2ZyN2hMcWJGc2szdnVIZGRuQ190Sm5WUUxwd1dhUlkyYjg1UzZOZFNTSTczazItM1NGS0Jqcl8xbllHUERtVmp3OG9jUWN4cGhQamp6RFlsRVF6a3FzMU9yaXByT2ZoX1ptamxGN2FtRUJNd2J0aUlsZA?oc=5",
+      "source": "Livemint",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T15:03:40Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "9562ab54b3b83e43",
+      "title": "AI agents harvest 23,926 WhatsApp Business tokens across 55 partners",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNazhTb1BJWDBGRERMekN3bDhfRHUwNi1qOUM3aDhiU0VOT0w0Qm11UTloU3lGVTdPcnhHb1hxdkJvUUFBZUxmOFRWMlZobF9NZ1NMekh1eG1BT1JPOHRkcWFyV0VWNVJPMVdJRG1uN2MzSG5zMlg2RzVuaV92SmVsak5mdXYxeDJJclNWVDJ3NnhCZw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNazhTb1BJWDBGRERMekN3bDhfRHUwNi1qOUM3aDhiU0VOT0w0Qm11UTloU3lGVTdPcnhHb1hxdkJvUUFBZUxmOFRWMlZobF9NZ1NMekh1eG1BT1JPOHRkcWFyV0VWNVJPMVdJRG1uN2MzSG5zMlg2RzVuaV92SmVsak5mdXYxeDJJclNWVDJ3NnhCZw?oc=5",
+      "source": "MLQ.ai",
+      "source_id": "gnews-whatsapp-global",
+      "via": "Google News: WhatsApp Business",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T14:03:45Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "whatsapp",
+      "category_label": "WhatsApp Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "whatsapp",
+        "whatsapp business"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "ab9fc8ec54cd7502",
+      "title": "4 Unique Claude AI Features You Should Be Using",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNDg0c2g4blFhdmpGT3NpcXBZUGVCNnpVSmVlRUpjWVhPMkN6aFVXYl9JdFFQS2xnaFNwUXZKQkVBcUNsQW1YY3VLRXJIYk5ETDY1akpBSTZ3RnlBeDYzekRKVnhySEVkb2JiNGFyTEtlQ1picEhwR3ZjNERfeWhaaw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNDg0c2g4blFhdmpGT3NpcXBZUGVCNnpVSmVlRUpjWVhPMkN6aFVXYl9JdFFQS2xnaFNwUXZKQkVBcUNsQW1YY3VLRXJIYk5ETDY1akpBSTZ3RnlBeDYzekRKVnhySEVkb2JiNGFyTEtlQ1picEhwR3ZjNERfeWhaaw?oc=5",
+      "source": "Engadget",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T13:15:00Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 7,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "901ab920e91b159f",
+      "title": "CloudSEK says hackers harvested more than 23,926 WhatsApp Business tokens",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3ZDaGFJZXA3UnBKQXhjOVlmQ0pXMml6RHA2cjZNUDdDQ2V4aG1kWXUxWHlaNUR2NEQ2ckh3bTFKTmpzbEhVVW11RU9FVTRPUTVVdmFLV2RidmcyUFE3cTRYZ3ROLUlzMGMzSnVqZGtESTFqR2YyZkxtb0FVTHZ4blk5aw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3ZDaGFJZXA3UnBKQXhjOVlmQ0pXMml6RHA2cjZNUDdDQ2V4aG1kWXUxWHlaNUR2NEQ2ckh3bTFKTmpzbEhVVW11RU9FVTRPUTVVdmFLV2RidmcyUFE3cTRYZ3ROLUlzMGMzSnVqZGtESTFqR2YyZkxtb0FVTHZ4blk5aw?oc=5",
+      "source": "Crypto Briefing",
+      "source_id": "gnews-whatsapp-global",
+      "via": "Google News: WhatsApp Business",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T12:57:18Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "whatsapp",
+      "category_label": "WhatsApp Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "whatsapp",
+        "whatsapp business"
+      ],
+      "also_covered_by": [],
+      "url_check": "restricted",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "a276b986eb609753",
+      "title": "Anthropic: Oops! We Shared Your Claude Data by Accident",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVkh4OHRIX1p5WG8tQTM3Y3pJNmFSOUpabmhkdDl5b3JiWVJucTJJd19SNHFtNnhwYmZJZGstQkFiTWptaVhUT0VLMEx0OHJ2d2dKUEUyMXhORnFTb25XWXZwdDFfemlxSHN4bzZwb0RfWWxhRDZrcGJfVm5jdkI5ZFZjanZPbW8?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVkh4OHRIX1p5WG8tQTM3Y3pJNmFSOUpabmhkdDl5b3JiWVJucTJJd19SNHFtNnhwYmZJZGstQkFiTWptaVhUT0VLMEx0OHJ2d2dKUEUyMXhORnFTb25XWXZwdDFfemlxSHN4bzZwb0RfWWxhRDZrcGJfVm5jdkI5ZFZjanZPbW8?oc=5",
+      "source": "PCMag",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T12:47:06Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "e6a068fb573dd068",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVl6cnQtRnhvSE4td0pFajh0bS1xOVJUaDhtWnBtY0lwa1doMGtqZUM4QUxJZUw0OHo1WWdxUUxIOHVORmVoZXlVRkxlVXpWNjZ0aWk4ejdudkNuazRzOHlyYjVyX0xsd2EyMlhRdjk3SE43QWRObnJmay1MOC04Y0NsRkk?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVl6cnQtRnhvSE4td0pFajh0bS1xOVJUaDhtWnBtY0lwa1doMGtqZUM4QUxJZUw0OHo1WWdxUUxIOHVORmVoZXlVRkxlVXpWNjZ0aWk4ejdudkNuazRzOHlyYjVyX0xsd2EyMlhRdjk3SE43QWRObnJmay1MOC04Y0NsRkk?oc=5",
+      "source": "The Hacker News",
+      "source_id": "gnews-whatsapp-global",
+      "via": "Google News: WhatsApp Business",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T12:25:00Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "whatsapp",
+      "category_label": "WhatsApp Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "whatsapp",
+        "whatsapp business"
+      ],
+      "also_covered_by": [
+        {
+          "source": "London School of Business and Research (LSBR)",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZkdLbFVVaDFib0VOOExUX0Y0X0ZfZzRFY1VSUk02MVhBeFJPaEp4X1UtOVNySHBGWXptWU4way1iTm83Ti1QRjhBZVJ0emxFcVEweklGQm90QlJ2Q2ZVWnNxMzV5YmNvUDFSYWx3UU1zZ1czbDFEOWxISUdNaVJvS0NFWE1RYXE1LWlIUFh2V2E0TG52ckNjaVRfTTQ1N2xfYkNEU2JLdl9ST1dUYnc?oc=5",
+          "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses"
+        }
+      ],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "f3ec53e32f8c578c",
+      "title": "2 lawsuits in 1 week: Anthropic sued over Claude data sent to third party for 2.5 yrs",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdElQS2JsQVEzcDd3a1E5OVc3TURBUHowQWRLVERUNDBtMXJOMWZ4WDZycEw0RW1xUnZybUE2UkxIV2lwMC1VX1BDcnpPX2Vrd0JaUVY0WTZuSzhBdElMcUJScW1YUzl2VGQwZHR1bjJ6OXBjM2xCbFV3LXByMHJsMDg1eGdWNnJRX2pOWk1jaHJiVE0ydHZtc2pwbGltUE1pUzFpTEJjWEE2VHdKbGRBRGM0N2pTZE9qekhKclh4VHRTT2N5U2VfWmVrNVV5WmtEZHRYcGJkQ2p1NW5UUGtZcjBiLWPSAeoBQVVfeXFMTUY5Z3RGQ1hhUmpqdWE2dmQ5TEctakM5NnVaSklNaHpTbkk1eWowVjVrNVdWVVFDX3o0SGNud3JmaEdHWHpoSXU5bWJxUHhtM1FvLUlTOTk2dS03TmNVNzlXdFhFNzRLVHludHFDLVZWcTc1dXZybG5LdU53eS1uNU9yN0ZLOVhFMVFGNE83TnFpRHBRNGZNNURsbWpiQllXcHJnX3BiemU5SFlVTVg5bERxa0J2U2plUlNPSTdXRE42X3FjMTdqSEZ1aE1QdXRjaGdueDZvS1VFdkktaG4tS2Y0aWphNVZsVnZn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdElQS2JsQVEzcDd3a1E5OVc3TURBUHowQWRLVERUNDBtMXJOMWZ4WDZycEw0RW1xUnZybUE2UkxIV2lwMC1VX1BDcnpPX2Vrd0JaUVY0WTZuSzhBdElMcUJScW1YUzl2VGQwZHR1bjJ6OXBjM2xCbFV3LXByMHJsMDg1eGdWNnJRX2pOWk1jaHJiVE0ydHZtc2pwbGltUE1pUzFpTEJjWEE2VHdKbGRBRGM0N2pTZE9qekhKclh4VHRTT2N5U2VfWmVrNVV5WmtEZHRYcGJkQ2p1NW5UUGtZcjBiLWPSAeoBQVVfeXFMTUY5Z3RGQ1hhUmpqdWE2dmQ5TEctakM5NnVaSklNaHpTbkk1eWowVjVrNVdWVVFDX3o0SGNud3JmaEdHWHpoSXU5bWJxUHhtM1FvLUlTOTk2dS03TmNVNzlXdFhFNzRLVHludHFDLVZWcTc1dXZybG5LdU53eS1uNU9yN0ZLOVhFMVFGNE83TnFpRHBRNGZNNURsbWpiQllXcHJnX3BiemU5SFlVTVg5bERxa0J2U2plUlNPSTdXRE42X3FjMTdqSEZ1aE1QdXRjaGdueDZvS1VFdkktaG4tS2Y0aWphNVZsVnZn?oc=5",
+      "source": "India Today",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T10:48:20Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bd60fae2ade1614c",
+      "title": "Large-scale AI attack on WhatsApp Business partners: 16,000+ organisations exposed",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNalpHakhWWkVMOG9lSDlyeTRNTW9fRk8ySzl5UThTV3RLakhEdjZfNEtrZC1hLVFnbjVFaDhodmNyQ0lleUtuTXJGcnB3VzNiNDh3Tl9hazVacy1udExTcUZPcGRya1puazV0LUdWRkgtUzdPUUFraUtKTXA4cGdLVnJmZkI3Yi0wSnVWbk5fYVI4Q3pmQ0hZb0JjTjRZSEV0V0N5eGR4cmZrZ0pKaTVv?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNalpHakhWWkVMOG9lSDlyeTRNTW9fRk8ySzl5UThTV3RLakhEdjZfNEtrZC1hLVFnbjVFaDhodmNyQ0lleUtuTXJGcnB3VzNiNDh3Tl9hazVacy1udExTcUZPcGRya1puazV0LUdWRkgtUzdPUUFraUtKTXA4cGdLVnJmZkI3Yi0wSnVWbk5fYVI4Q3pmQ0hZb0JjTjRZSEV0V0N5eGR4cmZrZ0pKaTVv?oc=5",
+      "source": "CloudSEK",
+      "source_id": "gnews-whatsapp-global",
+      "via": "Google News: WhatsApp Business",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T10:35:54Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "whatsapp",
+      "category_label": "WhatsApp Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "whatsapp",
+        "whatsapp business"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
     {
       "id": "3e21da770fc60f90",
       "title": "Indian alternative to WhatsApp and Telegram could emerge in 2027: Ashwini Vaishnaw",
@@ -451,7 +738,13 @@
         "anthropic",
         "claude"
       ],
-      "also_covered_by": [],
+      "also_covered_by": [
+        {
+          "source": "DNE Africa",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05ZldfcFZHeEJpR3dXTlFNRHJuem4wQ3BLNGpBYTM5WUcwQTJoRTJQcC1mLVJLRXFLZGxMSl9wMVFERFV6azhWN3FzTE1aRmoxNV8xYXpJNVhtU0JFdlYxS1c1YnRKeGVtNlE?oc=5",
+          "title": "Claude chat titles sent to Sift for over 2 years"
+        }
+      ],
       "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
@@ -482,6 +775,34 @@
         "anthropic",
         "claude"
       ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "90d2270ebe620711",
+      "title": "Sameer Datta - Founder & CEO, OnDot Media",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8xMjQzd196MUhIUUtaenQzb2k1ZHZ4LTVFQV9mVjBYQjFWb0lpX1JiQVhmTDk3RTVNdU1OZ1VDZnFBSUFhR1lF?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8xMjQzd196MUhIUUtaenQzb2k1ZHZ4LTVFQV9mVjBYQjFWb0lpX1JiQVhmTDk3RTVNdU1OZ1VDZnFBSUFhR1lF?oc=5",
+      "source": "yespress.io",
+      "source_id": "gnews-b2b",
+      "via": "Google News: B2B marketing",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T01:34:18Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 4,
+      "excerpt": "",
+      "companies": [],
+      "topics": [],
       "also_covered_by": [],
       "url_check": "valid",
       "classification": "rules",
@@ -1175,6 +1496,37 @@
       }
     },
     {
+      "id": "0d10452282ee9318",
+      "title": "USING VIDEO TO DRIVE ACCOUNT BASED MARKETING (ABM) CAMPAIGNS",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVB5UlozRTlKenBSRTRDTl81bDFWOTMxTUppLVpjZi0zYXI3OWFiNlNhTU82YTM4RkFGR2hBb0hZbnNoLWFaNkUzTVBQLWNyeVVHdnByQ3ZUVS1zeERVZWF2bW9wLUg3Nms4SV9abEtIZW1aMzZMM2NzV0xNZ2Y4c29JcWJRNHBlcXAtM1FBVGVPWDNKWGlPM2tuaGw?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVB5UlozRTlKenBSRTRDTl81bDFWOTMxTUppLVpjZi0zYXI3OWFiNlNhTU82YTM4RkFGR2hBb0hZbnNoLWFaNkUzTVBQLWNyeVVHdnByQ3ZUVS1zeERVZWF2bW9wLUg3Nms4SV9abEtIZW1aMzZMM2NzV0xNZ2Y4c29JcWJRNHBlcXAtM1FBVGVPWDNKWGlPM2tuaGw?oc=5",
+      "source": "CMS Critic",
+      "source_id": "gnews-b2b",
+      "via": "Google News: B2B marketing",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T15:56:03Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "account based marketing",
+        "abm"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "64877dacfa41afde",
       "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
       "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
@@ -1564,6 +1916,36 @@
         "priority_reason": "While it highlights important enterprise security risks, the lack of operational details in the excerpt limits immediate tactical changes.",
         "needs_validation": true,
         "validation_note": "Verify the full article on The Decoder to understand the exact scope, data types involved, and security implications of the Claude data leak linked to Sift."
+      }
+    },
+    {
+      "id": "855ab35aba67e043",
+      "title": "Lead Gear B2B Marketing",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uaEh3V2I0NlBnd2M5LXlnV2JYZ1ZpajlKU2pTNDRMUnl3akxLU3RkdlQ4VXozWW14cVVsOTBpV09WcnFwTjd3clpTN3pWNTc3Z3hwWFp3?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uaEh3V2I0NlBnd2M5LXlnV2JYZ1ZpajlKU2pTNDRMUnl3akxLU3RkdlQ4VXozWW14cVVsOTBpV09WcnFwTjd3clpTN3pWNTc3Z3hwWFp3?oc=5",
+      "source": "yespress.io",
+      "source_id": "gnews-b2b",
+      "via": "Google News: B2B marketing",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T08:00:00Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "b2b"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -2408,6 +2790,36 @@
       }
     },
     {
+      "id": "edf603bab43b7aef",
+      "title": "HUBSPOT, INC. (HUBS) Stock Price and Data",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vWHNQVndzVjJQd0lFbHBvaTJ3WHQyajdKSW1PWmp6elB5blYyamhoSXFjLVczZk56VWxzNDFYd3NyZEtTREJHT0FZRzdtV296T3lQM09oQ3VxZ202RkhZWTNSUWRnODlI?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vWHNQVndzVjJQd0lFbHBvaTJ3WHQyajdKSW1PWmp6elB5blYyamhoSXFjLVczZk56VWxzNDFYd3NyZEtTREJHT0FZRzdtV296T3lQM09oQ3VxZ202RkhZWTNSUWRnODlI?oc=5",
+      "source": "Business Insider",
+      "source_id": "gnews-hubspot",
+      "via": "Google News: HubSpot",
+      "credibility": "aggregator",
+      "published_at": "2027-01-01T01:14:02Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "analytics",
+      "category_label": "Marketing Analytics",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "hubspot"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "a925fd6357d78fbc",
       "title": "Claude 5.6 Gives Shorter, Less Informative Replies in Test",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzJNVnhxdDdnSVprQURhUWRJanpBU01UNS0wQS1yTk1mWTJjX3pfTXhsbk1oRF9MY2E2ZHZRYXZ4bjIxbWE3TnAtUUtmWDNZV2JfRmNocUpOTGtMcHE0cWhLcmNwWlNSbzViVFpfRVJ6S01JSnJrWW1WVDRmNGZtMGhMNlJ5VWxhV3kyNlJYbEhUdkZpRHc?oc=5",
@@ -3108,6 +3520,36 @@
         "priority_reason": "The headline describes a corporate dispute rather than a direct platform or policy change affecting B2B marketing execution.",
         "needs_validation": true,
         "validation_note": "Verify the full article to understand the context of how SpaceX used Anthropic's AI, the nature of the dispute, and the role of TeraWulf."
+      }
+    },
+    {
+      "id": "3622c94f56d801a1",
+      "title": "Should an AI Agent Count as a Lead? B2B Marketing with Matt Heinz",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zdE5vWjRqcm13d2ktZEFPelVvUlRhWUNXcTBJUUUzMTktei04RzB5aDJOSXlmZXAtUFdn?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zdE5vWjRqcm13d2ktZEFPelVvUlRhWUNXcTBJUUUzMTktei04RzB5aDJOSXlmZXAtUFdn?oc=5",
+      "source": "Howl.link",
+      "source_id": "gnews-b2b",
+      "via": "Google News: B2B marketing",
+      "credibility": "aggregator",
+      "published_at": "2026-12-31T14:20:39Z",
+      "collected_at": "2027-01-02T15:38:03Z",
+      "category": "b2b",
+      "category_label": "B2B Marketing",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Low",
+      "priority_score": 5,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "b2b"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -4222,727 +4664,6 @@
         "priority_reason": "The feed text is headline-only with no concrete operational, platform, or policy details provided to act upon immediately.",
         "needs_validation": true,
         "validation_note": "Verify the full text of the original Exchange4Media article to determine which companies are being acquired and the specific timeline details."
-      }
-    },
-    {
-      "id": "36578d86ee8c7134",
-      "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
-      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/articleshow/137185901.cms",
-      "source": "Economic Times Tech",
-      "source_id": "et-tech",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-31T02:09:00Z",
-      "collected_at": "2026-12-31T07:01:50Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The report concerns US-based artificial intelligence companies Alphabet and Anthropic, impacting the global AI ecosystem.",
-      "priority": "Medium",
-      "priority_score": 12,
-      "excerpt": "On Tuesday, Alphabet unit Google said in a blog post that an attacker on December 24 and 25 stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Experts said this was the first disclosed theft of AI technology from a major Silicon Valley firm.",
-      "companies": [
-        "Anthropic",
-        "Google",
-        "Alphabet"
-      ],
-      "topics": [
-        "artificial intelligence",
-        "cyber security",
-        "data breach",
-        "AI models"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T07:02:06Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "Economic Times Tech reports that an unnamed source stated Anthropic experienced unsuccessful hacking attempts around the same time as a Google AI breach. Additionally, Alphabet's Google disclosed in a blog post that an attacker stole software code from two recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, on December 24 and 25. Experts noted this incident represents the first disclosed theft of AI technology from a major Silicon Valley firm.",
-        "summary": "Economic Times Tech reports that Anthropic faced unsuccessful hacking attempts concurrently with a security breach at Google, where attackers stole source code for its Gemini 4 Hydrogen and Gemini 4 Carbon AI models. This event marks the first publicly disclosed theft of proprietary AI technology from a major Silicon Valley enterprise. While the report focuses on security breaches at leading AI labs, it underscores the escalating cyber threats targeting core generative AI infrastructure. B2B marketers utilizing third-party AI tools and proprietary LLMs must take note of these growing vulnerabilities in the AI supply chain.",
-        "why_it_matters": "As major AI providers face targeted cyber attacks and code thefts, B2B marketers must evaluate the security posture of their martech and AI vendors. Compromises in foundational models could expose proprietary marketing data, custom prompts, and customer insights integrated via API. Ensuring robust data governance and vendor risk management is critical as reliance on generative AI deepens.",
-        "applications": [
-          "Audit current AI vendors and large language model providers for their security compliance and incident response protocols",
-          "Review internal data handling policies to ensure sensitive customer PII or proprietary campaign logic is not exposed to insecure third-party AI endpoints",
-          "Assess data privacy agreements with marketing automation platforms that incorporate proprietary AI models"
-        ],
-        "recommendations": [
-          "Explore vendor security certifications (such as SOC 2 Type II) to evaluate AI partner risk; expected benefit is reduced exposure to data breaches; implementation requires collaboration with IT security teams.",
-          "Test enterprise-grade, isolated AI instances rather than public consumer tiers; expected benefit is enhanced data privacy and code protection; implementation requires reviewing current API contracts and pricing.",
-          "Review data retention policies across all AI-driven marketing tools; expected benefit is minimization of stored corporate intelligence; implementation requires coordination between marketing operations and legal teams."
-        ],
-        "priority_reason": "While it highlights growing AI security risks relevant to enterprise tech stacks, it does not immediately change day-to-day campaign execution.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article to confirm specific details regarding Anthropic's reported hacking attempts and any implications for enterprise customers."
-      }
-    },
-    {
-      "id": "68220e24667e3d93",
-      "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
-      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms",
-      "canonical_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/articleshow/137185785.cms",
-      "source": "Economic Times Tech",
-      "source_id": "et-tech",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-31T01:53:22Z",
-      "collected_at": "2026-12-31T07:01:50Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The development concerns global AI companies and general artificial intelligence training methodologies without specific focus on India.",
-      "priority": "Low",
-      "priority_score": 8,
-      "excerpt": "\"Some microscopic number of Anthropic coding examples is irrelevant,\" compared with the roughly 130 trillion tokens that are used to train Grok, the SpaceX and Tesla CEO wrote on X, referring to a unit of measuring data in AI.",
-      "companies": [
-        "Anthropic",
-        "SpaceX",
-        "Tesla"
-      ],
-      "topics": [
-        "AI Training",
-        "Large Language Models",
-        "Grok",
-        "Data Governance"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T07:02:26Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "Economic Times Tech reports that Elon Musk downplayed the use of Anthropic's AI to train Grok. Musk wrote on X that any Anthropic coding examples used represented a microscopic and irrelevant amount compared to the approximately 130 trillion tokens utilised to train Grok.",
-        "summary": "Economic Times Tech reports that Elon Musk has dismissed the significance of using Anthropic's AI models to train Grok. Writing on X, Musk stated that the volume of Anthropic coding examples was microscopic and practically irrelevant next to the 130 trillion tokens dedicated to training Grok. This commentary sheds light on the vast scale of data ingestion involved in training large language models like Grok, contrasting small subsets with total dataset volumes.",
-        "why_it_matters": "For B2B marketers leveraging generative AI tools and custom models, discussions around training data composition highlight ongoing debates regarding model provenance and data sourcing. Understanding the sheer scale of tokens required for frontier models contextualises how minor data inputs influence overall AI output quality and performance.",
-        "applications": [
-          "Audit proprietary datasets used to train or fine-tune custom B2B marketing models against total token volumes.",
-          "Evaluate third-party AI vendor transparency regarding training data sources and data ingestion ratios.",
-          "Monitor enterprise messaging around AI model training claims for brand and compliance assurance."
-        ],
-        "recommendations": [
-          "Explore data governance tool types to map your organisation's AI training data pipelines; benefit is improved compliance and risk management; implementation consideration requires cross-functional alignment with legal and engineering teams.",
-          "Test documentation processes for AI-driven lead scoring or content generation models; benefit is greater clarity on model provenance; implementation consideration involves standardising metadata tagging.",
-          "Review vendor contracts for AI-powered marketing automation tools regarding training data transparency; benefit is mitigation of intellectual property risks; implementation consideration entails legal review of terms of service."
-        ],
-        "priority_reason": "It is a qualitative commentary on AI model training scales rather than a platform or policy change affecting daily marketing operations.",
-        "needs_validation": true,
-        "validation_note": "Verify the full Economic Times Tech article to check for any broader context regarding copyright disputes or specific data scraping allegations."
-      }
-    },
-    {
-      "id": "f7c0d3e1ebd37ceb",
-      "title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTcwdV83U0o1S0RDNUdoSkpkZmpvLWlDLVlpUkpjel8ySnU4V0ZTWkRWTkh0ZUlaTndXWmlXVDZrV3ZXQjBXbE81VGp3TzM0YlNwRW9qRTEtZVFfSkRydDlsRlVXelRES0daT2hrUDBMWmZVdG00dl9nX2QyZURqQ1JZc215WkQ0ZEJ6aEdjc19xeHdacGpDTXFRUjdwaW82clI4dHdVTERaNFZkZmloVFdGYzVQcXRLSEE?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTcwdV83U0o1S0RDNUdoSkpkZmpvLWlDLVlpUkpjel8ySnU4V0ZTWkRWTkh0ZUlaTndXWmlXVDZrV3ZXQjBXbE81VGp3TzM0YlNwRW9qRTEtZVFfSkRydDlsRlVXelRES0daT2hrUDBMWmZVdG00dl9nX2QyZURqQ1JZc215WkQ0ZEJ6aEdjc19xeHdacGpDTXFRUjdwaW82clI4dHdVTERaNFZkZmloVFdGYzVQcXRLSEE?oc=5",
-      "source": "SiliconANGLE",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T23:37:00Z",
-      "collected_at": "2026-12-31T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The report involves US-headquartered global entities (SpaceX and Anthropic) without specific focus on the Indian market.",
-      "priority": "Low",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [
-        "SpaceX",
-        "Anthropic"
-      ],
-      "topics": [
-        "AI models",
-        "Enterprise security",
-        "Artificial intelligence",
-        "Governance"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T00:35:00Z",
-        "evidence": "headline_only",
-        "reported_facts": "SiliconANGLE reports that SpaceX suspended employees' access to Anthropic models over AI distillation. No further details were provided in the syndicated feed text.",
-        "summary": "SiliconANGLE reports that SpaceX has blocked its employees from accessing Anthropic models due to concerns regarding AI distillation. Since the provided feed only contains the headline, precise technical details regarding the specific models involved or the nature of the alleged distillation activity remain unconfirmed. This development highlights growing corporate sensitivity around how enterprise AI models are used to train or refine competing systems. B2B marketers should note how enterprise governance and data security policies around proprietary AI tools are tightening.",
-        "why_it_matters": "As high-profile enterprises like SpaceX enforce strict access controls on third-party AI models, B2B marketers must be increasingly mindful of enterprise data governance, intellectual property boundaries, and acceptable use policies when deploying generative AI tools for campaign creation or data processing. Such restrictions signal that large enterprise clients will scrutinize vendor and platform AI practices more rigorously.",
-        "applications": [
-          "Audit internal usage guidelines for generative AI tools used in content creation and lead generation workflows.",
-          "Review enterprise contracts and terms of service regarding data usage, training rights, and model distillation clauses.",
-          "Ensure marketing analytics and CRM automation tools comply with stringent corporate data privacy and security standards.",
-          "Monitor enterprise client security requirements concerning third-party AI integrations."
-        ],
-        "recommendations": [
-          "Explore enterprise-grade AI platforms with clear data privacy guarantees; benefit is reduced compliance risk; consideration is verifying proprietary data handling terms.",
-          "Test internal AI governance frameworks; benefit is alignment with tightening corporate security postures; consideration is cross-functional review with legal and IT.",
-          "Review all third-party martech vendor agreements for AI data training clauses; benefit is preempting unexpected service restrictions; consideration is potential need for alternative tool procurement."
-        ],
-        "priority_reason": "The headline indicates an enterprise security action against a specific AI vendor, which has limited immediate operational impact on day-to-day B2B marketing execution.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article to understand the context of the AI distillation claims, the specific Anthropic models affected, and any implications for enterprise AI deployment."
-      }
-    },
-    {
-      "id": "8bc51c8a4cabaacb",
-      "title": "Anthropic scrambles to win back trust after Claude app test",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWExLZlctTDc4SUZuUjJfRnBIVmN6M2lBQ1NiX0ZsSFZzclhZWndvTzY4UmE0WGV0VkI1ZUtGU1QxZkxiNEp4dGVMNGVMcHhTcXFSOTNyNTFHN1NSanI0SXdzMVMwYk9wcnVWRmhLaE1HSG85elBTRmxiMy1qckJnWGgyMmRIS2lxZG40?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWExLZlctTDc4SUZuUjJfRnBIVmN6M2lBQ1NiX0ZsSFZzclhZWndvTzY4UmE0WGV0VkI1ZUtGU1QxZkxiNEp4dGVMNGVMcHhTcXFSOTNyNTFHN1NSanI0SXdzMVMwYk9wcnVWRmhLaE1HSG85elBTRmxiMy1qckJnWGgyMmRIS2lxZG40?oc=5",
-      "source": "Yahoo Finance Singapore",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T23:17:00Z",
-      "collected_at": "2026-12-31T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The development concerns a major global artificial intelligence provider without any specific restriction to the Indian market mentioned in the headline.",
-      "priority": "Low",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [
-        "Anthropic"
-      ],
-      "topics": [
-        "artificial intelligence",
-        "trust and safety",
-        "vendor management",
-        "risk management"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T00:35:15Z",
-        "evidence": "headline_only",
-        "reported_facts": "Yahoo Finance Singapore reports that Anthropic is scrambling to win back trust following a Claude app test. No further details, metrics, dates, or specific event descriptions are provided in the syndicated text.",
-        "summary": "Yahoo Finance Singapore reports that Anthropic is attempting to restore user and market trust following a recent test of its Claude application. Because the feed contains only a headline, the exact nature of the app test and the reasons for the loss of trust remain unknown in the provided text. Any operational impact on marketing applications utilizing Claude depends entirely on the undisclosed details of this testing incident.",
-        "why_it_matters": "Incidents that damage trust in foundational AI providers can introduce sudden risks for B2B marketers relying on their APIs or applications for automated workflows, customer communication, and content generation. Marketers must monitor how AI vendors handle reliability and data handling issues to ensure client trust is not compromised by third-party tool failures.",
-        "applications": [
-          "Audit current B2B workflows and automated messaging sequences that depend on Anthropic's Claude to assess potential vulnerabilities.",
-          "Review data privacy and security compliance measures for any AI tools integrated into CRM and lead generation pipelines.",
-          "Prepare contingency plans to temporarily switch to alternative LLM providers if platform reliability or trust concerns escalate."
-        ],
-        "recommendations": [
-          "Explore multi-LLM orchestration tool types to diversify dependencies; likely benefit is reduced operational risk; implementation consideration requires updating API routing logic.",
-          "Monitor official Anthropic communications and independent tech journalism; likely benefit is early visibility into potential service disruptions; implementation consideration involves assigning a team member to track vendor news.",
-          "Test backup generative AI models for ongoing content and email campaign generation tasks; likely benefit is zero downtime during platform incidents; implementation consideration includes prompt engineering adjustments for different models."
-        ],
-        "priority_reason": "The syndicated text consists solely of a headline without context on the scale, nature, or operational impact of the incident.",
-        "needs_validation": true,
-        "validation_note": "Read the full article on Yahoo Finance Singapore to verify what the Claude app test entailed, why trust was lost, and whether it impacts commercial API users."
-      }
-    },
-    {
-      "id": "4afcd9149c3d10be",
-      "title": "Anthropic Staffer Calls Claude 5.6 DNA Block a False Positive",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1Exd0V4bFZNZTQ2UVpNREVESXFFUmRWZ2VHWUpWMmtEQmItWFBWb0Vqb0Q0NlBYc1dFdVk4eVJleW5walR4U3hMMUZrdXdkX3RheEZIZVFrT2c4LXM5MlJJZml5bVlaRUlkZkdHUkVXVUdVU3ZNZ3ZmZE5jb29SejVCRnMyZWtrZTU0Z3hzS04?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1Exd0V4bFZNZTQ2UVpNREVESXFFUmRWZ2VHWUpWMmtEQmItWFBWb0Vqb0Q0NlBYc1dFdVk4eVJleW5walR4U3hMMUZrdXdkX3RheEZIZVFrT2c4LXM5MlJJZml5bVlaRUlkZkdHUkVXVUdVU3ZNZ3ZmZE5jb29SejVCRnMyZWtrZTU0Z3hzS04?oc=5",
-      "source": "AI Weekly",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T22:58:25Z",
-      "collected_at": "2026-12-31T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The development concerns an Anthropic AI model update with worldwide usage.",
-      "priority": "Low",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [
-        "Anthropic"
-      ],
-      "topics": [
-        "AI",
-        "Claude",
-        "False Positive",
-        "Model Stability"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T00:35:29Z",
-        "evidence": "headline_only",
-        "reported_facts": "AI Weekly reports that an Anthropic staffer described the Claude 5.6 DNA block as a false positive. No body text or further details were syndicated in the feed.",
-        "summary": "AI Weekly reports that an Anthropic staffer has identified the Claude 5.6 DNA block as a false positive. Because the feed contains only a headline, the exact nature of the DNA block, the context of the false positive, and its impact on users remain unconfirmed. B2B marketing professionals relying on Claude for content generation or workflow automation should monitor for official updates from Anthropic to understand if security or content filtering guardrails were incorrectly triggered.",
-        "why_it_matters": "Unplanned blocks or filtering errors in foundational AI models can disrupt automated content pipelines, customer support workflows, and lead generation campaigns. B2B marketers utilizing LLMs directly or via third-party martech tools need visibility into stability and policy enforcement changes to prevent unexpected downtime.",
-        "applications": [
-          "Review current AI-generated email copy and campaign assets for any unexpected formatting or generation halts",
-          "Audit automated workflows and CRM integrations that rely on Claude 5.6 for content creation",
-          "Establish backup LLM providers in automation sequences to mitigate single-vendor filtering disruptions"
-        ],
-        "recommendations": [
-          "Explore alternative model routing strategies in AI automation tools to ensure business continuity during platform glitches; Tool type: LLM Orchestration platforms; Benefit: Reduced downtime; Implementation consideration: Requires API reconfiguration.",
-          "Monitor Anthropic official release notes and developer channels for clarification on model behavior; Tool type: RSS monitors or vendor channels; Benefit: Early awareness of safety filter updates; Implementation consideration: Assign a team member to track announcements.",
-          "Test standard prompt templates against the latest model endpoints to check for accidental trigger phrases; Tool type: AI prompt testing environments; Benefit: Proactive identification of false positives; Implementation consideration: Maintain a baseline of successful prompts."
-        ],
-        "priority_reason": "The report is based solely on a headline without verified details regarding widespread campaign disruption.",
-        "needs_validation": true,
-        "validation_note": "Verify the original article to confirm what the Claude 5.6 DNA block refers to, whether it affects API users, and if Anthropic has issued a formal statement."
-      }
-    },
-    {
-      "id": "dbb5502c9260e9ad",
-      "title": "SpaceX Secretly Used Anthropic's AI to Train Claude, NYT Reports",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzlxazFnbDJoUmlQQzRkak9VenpWeGxaOXJpM0JnNFN4bktlaWlHeVpZUEduZkR5dThQTFJ6Nm1JRjVTRnpqRmtuMlhZTFF5QjVEZGREcDdVM3g3TWI3bEg1ZDJ5ck5xYmFSTVh4MUZzZVB5ekszVzZRRXl5Zk9NU2NQR3A0eE1IdGRhU0V0TlRPbTAt?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzlxazFnbDJoUmlQQzRkak9VenpWeGxaOXJpM0JnNFN4bktlaWlHeVpZUEduZkR5dThQTFJ6Nm1JRjVTRnpqRmtuMlhZTFF5QjVEZGREcDdVM3g3TWI3bEg1ZDJ5ck5xYmFSTVh4MUZzZVB5ekszVzZRRXl5Zk9NU2NQR3A0eE1IdGRhU0V0TlRPbTAt?oc=5",
-      "source": "Gizmodo",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T22:49:32Z",
-      "collected_at": "2026-12-31T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The report involves US-based global entities SpaceX and Anthropic.",
-      "priority": "Low",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [
-        "SpaceX",
-        "Anthropic",
-        "New York Times"
-      ],
-      "topics": [
-        "AI",
-        "Artificial Intelligence",
-        "Model Training",
-        "Data Privacy"
-      ],
-      "also_covered_by": [
-        {
-          "source": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjBnNVhBZHVNTXFTLXRPUjI4QkxGSi1TQkRzc2ltaE5hU3dkNzdPYWlDbWZWdUZIYmxTSko0SWhIV0FlOWdtZFoxU0FsUEJWSmx0Z2x5c2JGazREdFRrOGFoVm05ajdYMjYwcGgwQjctNzYxMUdOekZ5QXZFOWNYeEhaMHBTZUg1?oc=5",
-          "title": "SpaceX Secretly Used Anthropic's Claude to Train Grok"
-        },
-        {
-          "source": "ForkLog",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3N3Z3JMWnhaYUJrRzBEM0d6WUtkOEN4Vk04LTZCYW5ESFBkSjExYjJLYmhkOURmSFdaRVd6Mnhta01zOWhtbjNuWktZaF9CVVJMVEhyei1CMmR3MDN4RVdiV1pfRUZ1ejBDMWVNR3NDWUl3SjBubzlXN0xXNDFJQV9LcXM2elRNX0FSMFFjeW8wZXhCLWVWMjdjVQ?oc=5",
-          "title": "NYT: SpaceX Used Anthropic’s Claude for Over a Year to Train Chatbot Grok"
-        }
-      ],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T07:05:34Z",
-        "evidence": "headline_only",
-        "reported_facts": "Gizmodo reports that SpaceX secretly used Anthropic's AI to train Claude, according to the New York Times. The provided feed text contains only this headline, with no additional body text or details available.",
-        "summary": "Gizmodo reports that SpaceX secretly used Anthropic's AI to train Claude, citing the New York Times. As the feed text only provides the headline, exact details regarding the scope, timing, or nature of this training remain unverified. Any operational implications for B2B marketers are purely speculative at this stage until the full report is reviewed.",
-        "why_it_matters": "This development highlights potential enterprise data usage and AI model training dynamics among major technology players. For B2B marketers tracking AI adoption, it underscores growing sensitivities around how corporate data and proprietary systems interact with large language model providers.",
-        "applications": [
-          "Review current enterprise agreements and data privacy policies regarding AI model training and data usage.",
-          "Monitor enterprise LLM vendor updates for shifts in data harvesting and usage transparency.",
-          "Audit internal B2B generative AI workflows to ensure data compliance and brand security."
-        ],
-        "recommendations": [
-          "Explore enterprise data privacy addendums with AI vendors to protect proprietary marketing assets; benefit is mitigated data leakage risk; consider legal review timelines.",
-          "Test alternative enterprise-grade AI models with strict zero-data-retention guarantees; benefit is secure content generation; consider performance trade-offs.",
-          "Review internal AI tool permissions across marketing operations teams; benefit is tighter governance; consider user adoption friction."
-        ],
-        "priority_reason": "The headline lacks actionable details or platform changes that directly impact day-to-day B2B marketing execution.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article in the New York Times or Gizmodo to understand the specific context, methods, and implications of the reported AI training."
-      }
-    },
-    {
-      "id": "98ff99f858063004",
-      "title": "SpaceX accused training AI model on Anthropic’s Claude",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckRWNnplalF4Qzd4YjhnbDNMOUtzdVZZV3FoWUYtNkh6ZzFJcW5Td1phclRyTnZkaDhZNmNlbzgxbFVsOG1UdFZ5bWE5YXdkWUV6NGxJV0tDaWtROHRRNVdUUTJJRDA2ZlRKRG5GRGVOUjFNZjI0dVYwc0gxNi0zTE9taWZ3clhwaVdCM29xcVFHRko2YzVBZVhpZDk?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckRWNnplalF4Qzd4YjhnbDNMOUtzdVZZV3FoWUYtNkh6ZzFJcW5Td1phclRyTnZkaDhZNmNlbzgxbFVsOG1UdFZ5bWE5YXdkWUV6NGxJV0tDaWtROHRRNVdUUTJJRDA2ZlRKRG5GRGVOUjFNZjI0dVYwc0gxNi0zTE9taWZ3clhwaVdCM29xcVFHRko2YzVBZVhpZDk?oc=5",
-      "source": "Semafor",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T22:28:00Z",
-      "collected_at": "2026-12-31T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The report involves international technology companies without specific regional targeting to India.",
-      "priority": "Low",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [
-        "SpaceX",
-        "Anthropic"
-      ],
-      "topics": [
-        "AI",
-        "Artificial Intelligence",
-        "Intellectual Property",
-        "Large Language Models"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T08:33:27Z",
-        "evidence": "headline_only",
-        "reported_facts": "Semafor reports that SpaceX has been accused of training an artificial intelligence model on Anthropic's Claude. No body text was syndicated in the feed, so no further details are available regarding the accusation.",
-        "summary": "Semafor reports that SpaceX faces an accusation of training its artificial intelligence model using Anthropic's Claude. As the feed text contains only the headline, the specifics of how the training allegedly occurred and any response from SpaceX or Anthropic remain unknown. This development highlights ongoing intellectual property and data usage scrutiny surrounding large language model development.",
-        "why_it_matters": "For B2B organisations building or fine-tuning proprietary AI models for marketing automation and lead generation, this situation underscores the growing legal and ethical scrutiny surrounding training data sourcing. B2B marketers leveraging third-party LLMs must monitor copyright policies and data usage agreements to protect proprietary assets and avoid compliance risks.",
-        "applications": [
-          "Review internal data governance policies regarding the use of competitor or third-party AI models.",
-          "Audit current generative AI toolchains and prompt libraries for compliance with terms of service.",
-          "Monitor enterprise vendor agreements for clauses governing model training rights and data privacy."
-        ],
-        "recommendations": [
-          "Explore enterprise-grade AI contracts with legal counsel to clarify data ownership and training rights.",
-          "Test vendor-provided LLMs that explicitly guarantee data isolation and non-training commitments.",
-          "Evaluate the potential business risk of relying on models subject to intellectual property disputes.",
-          "Consider implementation of strict compliance frameworks for any marketing automation workflows utilising custom LLMs."
-        ],
-        "priority_reason": "The headline reports an unverified accusation with no immediate operational impact on B2B marketing workflows.",
-        "needs_validation": true,
-        "validation_note": "Verify the original Semafor article for details regarding the evidence, scale, and formal responses related to the accusation."
-      }
-    },
-    {
-      "id": "77fec7494d634ff1",
-      "title": "Musk disputes report on SpaceX's covert use of Claude to train Grok",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkVZWW5ISlpVa0pPQzNJZm9haHNZdnRUTFkxckF2cmd2TFhqMlN2WVRNcUVtY2ZOVkhsYkRMTnU3b2ZRcVZwbUNic2ZvTjJSYWxJcDE2X3M4TkJ3WkkxRlhMSVh6QUx2dFZnR1FMQmJwSUVfa0xpYTh0aHF2YUVQOEFpUGdsajJLUjNBTWxLWGEyZmFqeTBQaHhVUFQwWWNHU05OTC10NVg?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkVZWW5ISlpVa0pPQzNJZm9haHNZdnRUTFkxckF2cmd2TFhqMlN2WVRNcUVtY2ZOVkhsYkRMTnU3b2ZRcVZwbUNic2ZvTjJSYWxJcDE2X3M4TkJ3WkkxRlhMSVh6QUx2dFZnR1FMQmJwSUVfa0xpYTh0aHF2YUVQOEFpUGdsajJLUjNBTWxLWGEyZmFqeTBQaHhVUFQwWWNHU05OTC10NVg?oc=5",
-      "source": "Anadolu Ajansı",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T22:20:28Z",
-      "collected_at": "2026-12-31T00:30:29Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The report involves international entities and global technology platforms without specific focus on the Indian market.",
-      "priority": "Low",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [
-        "SpaceX",
-        "Grok",
-        "Claude"
-      ],
-      "topics": [
-        "AI Training",
-        "Data Governance",
-        "Generative AI"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T08:33:36Z",
-        "evidence": "headline_only",
-        "reported_facts": "Anadolu Ajansı reports that Elon Musk has disputed a report regarding SpaceX's alleged covert use of Claude to train Grok. The provided feed text contains only this headline, with no body text or further details syndicated.",
-        "summary": "The published headline states that Elon Musk has challenged a report concerning the covert utilization of Claude by SpaceX for training Grok. Because the feed text consists solely of a headline, no further factual details regarding the methods, timing, or specific allegations are currently available. Any deeper analysis of this dispute requires consulting the full article from the publisher.",
-        "why_it_matters": "Disputes surrounding the sourcing and training data of prominent AI models can impact brand reputation, intellectual property considerations, and platform trust for B2B buyers utilising these technologies. While this is a high-profile corporate dispute rather than a direct marketing platform update, it underscores the growing scrutiny over data provenance in enterprise AI tools.",
-        "applications": [
-          "Review internal compliance and data sourcing policies for any third-party AI tools used in content generation or lead scoring.",
-          "Monitor enterprise vendor agreements for clarity regarding data usage and model training rights.",
-          "Assess risk mitigation strategies when deploying proprietary customer data alongside third-party large language models."
-        ],
-        "recommendations": [
-          "Explore vendor transparency reports and data processing addendums to verify how AI partners train their models; relevant tool types include enterprise AI governance platforms; likely benefit is reduced legal and compliance risk; implementation considerations require legal review of current software contracts.",
-          "Monitor emerging industry standards on AI model provenance; relevant tool types include compliance tracking software; likely benefit is staying ahead of regulatory or ethical shifts; implementation considerations involve cross-functional alignment between IT, legal, and marketing operations."
-        ],
-        "priority_reason": "The feed contains only a headline regarding a corporate dispute, offering no immediate actionable changes for B2B marketing operations.",
-        "needs_validation": true,
-        "validation_note": "Verify the full article on Anadolu Ajansı to understand the context of the report, the specific allegations made, and the nature of Musk's dispute."
-      }
-    },
-    {
-      "id": "3f3ddcbeda044131",
-      "title": "How to Get Started in Account-Based Marketing | Continuing Education | U.S. News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcWg5MHFrZFVmMmtnYkxTamJnMDVHMWFNU09pY0hZVy1fRV9hSDdSVkNTb3dlLWtKVlpUNmRlOFFsbUlQRS1hd3dYYVpjQ29pQ2laNzlnamlaTFB2eDhjSnNsZzhOQUFybFpLVDRhTkxjNC1DQTJ2anlSNXlqUGxhV3JoVVl5Vnp1cndzTjdGT3BIVGRrYWJNaF8yelQ4U20xU3I0?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcWg5MHFrZFVmMmtnYkxTamJnMDVHMWFNU09pY0hZVy1fRV9hSDdSVkNTb3dlLWtKVlpUNmRlOFFsbUlQRS1hd3dYYVpjQ29pQ2laNzlnamlaTFB2eDhjSnNsZzhOQUFybFpLVDRhTkxjNC1DQTJ2anlSNXlqUGxhV3JoVVl5Vnp1cndzTjdGT3BIVGRrYWJNaF8yelQ4U20xU3I0?oc=5",
-      "source": "U.S. News & World Report",
-      "source_id": "gnews-b2b",
-      "via": "Google News: B2B marketing",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T22:15:00Z",
-      "collected_at": "2026-12-31T00:30:29Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "Global",
-      "region_reason": "The publisher is U.S. News & World Report and the topic is general Account-Based Marketing without specific regional targeting.",
-      "priority": "Low",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [
-        "U.S. News & World Report"
-      ],
-      "topics": [
-        "Account-Based Marketing",
-        "B2B Marketing",
-        "Lead Generation",
-        "Sales and Marketing Alignment"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T08:33:45Z",
-        "evidence": "headline_only",
-        "reported_facts": "U.S. News & World Report published an article titled 'How to Get Started in Account-Based Marketing | Continuing Education'. No body text or specific facts were syndicated in the feed beyond the headline.",
-        "summary": "U.S. News & World Report has published an educational piece focused on introducing Account-Based Marketing (ABM). Since no body text is available in the feed, the exact framework or foundational steps discussed in the article cannot be determined. However, articles of this nature typically cover defining target account lists, aligning sales and marketing teams, and creating personalised campaigns for high-value accounts. B2B practitioners should consult the full article to see if it introduces new methodologies or targets specific industries.",
-        "why_it_matters": "Educational content on ABM highlights the ongoing shift from broad lead generation to targeted account strategies in B2B marketing. For marketing operations and CRM specialists, adopting or refining an ABM approach requires tighter integration between sales pipeline data and marketing campaign triggers. Understanding foundational ABM guidance helps teams evaluate their current readiness for account-level targeting and personalisation.",
-        "applications": [
-          "Review existing target account lists (TAL) in the CRM against foundational ABM criteria.",
-          "Assess current alignment and lead-handover processes between marketing and sales teams.",
-          "Audit existing email campaign templates for account-level personalisation potential.",
-          "Use educational frameworks to train junior marketing operations staff on ABM principles."
-        ],
-        "recommendations": [
-          "Explore the full U.S. News article to identify any specific tactical frameworks or tool recommendations mentioned.",
-          "Utilise CRM and marketing automation platforms to segment contacts by target account tiers.",
-          "Measure the likely benefit of shifting from volume lead gen to account engagement metrics.",
-          "Consider implementation hurdles such as data cleanliness and sales team buy-in before launching new ABM plays."
-        ],
-        "priority_reason": "The feed contains only a headline for a general educational guide, providing no immediate actionable changes or breaking news.",
-        "needs_validation": true,
-        "validation_note": "Read the full article on U.S. News & World Report to verify specific definitions, tools, or tactical steps recommended for getting started with ABM."
-      }
-    },
-    {
-      "id": "2c9c7817add3d307",
-      "title": "Why Zingbus skips over 300 bus services on New Year's Eve",
-      "url": "https://yourstory.com/2026/12/zingbus-skips-300-bus-services-new-years-eve",
-      "canonical_url": "https://yourstory.com/2026/12/zingbus-skips-300-bus-services-new-years-eve",
-      "source": "YourStory",
-      "source_id": "yourstory",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-30T17:50:30Z",
-      "collected_at": "2026-12-31T00:30:29Z",
-      "category": "b2b",
-      "category_label": "B2B Marketing",
-      "region": "India",
-      "region_reason": "The development is based in India, involving an Indian mobility startup, Indian Rupee currency figures, and Indian regional traffic statistics.",
-      "priority": "Low",
-      "priority_score": 6,
-      "excerpt": "At a time when intercity bus operators are witnessing a surge in year-end travel demand, BP-backed mobility startup Zingbus is forgoing nearly Rs 2 crore in potential revenue on New Year's Eve. The Gurugram-based startup skips over 300 bus services on the night of December 31, its Co-founder and…",
-      "companies": [
-        "Zingbus",
-        "bp Ventures"
-      ],
-      "topics": [
-        "Brand Strategy",
-        "Corporate Social Responsibility",
-        "Founder-Led Marketing",
-        "Mobility"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T00:30:42Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "YourStory reports that Gurugram-based mobility startup Zingbus is forgoing nearly Rs 2 crore in potential revenue by skipping over 300 bus services on New Year's Eve. Co-founder and CEO Prashant Kumar stated that this policy, in place since 2019, is driven by road safety concerns regarding drunk driving and winter fog on highways. The company reported a nearly 70% year-on-year increase in year-end booking value despite scaling down these operations.",
-        "summary": "Zingbus, a BP-backed mobility startup providing fleet management and ticketing technology, intentionally foregoes approximately Rs 2 crore in revenue annually by halting over 300 bus services on New Year's Eve. Co-founder and CEO Prashant Kumar explained that despite the high demand and a 70% year-on-year increase in year-end booking value, the company prioritises driver and passenger safety over seasonal revenue due to uncontrollable highway risks like drunk driving and winter fog. While this represents a deliberate loss of short-term revenue, it highlights a strong brand value proposition centred around safety and ethical operations in the Indian mobility sector.",
-        "why_it_matters": "For B2B marketers, this case study demonstrates how brand values and operational ethics can be leveraged for powerful, authentic PR and founder-led content that drives long-term customer trust over short-term conversion gains. It illustrates that B2B and B2C brands operating platforms in high-risk sectors can build strong brand equity by taking principled stances that directly challenge conventional growth-at-all-costs metrics.",
-        "applications": [
-          "Crafting brand narrative and PR campaigns around corporate social responsibility and safety policies",
-          "Developing founder-led LinkedIn content strategies to build trust and industry authority",
-          "Balancing automated revenue maximisation algorithms with manual or policy-driven exceptions for safety",
-          "Aligning B2B messaging on shared values when selling fleet management or operational tech to transport providers"
-        ],
-        "recommendations": [
-          "Explore integrating ethical operational guardrails into automated pricing and scheduling tools; likely benefit is enhanced long-term brand equity; implement with stakeholder consensus.",
-          "Test founder-led thought leadership content addressing industry-wide safety or ethical challenges; likely benefit is high organic reach and engagement; implement via LinkedIn or industry publications.",
-          "Review CRM and segmentation workflows to ensure customer communication regarding service outages is handled empathetically; likely benefit is retained customer loyalty; implement using automated email templates.",
-          "Analyze customer lifetime value versus short-term seasonal campaign revenue to evaluate the impact of brand-driven policies; likely benefit is better strategic planning; implement using marketing analytics tools."
-        ],
-        "priority_reason": "It is a brand and operational case study rather than a tactical platform or marketing technology update that changes day-to-day B2B marketing workflows.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "2c49ae86af0644de",
-      "title": "SpaceX covertly trained Grok on Anthropic’s AI, report says; its own terms ban using Grok that way",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWi1GcGlxWkFsZ1FXUG5qRUtjaHNtRFdNc0d6dzVMYy03WXRVOTl6QWs3VWJHMmtrSXlleWNvdVBiRlhsWU1iRHVKVUczaDN3OGQ4bHhRR2FoYTZMNGVpS3Q2VHk4VzJXXzBScXJFazZKU2Z3V0lsRjVZcG9XUG5SUDh6OEc3aGtVektF?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWi1GcGlxWkFsZ1FXUG5qRUtjaHNtRFdNc0d6dzVMYy03WXRVOTl6QWs3VWJHMmtrSXlleWNvdVBiRlhsWU1iRHVKVUczaDN3OGQ4bHhRR2FoYTZMNGVpS3Q2VHk4VzJXXzBScXJFazZKU2Z3V0lsRjVZcG9XUG5SUDh6OEc3aGtVektF?oc=5",
-      "source": "CASRAI",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T16:08:40Z",
-      "collected_at": "2026-12-30T16:23:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The report involves multinational technology companies and general AI industry practices without specific focus on India.",
-      "priority": "Low",
-      "priority_score": 10,
-      "excerpt": "",
-      "companies": [
-        "SpaceX",
-        "Anthropic"
-      ],
-      "topics": [
-        "Artificial Intelligence",
-        "AI Training",
-        "Compliance",
-        "Terms of Service"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-31T08:33:54Z",
-        "evidence": "headline_only",
-        "reported_facts": "CASRAI reports that SpaceX covertly trained Grok on Anthropic's AI. The report also notes that SpaceX's own terms ban using Grok in that manner.",
-        "summary": "CASRAI reports that SpaceX covertly trained its Grok artificial intelligence model using data or outputs from Anthropic's AI technology. This action apparently violates SpaceX's own terms of service regarding how Grok may be utilized. Because the feed text is limited to a headline, further details regarding the method of training, the specific models involved, and the evidence of the violation remain unconfirmed. This development highlights potential competitive and intellectual property tensions surrounding AI model training practices.",
-        "why_it_matters": "For B2B marketers and organisations leveraging generative AI and large language models, this report underscores the growing scrutiny around data sourcing, model training practices, and compliance with terms of service. It highlights the reputational and legal risks associated with how proprietary AI tools are developed or trained. B2B technology buyers must increasingly vet their vendors' data practices to avoid indirect compliance or intellectual property complications.",
-        "applications": [
-          "Audit current enterprise agreements and terms of service for any third-party AI tools used in marketing content generation or data processing.",
-          "Review internal compliance guidelines regarding the training or fine-tuning of proprietary models on third-party AI outputs.",
-          "Monitor vendor transparency reports and AI provenance claims to ensure alignment with corporate compliance standards."
-        ],
-        "recommendations": [
-          "Explore vendor AI provenance documentation; Tool type: AI governance software; Likely benefit: Ensures compliance with data usage terms; Implementation consideration: Requires cross-functional review with legal teams.",
-          "Test internal workflows for adherence to acceptable use policies; Tool type: Policy management tools; Likely benefit: Mitigates legal and reputational risks; Implementation consideration: Needs regular training updates for marketing teams."
-        ],
-        "priority_reason": "The provided text is only a headline reporting on a specific corporate controversy, offering limited immediate operational impact for B2B marketers.",
-        "needs_validation": true,
-        "validation_note": "Verify the original article to confirm the source of the report, the extent of the alleged training, and any official response from SpaceX or Anthropic."
-      }
-    },
-    {
-      "id": "0394d033f4631351",
-      "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fc0xQTFVhZ2c1M2FWQ3FNVFBVV3NObS1MazJyUW9VenlEM09wbGpBbmlWbVBMTVN4ZUpoSWRVaF8zZEdvR2R3a0dRTkw1bzV2MHRCMXA4Rm9Oa244YWlnUllYTnR3Si1fMExSLWJPcWR3VmphNjNYUXpadjc?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fc0xQTFVhZ2c1M2FWQ3FNVFBVV3NObS1MazJyUW9VenlEM09wbGpBbmlWbVBMTVN4ZUpoSWRVaF8zZEdvR2R3a0dRTkw1bzV2MHRCMXA4Rm9Oa244YWlnUllYTnR3Si1fMExSLWJPcWR3VmphNjNYUXpadjc?oc=5",
-      "source": "Electrek",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T16:08:00Z",
-      "collected_at": "2026-12-30T16:23:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "claude"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "e03a2d12a5eb1c3e",
-      "title": "Cloudflare DMARC CNAME-TXT Conflict",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16cUJ4eE8wekFybDlQODFDdWNqQlJzeDJpUlRFYTFWbjBuQWdQRG9BaXFXV1o2cUlpc2N1UWZUa3lNT0gwX2F0WjBLcmM4QzVEdDcxSnVjbk5fTWJTckI2ODZMc0pNZGZUUXF4UkQ4QQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16cUJ4eE8wekFybDlQODFDdWNqQlJzeDJpUlRFYTFWbjBuQWdQRG9BaXFXV1o2cUlpc2N1UWZUa3lNT0gwX2F0WjBLcmM4QzVEdDcxSnVjbk5fTWJTckI2ODZMc0pNZGZUUXF4UkQ4QQ?oc=5",
-      "source": "CircleID",
-      "source_id": "gnews-email",
-      "via": "Google News: Email deliverability",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T16:05:19Z",
-      "collected_at": "2026-12-30T16:23:06Z",
-      "category": "email",
-      "category_label": "Email Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "dmarc"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "ffd989885cc2ee40",
-      "title": "Top Business Awards US Names ProfitPath Growth Partners Best Cold Email Agency Nationwide for 2026 - The Florida Times-Union",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObGswQktORHJlRklid0JQU1Y2cUo3dWdOdVRUdGxuR184QlJ4Q2UzRG0yelhndWJnZlBnYU5vSi1kYzQ5QlQyb1VpUE9zNWptNVdFTk96RFdVbnB1VmZwQmYtR0w4c0Y5X1JjZUFrZUk1SjNiSjB5VVRDLWYtSjBfX2NFakNJU3U1V3RZaVdRUGg0Zm5NZlJqYWFMMmJMZGw1Z0ZrM3JfNXFhUGM2aVBMTC1zVzZQaUg1SDZkOGV5a05lSGtvazFVUWtCZlo0aHlNTlBxbmlGUUh2WXdnaE5FQjRTYU9XY0hLNTI5eA?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObGswQktORHJlRklid0JQU1Y2cUo3dWdOdVRUdGxuR184QlJ4Q2UzRG0yelhndWJnZlBnYU5vSi1kYzQ5QlQyb1VpUE9zNWptNVdFTk96RFdVbnB1VmZwQmYtR0w4c0Y5X1JjZUFrZUk1SjNiSjB5VVRDLWYtSjBfX2NFakNJU3U1V3RZaVdRUGg0Zm5NZlJqYWFMMmJMZGw1Z0ZrM3JfNXFhUGM2aVBMTC1zVzZQaUg1SDZkOGV5a05lSGtvazFVUWtCZlo0aHlNTlBxbmlGUUh2WXdnaE5FQjRTYU9XY0hLNTI5eA?oc=5",
-      "source": "The Florida Times-Union",
-      "source_id": "gnews-email",
-      "via": "Google News: Email deliverability",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T16:04:39Z",
-      "collected_at": "2026-12-31T07:01:50Z",
-      "category": "email",
-      "category_label": "Email Marketing",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "cold email"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
       }
     }
   ]
