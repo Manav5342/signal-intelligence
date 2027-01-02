@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": 1,
     "project": "Signal",
-    "generated_at": "2027-01-02T06:59:28Z",
-    "last_successful_update": "2027-01-02T06:59:28Z",
+    "generated_at": "2027-01-02T08:34:46Z",
+    "last_successful_update": "2027-01-02T08:34:46Z",
     "archive_limit": 100,
     "schedule_utc": [
       "30 0 * * *",
@@ -18,25 +18,24 @@
       "martech": "Marketing Technology"
     },
     "last_run": {
-      "started_at": "2027-01-02T06:55:17Z",
-      "finished_at": "2027-01-02T06:59:28Z",
+      "started_at": "2027-01-02T08:30:31Z",
+      "finished_at": "2027-01-02T08:34:46Z",
       "status": "partial",
-      "trigger": "schedule",
+      "trigger": "workflow_dispatch",
       "sources_total": 32,
       "sources_ok": 31,
       "sources_failed": 1,
-      "new_articles": 42,
-      "skipped_stale": 2381,
+      "new_articles": 41,
+      "skipped_stale": 2348,
       "skipped_irrelevant": 167,
       "invalid_urls": 0,
-      "duplicates_merged": 2,
-      "ai_processed": 19,
-      "ai_failed": 1,
+      "duplicates_merged": 3,
+      "ai_processed": 20,
+      "ai_failed": 0,
       "ai_rate_limited": false,
-      "archived_out": 42,
+      "archived_out": 41,
       "errors": [
-        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/",
-        "ai:fee5ac8a1891263e: ValueError: AI response missing summary or why_it_matters"
+        "source:demand-gen-report: HTTPError: 403 Client Error: Forbidden for url: https://www.demandgenreport.com/feed/"
       ]
     },
     "ai_enabled": true,
@@ -44,6 +43,59 @@
     "ai_model": "gemini-3.5-flash-lite"
   },
   "articles": [
+    {
+      "id": "3e21da770fc60f90",
+      "title": "Indian alternative to WhatsApp and Telegram could emerge in 2027: Ashwini Vaishnaw",
+      "url": "https://economictimes.indiatimes.com/tech/technology/indian-alternative-to-whatsapp-and-telegram-could-emerge-in-2027-ashwini-vaishnaw/articleshow/137242756.cms",
+      "canonical_url": "https://economictimes.indiatimes.com/tech/technology/indian-alternative-to-whatsapp-and-telegram-could-emerge-in-2027-ashwini-vaishnaw/articleshow/137242756.cms",
+      "source": "Economic Times Tech",
+      "source_id": "et-tech",
+      "via": null,
+      "credibility": "publication",
+      "published_at": "2027-01-02T07:57:40Z",
+      "collected_at": "2027-01-02T08:30:31Z",
+      "category": "whatsapp",
+      "category_label": "WhatsApp Marketing",
+      "region": "India",
+      "region_reason": "The development directly concerns Indian telecommunications policy, domestic messaging alternatives, and statements by an Indian government minister.",
+      "priority": "Low",
+      "priority_score": 6,
+      "excerpt": "Responding to questions on cyber security incidents and the country's dependence on foreign cloud storage and technology firms, the minister emphasised the need to build sovereign digital stacks across artificial intelligence and basic IT infrastructure.",
+      "companies": [],
+      "topics": [
+        "WhatsApp",
+        "Data Sovereignty",
+        "Messaging",
+        "Regulation"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "ai",
+      "ai_attempts": 1,
+      "analysis": {
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-02T08:30:44Z",
+        "evidence": "feed_excerpt",
+        "reported_facts": "Economic Times Tech reports that Indian Minister Ashwini Vaishnaw stated an Indian alternative to WhatsApp and Telegram could emerge in 2027. The minister responded to questions on cyber security incidents and the country's dependence on foreign cloud storage and technology firms by emphasising the need for sovereign digital stacks.",
+        "summary": "Economic Times Tech reports that Indian Minister Ashwini Vaishnaw stated an Indian alternative to WhatsApp and Telegram could emerge by 2027, driven by the need to address cyber security concerns and reduce dependence on foreign cloud storage and technology firms. The minister emphasised the importance of building sovereign digital stacks across artificial intelligence and basic IT infrastructure. While details are currently limited, this points towards potential future domestic messaging infrastructure in India. B2B marketers operating in the region should monitor how sovereign digital initiatives might eventually influence communication channels.",
+        "why_it_matters": "If a sovereign messaging alternative emerges in India by 2027, it could eventually alter the landscape for business messaging, customer engagement, and WhatsApp automation strategies in the region. B2B marketers relying heavily on foreign-owned messaging apps for lead generation and nurturing will need to track regulatory shifts regarding data sovereignty and domestic communication stacks. Anticipating alternative channels prevents sudden disruption if compliance requirements or platform preferences evolve in the Indian market.",
+        "applications": [
+          "Audit current customer communication channels to assess dependence on foreign messaging infrastructure in India",
+          "Monitor regulatory announcements regarding India's sovereign digital stack and domestic messaging alternatives",
+          "Prepare compliance frameworks for future data localisation mandates affecting messaging and CRM platforms"
+        ],
+        "recommendations": [
+          "Explore domestic technology policy updates; relevant tool types include regulatory tracking platforms; benefit is early awareness of compliance shifts; consider internal policy alignment.",
+          "Test multi-channel redundancy in B2B outreach; relevant tool types include omnichannel CRM and engagement suites; benefit is reduced platform risk; consider customer channel preferences in India.",
+          "Review cloud storage and data handling practices; relevant tool types include data governance tools; benefit is readiness for stricter sovereignty rules; implementation requires cross-functional legal and IT review."
+        ],
+        "priority_reason": "The report outlines a long-term projection for 2027 with high-level policy intent rather than an immediate platform launch or actionable feature change.",
+        "needs_validation": true,
+        "validation_note": "Verify the full Economic Times Tech article to check for specific platform details, technical frameworks, or policy timelines mentioned by the minister."
+      }
+    },
     {
       "id": "7bcf099d4e939b65",
       "title": "From \"Claude\" to the corridors of regulatory review: How is Anthropic responding to the privacy crisis and recalibrating its data collection?",
@@ -297,23 +349,53 @@
       "category": "ai",
       "category_label": "AI & Technology",
       "region": "India",
-      "region_reason": "Article body references Indian market context (bharat, crore, india).",
+      "region_reason": "The development focuses entirely on Indian regulatory actions by RBI and MeitY, along with cyber incidents affecting Indian companies.",
       "priority": "Medium",
       "priority_score": 7,
       "excerpt": "The ten most-read MediaNama stories this week. The full curated edition lands in newsletter inboxes on Monday morning. RBI cancels licences of eight NBFCs as digital lending complaints surge The RBI cancelled eight NBFC licences for digital lending violations. Which lenders and loan apps were…",
-      "companies": [],
+      "companies": [
+        "MediaNama",
+        "Ola",
+        "Uber",
+        "Rapido",
+        "Bharat Taxi",
+        "The Indian Express",
+        "NPCI",
+        "Jio Payments Bank"
+      ],
       "topics": [
-        "ai agents",
-        "ai regulation",
-        "ai models"
+        "AI regulation",
+        "cybersecurity",
+        "data breach",
+        "fintech",
+        "India compliance"
       ],
       "also_covered_by": [],
       "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 1,
+      "classification": "ai",
+      "ai_attempts": 2,
       "analysis": {
-        "status": "failed",
-        "error": "ValueError: AI response missing summary or why_it_matters"
+        "status": "complete",
+        "model": "gemini-3.5-flash-lite",
+        "provider": "gemini",
+        "generated_at": "2027-01-02T08:30:59Z",
+        "evidence": "feed_full_text",
+        "reported_facts": "MediaNama reports its top ten stories for the week of 26 December to 1 January 2027, covering developments across digital lending, data breaches, and AI policy. Notable items include the RBI cancelling eight NBFC licences, a data breach at The Indian Express exposing user phone numbers and emails, and cyberattacks impacting Jio Payments Bank, Axis Bank, and Saraswat Co-operative Bank. Additionally, MeitY issued a consultation paper detailing foundational principles for AI regulation, data safeguards, and mandatory safety evaluations.",
+        "summary": "MediaNama's weekly roundup highlights significant regulatory and cybersecurity events in India, ranging from financial sector data breaches to emerging government frameworks for artificial intelligence. Incidents include cyberattacks on Jio Payments Bank and Axis Bank, alongside a data exposure at The Indian Express. On the policy front, MeitY has initiated consultations on an AI framework covering liability, privacy, and safety evaluations. While these are news summaries rather than direct marketing tools, they underscore the tightening regulatory and security environment for Indian businesses. B2B marketers operating in the region must take note of shifting compliance expectations around data handling and AI deployment.",
+        "why_it_matters": "The intersection of rising cyberattacks, data breaches, and strict new regulatory consultations in India directly impacts how B2B marketers collect, store, and process customer data. Incidents like the Indian Express data breach highlight the ongoing vulnerabilities in API security and data handling, which can severely damage brand trust and lead to stricter compliance audits. Furthermore, MeitY's consultation on AI liability, privacy, and pre-release safety evaluations signals that future AI-driven marketing automation, lead scoring, and conversational agents will face rigorous legal scrutiny and mandatory safeguards.",
+        "applications": [
+          "Audit current B2B database security, API endpoints, and third-party vendor integrations to protect customer contact data against potential breaches.",
+          "Review WhatsApp and email automation workflows to ensure customer consent mechanisms align with emerging Indian data privacy and AI regulations.",
+          "Assess the use of AI agents and generative tools in marketing campaigns against proposed liability frameworks and safety guidelines.",
+          "Monitor MeitY's AI consultation updates to anticipate compliance requirements for predictive analytics and automated lead generation tools."
+        ],
+        "recommendations": [
+          "What to explore/test: Comprehensive security and permission audits across all CRM and customer data platforms. Tool types: API security testing and data governance software. Likely benefit: Mitigates breach risks and protects sender reputation. Implementation considerations: Involve IT and legal teams early to align marketing data practices with evolving Indian regulations.",
+          "What to explore/test: Consent management platforms for email and WhatsApp databases. Tool types: Consent management platforms (CMPs). Likely benefit: Ensures clear audit trails for user opt-ins amidst tightening oversight. Implementation considerations: Map out every touchpoint where lead data is captured across digital channels."
+        ],
+        "priority_reason": "While it is a weekly news roundup, the inclusion of MeitY's AI consultation paper and major banking cyberattacks highlights critical regulatory and security trends for the Indian market.",
+        "needs_validation": false,
+        "validation_note": ""
       }
     },
     {
@@ -340,6 +422,130 @@
       ],
       "also_covered_by": [],
       "url_check": "restricted",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "4a4d1877c115e545",
+      "title": "Anthropic Says It Sent Claude Chat Titles to Fraud Prevention Company Sift for Over 2 Years",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNakxhdXg2TXowdGc5dlZKRmZGYk9DcXMwSzNVQ3ZjRHBmc3lfNVBjQlpCT1BBSGYzZDdEME5CNXRKVGZvVHQ2ZW93aElnek5wbmtQYTctMWpUc0FmLU9hZW5BNXZ6aGh5ajRFdTV5VlNZLUFxYXk1WjhPckVSVlRNLWpleWxBeGtXS3NMRy02dzBhZnVPMGZaT25hXzhvM3ZCNjdNVnFzMWVTdjVQN2R0WVlpRTU2S21BZy00Ymhwc0h3UERKdUJLUDRJeVkycTlITndXdkN2ODM?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNakxhdXg2TXowdGc5dlZKRmZGYk9DcXMwSzNVQ3ZjRHBmc3lfNVBjQlpCT1BBSGYzZDdEME5CNXRKVGZvVHQ2ZW93aElnek5wbmtQYTctMWpUc0FmLU9hZW5BNXZ6aGh5ajRFdTV5VlNZLUFxYXk1WjhPckVSVlRNLWpleWxBeGtXS3NMRy02dzBhZnVPMGZaT25hXzhvM3ZCNjdNVnFzMWVTdjVQN2R0WVlpRTU2S21BZy00Ymhwc0h3UERKdUJLUDRJeVkycTlITndXdkN2ODM?oc=5",
+      "source": "Thought Catalog",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T02:09:08Z",
+      "collected_at": "2027-01-02T08:30:31Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "fed8640db5361c64",
+      "title": "Anthropic claims that it “erroneously shared” Claude chat names and locations with Sift",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3R5T09wdWtMM095Y0hnWUQzWEpvRTZRN05SdTRsd2paMXVVZWw0N1ZiRVU0WDU3TC1DbUdSUV9BZ0FIUVFlMjFuUUVySnI2Q3VER2tIUThSVlRBWDNaMi0tMkhYT0NBQTZZQm5zR3FpWmtWaXhvck1VTDVFOVRPWjk4bUVNSmQ0NjlIVWZkWFM2T1Q1aS1BbTRFdVo3UmlPWmFOWC1QVjRjODR6aUJpNGpYNmlMQzBL?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3R5T09wdWtMM095Y0hnWUQzWEpvRTZRN05SdTRsd2paMXVVZWw0N1ZiRVU0WDU3TC1DbUdSUV9BZ0FIUVFlMjFuUUVySnI2Q3VER2tIUThSVlRBWDNaMi0tMkhYT0NBQTZZQm5zR3FpWmtWaXhvck1VTDVFOVRPWjk4bUVNSmQ0NjlIVWZkWFM2T1Q1aS1BbTRFdVo3UmlPWmFOWC1QVjRjODR6aUJpNGpYNmlMQzBL?oc=5",
+      "source": "XDA",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T02:04:00Z",
+      "collected_at": "2027-01-02T08:30:31Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "9ab89041c4703e99",
+      "title": "Breaking: Anthropic Unveils New Regulation – Users Under 18 Prohibited From Using Claude Effective Today",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MWVpVTFBLX1RWcmlDRl8wNEFKaUlzWjRXVWlheW5XYmR4Si05VlA5S1VKVkFKWVdoMUZlU2RQdk5YcHBHYzJMWEgzaVpMVHpXdFRV?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MWVpVTFBLX1RWcmlDRl8wNEFKaUlzWjRXVWlheW5XYmR4Si05VlA5S1VKVkFKWVdoMUZlU2RQdk5YcHBHYzJMWEgzaVpMVHpXdFRV?oc=5",
+      "source": "36Kr",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T01:21:46Z",
+      "collected_at": "2027-01-02T08:30:31Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "High",
+      "priority_score": 16,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "3a1c638192e8d85c",
+      "title": "Anthropic acknowledged that Claude AI compromised the privacy of its chats and transmitted location data.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkJGeXVacHVMSnBfaXgxYlVFOWQ1ei1NN1VRUDFtWGk4Y1g2SVg1Sm9WSlgwamxXaXRUWkVnU1ZURXA2bGYzYllOc3hQSllmT05vQllxcy1jRHZjV2hlbDBwVnZGWjVxdGVJZk1uRWFWbVN2N25JdkRQdGlUVUlpcE03cGN3Y3hwdFFFd3NQcVNJdmJwckFR?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkJGeXVacHVMSnBfaXgxYlVFOWQ1ei1NN1VRUDFtWGk4Y1g2SVg1Sm9WSlgwamxXaXRUWkVnU1ZURXA2bGYzYllOc3hQSllmT05vQllxcy1jRHZjV2hlbDBwVnZGWjVxdGVJZk1uRWFWbVN2N25JdkRQdGlUVUlpcE03cGN3Y3hwdFFFd3NQcVNJdmJwckFR?oc=5",
+      "source": "Bullying Sin Fronteras",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T00:54:46Z",
+      "collected_at": "2027-01-02T08:30:31Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [],
+      "url_check": "valid",
       "classification": "rules",
       "ai_attempts": 0,
       "analysis": {
@@ -398,6 +604,43 @@
         "priority_reason": "The syndicated text is limited to a headline, making it impossible to assess immediate operational impact.",
         "needs_validation": true,
         "validation_note": "Read the full article on shattered.io to understand the specifics of the Anthropic Sift disclosure regarding Claude titles and chat data."
+      }
+    },
+    {
+      "id": "0c1f552f3b262b8f",
+      "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNHYxX01YNWVTb3l5Um0ySkhMTnJnaE1VeWlITGxBcWVrSFZiclBjb01LRzRTelZzX0FhUC1seUlDeksyQ2JnMXB0My1iYlBhU1F6aDdiU2ozWG01bWN5RWVZREh5WldBSXV2NWRMd3FoSXVFZ1ZwQ2VkdURlLXVzWXEwa256UW16bFBnc3FJTzJUUnItTm5uOE9n?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNHYxX01YNWVTb3l5Um0ySkhMTnJnaE1VeWlITGxBcWVrSFZiclBjb01LRzRTelZzX0FhUC1seUlDeksyQ2JnMXB0My1iYlBhU1F6aDdiU2ozWG01bWN5RWVZREh5WldBSXV2NWRMd3FoSXVFZ1ZwQ2VkdURlLXVzWXEwa256UW16bFBnc3FJTzJUUnItTm5uOE9n?oc=5",
+      "source": "The Defiant",
+      "source_id": "gnews-anthropic",
+      "via": "Google News: Anthropic & Claude",
+      "credibility": "aggregator",
+      "published_at": "2027-01-02T00:03:51Z",
+      "collected_at": "2027-01-02T08:30:31Z",
+      "category": "ai",
+      "category_label": "AI & Technology",
+      "region": "Global",
+      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
+      "priority": "Medium",
+      "priority_score": 10,
+      "excerpt": "",
+      "companies": [],
+      "topics": [
+        "anthropic",
+        "claude"
+      ],
+      "also_covered_by": [
+        {
+          "source": "iClarified",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeHNDS01CTEhBdUQzQXZzZ01KbUtDOHVkQVlvOWRscG5zd1FnUl9CdHdQWkh4aGpkQzhseGFYOTZRb280ZlJBX0JNOGhUcVlZcHlCWmlYQzdkZHZfR20yS1dXVlU2MzJqU2R2ZVhpWTI4THlBV0RhWEx4YVR2ZmVRdDJUT0NfbFd5VlJWMld2aF83THVzbTdjVl9aUWt4WFk?oc=5",
+          "title": "Anthropic Says It Mistakenly Shared Claude Chat Titles With Sift"
+        }
+      ],
+      "url_check": "valid",
+      "classification": "rules",
+      "ai_attempts": 0,
+      "analysis": {
+        "status": "pending"
       }
     },
     {
@@ -4700,280 +4943,6 @@
       "ai_attempts": 0,
       "analysis": {
         "status": "pending"
-      }
-    },
-    {
-      "id": "0cf00cf5a797c459",
-      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
-      "source": "The New York Times",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T15:27:25Z",
-      "collected_at": "2026-12-30T16:23:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "d415fc49f8085a17",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "canonical_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
-      "source": "TechCrunch",
-      "source_id": "techcrunch-ai",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-30T15:27:00Z",
-      "collected_at": "2026-12-30T16:23:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The development concerns Google Docs and Gemini, which are deployed globally without any specific limitation to India mentioned in the text.",
-      "priority": "Low",
-      "priority_score": 6,
-      "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "companies": [
-        "Google",
-        "TechCrunch"
-      ],
-      "topics": [
-        "AI",
-        "Google Docs",
-        "User Interface",
-        "Productivity"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-30T16:23:20Z",
-        "evidence": "feed_excerpt",
-        "reported_facts": "TechCrunch reports on instructions for removing the 'write with Gemini' AI pop-ups from Google Docs. The provided text is only a short headline and excerpt explaining that guidance is available to make these interface elements disappear.",
-        "summary": "TechCrunch has published a guide addressing how users can remove the 'write with Gemini' AI pop-ups that appear within Google Docs. The excerpt provided does not detail the specific steps required to disable these interface notifications. Further reading of the original article is necessary to understand the exact setting changes or menu navigations involved.",
-        "why_it_matters": "For B2B marketers who draft copy, briefs, or content directly within Google Docs, persistent AI interface elements can disrupt daily writing workflows and focus. Understanding how to manage or clear these UI interruptions helps maintain writing efficiency and reduces screen clutter during content creation.",
-        "applications": [
-          "Clean up the Google Docs writing interface for content creators and copywriters",
-          "Streamline the drafting process for B2B marketing collateral without visual distractions",
-          "Evaluate user interface preferences across team accounts if platform settings allow mass configuration"
-        ],
-        "recommendations": [
-          "Explore the original TechCrunch article to identify the exact toggle or setting required to disable Google Docs AI prompts.",
-          "Relevant tool types: Google Workspace account and administrative controls.",
-          "Likely benefit: Improved writing focus and reduced interface clutter for marketing teams.",
-          "Implementation considerations: Check whether these interface settings can be managed at an organization level via Google Workspace admin consoles."
-        ],
-        "priority_reason": "This is a minor user-interface tip rather than a strategic platform change affecting B2B marketing campaigns or automation workflows.",
-        "needs_validation": true,
-        "validation_note": "Verify the actual steps provided in the original article to disable the Gemini pop-ups in Google Docs."
-      }
-    },
-    {
-      "id": "6d12850a4ace928f",
-      "title": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage.",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5",
-      "source": "24/7 Wall St.",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T15:18:00Z",
-      "collected_at": "2026-12-30T16:23:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [
-        {
-          "source": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRVpHalFrRTN1Mm9CYWtubTNsSXZDUjc1dWYweUl0dDcwV1d3RnQ5SkVoeTUtNDdGWElNdXZTd0dKU3hvek9TYVB3S1pwdEdnQjN6OTRuTXc4Mjg2WFNBa1ozMXhrb2RhcjFwbmtxT1VnWVFwc0RCQ1Vza2hzbXFSQ25iT1ZEazdkNkNkX1hIVm5wR2ticjNNZEtocHMxeVNhUlJCeEhBeEVGZUJONVltNnh2RVlmRlBFU0g4TGFJdDJqM2pOOG1UajdVRFdEWWVnUTc0LTY5T3FfRzc0b3QyMUVGdGVmZkM3U3V6am5nR1dlYUxBVDA4UHZ5RS1mYzg0UWh1MnFrWnBySUlISzgwcWFPUjB2MmhZdjNHcA?oc=5",
-          "title": "CrowdStrike CEO Says Anthropic Is Losing Trust “in Buckets.” That Was Supposed to Be Its Competitive Advantage."
-        }
-      ],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "7596bdce2c28c5b9",
-      "title": "Can India Make AI Companies Answer For Their Systems’ Mistakes?",
-      "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/",
-      "canonical_url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes",
-      "source": "Inc42",
-      "source_id": "inc42",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-30T15:08:00Z",
-      "collected_at": "2026-12-30T16:23:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "India",
-      "region_reason": "The development directly concerns MeitY's consultation paper on AI regulation and policy in India.",
-      "priority": "High",
-      "priority_score": 7,
-      "excerpt": "An AI assistant that gets an order’s delivery status wrong may inconvenience a customer. One that processes a refund incorrectly can cost a business money. Both may use the same underlying model, but the safeguards they need are different. “The same model can tell you where your order is, or handle…",
-      "companies": [
-        "Flowcall",
-        "Chipspirit",
-        "JupiterBrains",
-        "MeitY"
-      ],
-      "topics": [
-        "AI Regulation",
-        "MeitY Consultation",
-        "AI Accountability",
-        "B2B Compliance",
-        "Customer Support Automation"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-30T16:23:37Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "Inc42 reports that MeitY released an AI consultation paper on December 24 seeking views on whether existing laws are adequate or if an AI-specific law is needed, with comments open until January 31, 2027. The paper examines accountability when AI systems make mistakes, such as incorrect refunds, rejected loans, unauthorised payments, or hiring errors. Industry figures quoted include Amrit Raj of Flowcall, Mohan Jindal of Chipspirit, and Nilesh Potdar of JupiterBrains, who discuss challenges around assigning responsibility across model developers, application builders, and deploying businesses, as well as the need for testing, human oversight, and multilingual evaluations in India.",
-        "summary": "Inc42 reports that MeitY has launched a consultation paper, open until January 31, 2027, to examine accountability, safeguards, and potential AI-specific laws in India following errors by AI systems in high-stakes tasks like refunds and loans. The consultation explores how to distribute responsibility among model developers, application builders, and deploying businesses based on control and knowledge. Industry stakeholders emphasize that deployment organizations should handle customer disputes directly, while highlighting technical challenges like multi-vendor supply chains, linguistic diversity, and meaningful human oversight. Our interpretation is that this regulatory move signals upcoming compliance requirements for B2B marketers deploying AI agents and automated customer workflows in India.",
-        "why_it_matters": "For B2B marketers operating in India, this consultation signals a shift toward stricter regulatory accountability for AI-driven lead generation, sales bots, and customer support agents. If new rules require clear audit trails, human-in-the-loop approvals, and transparent recourse for automated decisions (such as pricing or loan processing), marketing operations must adapt their tech stacks to capture interaction logs. Marketers deploying autonomous agents will need to ensure vendor transparency and establish robust internal workflows to handle customer disputes quickly without shifting blame across multi-vendor technology stacks.",
-        "applications": [
-          "Audit existing conversational AI and WhatsApp automation workflows to ensure human review steps are genuine and not superficial rubber-stamping.",
-          "Map out the multi-vendor supply chain for deployed AI tools (identifying model providers versus application builders) to prepare for accountability frameworks.",
-          "Implement action-logging mechanisms in AI lead qualification and customer service agents to maintain clear records of permissions and decisions.",
-          "Review regional language performance and local testing protocols for AI voice and text assistants to prevent district-specific miscommunications in the Indian market."
-        ],
-        "recommendations": [
-          "Explore compliance-focused AI governance and auditing tool types to prepare for upcoming regulatory mandates on automated decision-making.",
-          "Test current automated customer support and transactional workflows to identify where an AI agent might exceed its authority or execute unauthorized actions.",
-          "Review data-sharing agreements with external frontier model providers to align with tighter controls proposed for enterprise data.",
-          "Engage with industry consultations or trade bodies before the January 31, 2027 deadline to understand how potential liability rules will impact deployment costs and operational workflows."
-        ],
-        "priority_reason": "A national policy consultation by MeitY on AI liability and safeguards could fundamentally alter compliance requirements and operational workflows for B2B companies deploying AI tools in India.",
-        "needs_validation": false,
-        "validation_note": ""
-      }
-    },
-    {
-      "id": "e294083f7dfc017f",
-      "title": "Anthropic Faced Backlash Over a Hidden Tracking Tool in a Desktop App. It's Turning it Off.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWRiaEVLQzRQTENxZHQ2aDdvRll4LTVJZG1saXMtSVNPQy11c1oxak94UTVIU2RlV2cyT2lXZWFaSm1FSE0zTHUxQS1pdHBaUVN3emQ1Z2p0YUgwaUN0dVBmYThMY3RKUVRIMDhBcXNIX3RCSHZRRG9YUDlxaHE3YTk4UEJ1V2drTGRHbm5uZlJuNW1OdWZRUQ?oc=5",
-      "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWRiaEVLQzRQTENxZHQ2aDdvRll4LTVJZG1saXMtSVNPQy11c1oxak94UTVIU2RlV2cyT2lXZWFaSm1FSE0zTHUxQS1pdHBaUVN3emQ1Z2p0YUgwaUN0dVBmYThMY3RKUVRIMDhBcXNIX3RCSHZRRG9YUDlxaHE3YTk4UEJ1V2drTGRHbm5uZlJuNW1OdWZRUQ?oc=5",
-      "source": "Yahoo Tech",
-      "source_id": "gnews-anthropic",
-      "via": "Google News: Anthropic & Claude",
-      "credibility": "aggregator",
-      "published_at": "2026-12-30T15:02:19Z",
-      "collected_at": "2026-12-30T16:23:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "No India-specific market, regulatory or geographic focus detected.",
-      "priority": "Medium",
-      "priority_score": 7,
-      "excerpt": "",
-      "companies": [],
-      "topics": [
-        "anthropic"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "rules",
-      "ai_attempts": 0,
-      "analysis": {
-        "status": "pending"
-      }
-    },
-    {
-      "id": "497a13f0d7625b33",
-      "title": "Model Context Protocol: How it connects AI to your CRM",
-      "url": "https://blog.hubspot.com/marketing/model-context-protocol",
-      "canonical_url": "https://blog.hubspot.com/marketing/model-context-protocol",
-      "source": "HubSpot Blog",
-      "source_id": "hubspot-marketing-blog",
-      "via": null,
-      "credibility": "publication",
-      "published_at": "2026-12-30T14:50:02Z",
-      "collected_at": "2026-12-30T16:23:06Z",
-      "category": "ai",
-      "category_label": "AI & Technology",
-      "region": "Global",
-      "region_reason": "The article discusses a global open standard (Model Context Protocol) and features tools like HubSpot and Claude without geographic restriction.",
-      "priority": "High",
-      "priority_score": 8,
-      "excerpt": "Model Context Protocol (MCP) is an open standard that connects AI assistants to approved tools and data sources, such as customer relationship management (CRM) software. Instead of copying CRM data into a chat, a marketer can ask an AI assistant to retrieve information or make supported changes…",
-      "companies": [
-        "HubSpot",
-        "Claude",
-        "Theory Ventures",
-        "Approach Tours"
-      ],
-      "topics": [
-        "Model Context Protocol",
-        "CRM",
-        "AI Assistants",
-        "Integration",
-        "Marketing Operations"
-      ],
-      "also_covered_by": [],
-      "url_check": "valid",
-      "classification": "ai",
-      "ai_attempts": 1,
-      "analysis": {
-        "status": "complete",
-        "model": "gemini-3.5-flash-lite",
-        "provider": "gemini",
-        "generated_at": "2026-12-30T16:23:53Z",
-        "evidence": "feed_full_text",
-        "reported_facts": "HubSpot Blog reports that Model Context Protocol (MCP) is an open standard that connects AI assistants to approved tools and data sources like CRMs. Theory Ventures' AI in Practice Survey 2026 found that 57% of respondents reported using MCP to connect AI applications to tools and data, compared to 33% in 2025. Ready-made integrations, such as the HubSpot connector for Claude, enable marketers to bring approved customer context directly into AI chats without manual data copying.",
-        "summary": "Model Context Protocol acts as a universal standard—analogous to a USB-C port for AI—that connects applications like Claude to data sources such as the HubSpot Smart CRM using a client-server architecture. Instead of building custom API integrations or manually copying and pasting records, marketers can use plain language to retrieve CRM information, update records, and extract qualitative insights from transcripts. The framework relies on an MCP host, client, and server alongside strict user consent and permission controls to ensure secure data access.",
-        "why_it_matters": "MCP removes technical friction between AI tools and core customer databases, allowing marketing operations teams to integrate CRM context into workflows without heavy reliance on developers. By streamlining data retrieval and task execution within chat interfaces, it accelerates day-to-day campaign management, personalization, and qualitative data analysis.",
-        "applications": [
-          "Retrieving real-time contact and deal history directly inside an AI assistant chat interface to personalise outreach.",
-          "Executing supported CRM actions via plain-language prompts, such as logging a call or updating a deal stage after a meeting.",
-          "Querying unstructured CRM data, including call transcripts and email notes, to quantify abstract customer insights.",
-          "Running a CRM-first pilot for live lead handoffs using out-of-the-box connectors like the HubSpot connector for Claude."
-        ],
-        "recommendations": [
-          "Explore ready-made MCP connectors like the HubSpot connector for Claude to test data retrieval capabilities; benefit is rapid setup without custom code; implementation consideration requires verifying supported protocol versions and authentication methods.",
-          "Audit existing CRM user permissions and connector access settings; benefit is preventing unauthorized AI access to sensitive customer data; implementation consideration involves aligning access controls with internal compliance policies before rolling out pilots.",
-          "Test unstructured data analysis by prompting AI assistants to mine call transcripts and notes for insights; benefit is uncovering qualitative trends that standard CRM properties miss; implementation consideration is defining clear parameters for abstract queries."
-        ],
-        "priority_reason": "The adoption of Model Context Protocol represents a major architectural shift in how AI systems interact with CRM databases, directly impacting CRM automation and B2B marketing operations workflows.",
-        "needs_validation": false,
-        "validation_note": ""
       }
     }
   ]
